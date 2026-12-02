@@ -1,5 +1,104 @@
 window.LATS_INFORMATIVOS = [
  {
+  "numero": 2,
+  "semana": "2026-11-25",
+  "publicadoEm": "2026-12-02",
+  "titulo": "STF decide que estados e municípios devem observar o piso dos professores",
+  "abertura": "Entre 25 de novembro e 2 de dezembro, o STF decidiu sobre o piso do magistério, os efeitos do fim da improbidade culposa, o porte de arma de guardas municipais e o Gaeco Nacional. No STJ, os destaques são a responsabilidade do patrocinador na previdência complementar e o ICMS sobre cartões bancários. Na pauta de dezembro, recusa a tratamento médico, cotas nas eleições e a nova etapa da Reforma Tributária.",
+  "stf": [
+   {
+    "titulo": "Estados e municípios devem observar o piso nacional dos professores",
+    "resumo": "Em repercussão geral (Tema 1.324, ARE 1502069, relator o ministro Dias Toffoli), o Plenário decidiu, por maioria, que os entes devem adequar o piso inicial do magistério até o fim do exercício em que sair a norma federal; se não o fizerem, o Judiciário pode determinar o pagamento, mesmo sem lei local. No Tema 1.218 (RE 1326541), julgado em conjunto, o Tribunal afastou o reajuste automático dos demais níveis da carreira, que depende de lei específica.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/estados-e-municipios-devem-observar-piso-salarial-nacional-de-professores-da-educacao-basica-decide-stf/",
+    "tribunal": "STF",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n02-stf.jpg",
+     "alt": "Plenário do STF durante a sessão de 26 de novembro de 2026",
+     "credito": "Luiz Silveira/STF. Plenário, sessão de 26/11/2026",
+     "fonte": "https://www.flickr.com/photos/supremotribunalfederal/55675659976/"
+    }
+   },
+   {
+    "titulo": "Fim da improbidade culposa não apaga o dever de ressarcir o erário",
+    "resumo": "No julgamento de embargos no RE 656558 (Tema 309), prevaleceu o voto do ministro Alexandre de Moraes: a inconstitucionalidade da modalidade culposa não extingue a reparação integral do dano. Ficam preservadas as condenações definitivas até 25/10/2021, quando entrou em vigor a Lei 14.230/2021.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "STF mantém requisitos do Estatuto do Desarmamento para porte de guardas municipais",
+    "resumo": "Na ADI 7717, relatada pelo ministro Nunes Marques, o Plenário validou as exigências de formação em escola policial e de controle interno. O Tribunal não acolheu a proposta de estender o porte funcional a todo o território nacional.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regras-para-concessao-de-porte-de-arma-a-guardas-municipais/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Resolução que criou o Gaeco Nacional do MPF é válida",
+    "resumo": "Por unanimidade, na ADI 7784, o STF entendeu que o Conselho Superior do MPF atuou dentro de sua competência ao criar um órgão interno de apoio, sem invadir matéria penal ou processual. O relator, ministro Alexandre de Moraes, ressaltou que a atuação deve respeitar a reserva de jurisdição e as prerrogativas da advocacia.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-reconhece-validade-de-resolucao-que-criou-gaeco-nacional/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Liminar flexibiliza contratação de portuários para adequação à escala 5×2",
+    "resumo": "Na ADI 7591, o ministro Alexandre de Moraes deu prioridade, e não exclusividade, aos trabalhadores registrados nos Ogmos e autorizou, excepcionalmente, outras contratações nos portos organizados para cumprir a nova jornada. A decisão individual será submetida a referendo do Plenário.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-flexibiliza-contratacao-de-trabalhadores-portuarios-para-adequacao-a-jornada-5x2/",
+    "tribunal": "STF"
+   }
+  ],
+  "stj": [
+   {
+    "titulo": "Patrocinador só recompõe a própria cota da reserva na previdência complementar",
+    "resumo": "Em juízo de retratação, a Segunda Seção limitou a condenação do patrocinador à parcela patronal da reserva matemática necessária para incluir no benefício verbas reconhecidas na Justiça do Trabalho. O relator foi o ministro Antonio Carlos Ferreira, e a mudança alinhou o caso a entendimento do STF.",
+    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx",
+    "tribunal": "STJ",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n02-stj.jpg",
+     "alt": "Edifício-sede do Superior Tribunal de Justiça, em Brasília",
+     "credito": "Max Rocha/STJ (CC BY 4.0, reduzida). Edifício-sede do STJ",
+     "fonte": "https://www.flickr.com/photos/stjnoticias/55669753619/"
+    }
+   },
+   {
+    "titulo": "Cartões bancários personalizados sob encomenda pagam ISS, não ICMS",
+    "resumo": "A Primeira Turma afastou a cobrança de ICMS sobre a impressão e personalização de smart cards para bancos, por não circularem como mercadoria. O relator, ministro Paulo Sérgio Domingues, aplicou o Tema 91 dos repetitivos, que sujeita a composição gráfica sob encomenda apenas ao ISS.",
+    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Nao-incide-ICMS-no-fornecimento-de-smart-cards-as-instituicoes-financeiras-.aspx",
+    "tribunal": "STJ"
+   }
+  ],
+  "pauta": [
+   {
+    "titulo": "Plenário de dezembro: cotas eleitorais, recusa a tratamento médico e mais",
+    "resumo": "A pauta inclui a anistia a partidos que descumpriram cotas (ADI 7419), regras sobre recusa terapêutica e transfusão de sangue (ADPFs 642 e 618), consulta a povos indígenas (ADI 5905) e o monitoramento de conversas entre presos e advogados (ADI 7768).",
+    "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Confederações pedem ao STF adiamento da nova etapa da Reforma Tributária",
+    "resumo": "Na ADI 8053, relatada pelo ministro Dias Toffoli, CNA, CNC e CNT pedem que a cobrança integral da CBS só comece após a publicação de todos os atos necessários, invocando a anterioridade tributária.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "CNI questiona decreto e portaria que regulamentam a escala 5×2",
+    "resumo": "Na ADI 8051, distribuída ao ministro Flávio Dino, a confederação alega que o Executivo extrapolou o poder regulamentar. A primeira etapa da transição da jornada está prevista para 16 de dezembro.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/cni-questiona-no-stf-normas-do-executivo-que-regulamentam-escala-5x2/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "STF definirá prazo para ações de danos morais em ricochete na Justiça do Trabalho",
+    "resumo": "No Tema 1.495 (RE 1624749), o Tribunal decidirá se familiares de trabalhador falecido têm o prazo trabalhista de dois anos ou o de três anos do Código Civil. Ainda não há data para o julgamento.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-vai-analisar-prazo-para-acoes-de-indenizacao-por-danos-morais-indiretos-na-justica-do-trabalho/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Plenário Virtual analisa inscrição obrigatória de advogados públicos na OAB",
+    "resumo": "Na ADI 5334, a PGR questiona a regra do Estatuto da Advocacia que exige a inscrição. A sessão virtual vai até 4 de dezembro.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-10/",
+    "tribunal": "STF"
+   }
+  ],
+  "geradoComIA": true,
+  "email": "pendente"
+ },
+ {
   "numero": 1,
   "semana": "2026-11-06",
   "publicadoEm": "2026-11-13",
