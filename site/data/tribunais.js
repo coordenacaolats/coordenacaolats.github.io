@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-05T21:38+00:00",
+ "atualizadoEm": "2026-12-06T09:44+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -91,19 +91,19 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Relevância da Questão Federal e ACT Datalake CNJ e STJ",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYno1VDIwcEc3bG1oZks0Y2llYWVnZTlsWkxRWXJ2UW9XZ2NUTVloSHFoNHRyY3hPbktqbFFRQWhDSHlfOU9aQkZ6Rkt5RnRXTDM1V29tWnBOanpKWlNEZjV1bDVWa0J5MXNKd2RDLUx4QXV1bVZXbWdIaFpTSzA1Tg?oc=5",
-   "data": "2026-12-05T11:46+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Clipping de Legislação - Dezembro/2026",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2tqOHBDc1FOWVBZLWFxcGg5QTVwMDJaSDMxZTdoVGVnNFVDUWtNbWRLS1JaYVg5TXZZNmlUYjJvLWtHZldKWEJXUlhjLWVMemIxTHdaRGdRYjhHMmU2ZkVGS1JRUTRDRklueGxScjRRc1ZNQUxtdGw2eEZlVUM0RExFRC1sSS02V09pZHpHQzY3alltWUJ3cVd0bGhkMjA?oc=5",
    "data": "2026-12-05T08:11+00:00",
    "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Presidente do STF encerra 2ª Semana da Cultura DEF com balanço de ações de acessibilidade na Corte",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNqWUQyU08wZ1lOc2QzbDEtNG85Z1dpYkFLUUVqbDNsSzFoZWo5NXM1NXpxa0JtS01vR3F1bXl0Z2NVeUVRTWZqWDAwSzBKS1Bzb3ZfVkh6a0RiNVo2bVFMaExGbC1aMUhvUDdmbjlpRlBXZUo3U0VHaVlxR1FpdWhIa044ZTdYSi0wSl95WjA4WWR1RGpsZTY1Z2Fvc1NuVl9VREc1bkp1ZTJENDhWQTZXOVFZcUNCMU8taVJVRQ?oc=5",
+   "data": "2026-12-04T23:55+00:00",
+   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -136,22 +136,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjhHSkR2R3dubGZlZkNMVVZ3TnBRdmM3b1gzREw3T0cwcGdrNmxhMDd2V2JKaGY4MGdlTXYxN3V4TnhtemExY3UwRzlsYzg1d1NyRGU0RzN2UHBXQTZYQ3E1MkRyNjBMMTd3RmJyWmJvNFl2NFNjb1p2YXpqZW5UYThLM1F6RU56V3drQTVFSFd6YUNCLWFnazlKYlF0SWtKbVIwZHp1a1h2X0ZrelFtamwxODJXLTNzVVFaUzFybE5uMW52MkcxaGJHRlhoOEMyS0hCODhRdk05RXFvREV0cl9rbWhKQURkNnhKQQ?oc=5",
    "data": "2026-12-04T22:20+00:00",
    "tipo": "nova_acao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Presidente do STF encerra 2ª Semana da Cultura DEF com balanço de ações de acessibilidade na Corte",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNqWUQyU08wZ1lOc2QzbDEtNG85Z1dpYkFLUUVqbDNsSzFoZWo5NXM1NXpxa0JtS01vR3F1bXl0Z2NVeUVRTWZqWDAwSzBKS1Bzb3ZfVkh6a0RiNVo2bVFMaExGbC1aMUhvUDdmbjlpRlBXZUo3U0VHaVlxR1FpdWhIa044ZTdYSi0wSl95WjA4WWR1RGpsZTY1Z2Fvc1NuVl9VREc1bkp1ZTJENDhWQTZXOVFZcUNCMU8taVJVRQ?oc=5",
-   "data": "2026-12-04T21:58+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF Escuta reúne demandas por inclusão no Dia Internacional das Pessoas com Deficiência",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMy1TSXYyUTl4OEZ4QU13dGJwNTZCQTBxTEllZWQ5TlVtWkRFR2g3YXNKeGp3d1pnTTBRUjhjTWtOQjBMTF9OUTVwcm1WdnY5WVE1ZGhUOWxoTl9FUlExOHRsc3J1R1dTMGNuQ2NnTzZkM1VtcFNYNkREb01tWmVOQ3FyM2lnNnhiR3VROUlOUkZzRjJxMHdBelZwcWRoZWRzQjc0ZmoyWnpEZFE2NTdCRnMtX1pBVmhPNW00OXlFWjBxR09pVUdOaDN3?oc=5",
-   "data": "2026-12-04T20:09+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -196,18 +180,18 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "Confraternização de Natal das Servidoras e Servidores. Local",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlJIdm5yR1FXV0VVYkRmMmFYOS0yRUxCZnZNWlFCWVNVVXl4bXRHYS1CVnRJRFBBTDJmQ1lLVXdvQ2pKV0J2XzV5VkQ5MmlMYjJOeWRCa1BmeGpyelJmbE9ON3ljNmNEOUQxRm9DWDhIbGc5SHlfb0RUZE5aVlg0NzNtSnNVUnJvaWdUU0huandNOW5sTzg0MlhZNWZiSEk?oc=5",
-   "data": "2026-12-04T16:31+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "Lançamento da nova Política de Acessibilidade e Inclusão Social das Pessoas com Deficiência. Local",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRE5fX0J4bUpKa2dWWC1QMFVuemxMUG5uUkRvTll4Sy1nY3NDUXNZd0NqbUdEcVhJd2ROSnR3cV9IR0xERGwzWU9Ic01KUFNNY190eXItNWxnaGRjbUc1WkZaY3lKQzYyMldUVzM3S29PaDMyeGxDdUtoMkpBcVk1NWNlN0VzdHNBRmtfTTJhNEtUb0VMMC1uUWZBRDJ2YUEyTmRjQVQySTdMQ1JzaFRFc0VhVHZCSG55dk51RFhkWmE1LVVQT19HaFZEeDVteW53NHc?oc=5",
    "data": "2026-12-04T16:31+00:00",
    "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Confraternização de Natal das Servidoras e Servidores. Local",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlJIdm5yR1FXV0VVYkRmMmFYOS0yRUxCZnZNWlFCWVNVVXl4bXRHYS1CVnRJRFBBTDJmQ1lLVXdvQ2pKV0J2XzV5VkQ5MmlMYjJOeWRCa1BmeGpyelJmbE9ON3ljNmNEOUQxRm9DWDhIbGc5SHlfb0RUZE5aVlg0NzNtSnNVUnJvaWdUU0huandNOW5sTzg0MlhZNWZiSEk?oc=5",
+   "data": "2026-12-04T16:31+00:00",
+   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -332,14 +316,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "Audiência Pública destinada a debater o tema “Acesso de mulheres aos cargos de liderança do sistema de justiça”.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFJBa3Q3di1fSmVyeS11ZkxsNTZHY2NSaW1RSFo4dFFLWlhqTERoM3VmdTRWbU42UEF0aTNXQVF1ZFlqck5UOFl2YVJaTW5JOGRncFFKQXNBQm4zQlFqcS11UHUwd0hvVzhhQjFiaEFrVlVkcWk1RkhYRHFVU0lwTWtiNmctaXg4dmhMZTg3MWhQRUdMcVU0LW9XakNwWGhnRk5YRnVkOWY3cGlKTElnRVFTclNGM0Z0M0RfVzdqbHBSUEczRTh6c1Aycmt2NGgwZXBiRnVja3pzd2lG?oc=5",
-   "data": "2026-12-03T17:50+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "STF recebe cerimônia de entrega do 23º Prêmio Innovare",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVBEV3R5SFU3ZUtpWFRpUG9wVUVqSlYxZUdGamFmblNxcXhPelRPUjJCNnZoM0tpQjFEMlYzRENsYTdmYmxXdnRyQ0ItNVFweHFCeEZFT1ZpVkxqMjFSU1ZGSi1HUFNlQ0FTbDhvWEFKRGV6cnNpeWgtTmhiUXhuVTB3RV9zQ25QdlZnQlZYdEwwWWhNaUQxRDQ2S1d2UQ?oc=5",
    "data": "2026-12-03T17:49+00:00",
@@ -452,7 +428,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "Projeto ‘Diálogos Acadêmicos’ debate perspectivas negras no processo civil",
+   "titulo": "Projeto Diálogos Acadêmicos debate perspectivas negras no processo civil",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTgtV0U1UmI3TWh1UlhHR1l1U2pQSzAtemU0bGtSM1RXRHNnTXV3UzFpaVY0cnNEX0RoU05MMjBvLWRwTEZBWXpKTHlaazRjZWdzY0MzTlhuZVZ4WjBUSS1DQVBDYVNZeGtDdzViVGZvbUFPNFBUVVpUM1VJbzQxbElaSFhsTi1wTE1oQjBTWkdMRlNTWEJQOVBEYVU5NFc3V0RKdHh5MHU1SXNrX05yNWthOHZZdw?oc=5",
    "data": "2026-12-02T20:53+00:00",
    "tipo": "outros",
@@ -635,6 +611,30 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STF",
+   "titulo": "Painel – Panorama dos Tribunais Superiores. Local: Fortaleza/CE.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWV9mS1Bqdl9NdnFybnlwNVZKbElRRGZjV3d4T3ZDR1BxOFVvVjBaRl9ISE5wd3lqTlNwR3loS1JYQ0hnbGU1REsycmJNZHNyN1N1UmdwNlZTMXp0VERnRlFUY3FLRDF2TXUwNE94dGxlRGEySjBucjhoWjFYaTA4T3VBWThCVGlSNzdaQWZSZTNva0s2VHc1UUFn?oc=5",
+   "data": "2026-12-01T16:37+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Anúncio das Metas Nacionais do Poder Judiciário para 2027. Local: Fortaleza/CE.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2UwZnc4dXN3Vk5fTnRMRnhxLTZKU1U4Wk1vUGMyM05ndUxhbkYzWHRmMURZdXhfOS1rbGxwR2NGUmdZY0t5ako4VUZhR3RXQ2JlVzlHSkZqRlFnVkU1ZnN0a0R6bXpYY0FGeTFkdGFiNEJCcGVYY1FYV1FPM3NhZjN1b2FpX2tQSlY4RWRkRzExc0UzaFZRX0ExWTNGRmxHX3k0M1pwSmNSUkdnUm9Kbg?oc=5",
+   "data": "2026-12-01T16:37+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Lançamento da REDE ELO. Local: Fortaleza/CE.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWRraFA1SVRTZGRTOGQtLXdZMTYzbFhTLVg3TG5ZcnRhRjlIMklYbFl0S0toQ3NDbnNxeENkQUhUY0JISzdQRnpod3NsUGdxbUdXMmI3Y3BBWUJCTFE5dUd3YmotT3d4aGlVeEVhbDhqcXdlSkNWeHUtR0FpRFo2RHl3?oc=5",
+   "data": "2026-12-01T16:37+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdlVCem5ZYzNya0J1V3l3WEVXdXIxTkV3M1A4ZnFSLWVoeFdDLTZvODJjSTRFZGM5U25WNmVzeDY0S2ZXYkc1ZDI0dGxEVkgzUmpMODc0Q0pjc0dyc3lXZnBZUzUyZXdRaXVzVDZ1M2tOWVlDMnlFNjVrYS03OWtkTzFGaWVJdDl5eDREcXRLMHgzTkhxQjdhSmtVWU1taGRGQlhhQnFCWnlieEhueFMxVkdKdkVfbkhmUW11am1zRjRiZ0ozN0RWNDJRMEZhZHNwcWpaWFlQSWYxOVJGOC1PbVFsUzE5bzJBWDg1d3ItOGU5MndxelAwekxwQ3A1RUtnN0hBYVVubkV0STQwUTBpT3pKNlZTdndaLXc?oc=5",
@@ -700,7 +700,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Não incide ICMS no fornecimento de smart cards aos bancos",
+   "titulo": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMW0tNi1XSEliVTFBVVpYVzN4cGdHa1YyS3hMM0VUN05nVnVfdFdLd0t6QUhuWmd4QWFDX3NrS0xoWVhMOFBrMVRzSFBNTjVfMWtGdW11WVBYZmdYMF9oc3F0SFlPS2hIWVNOUmxMZl9ieE04NkI3VlN1Q3VHdHZSdFBGVXJHb0s4azA4dDJkcG9vbndFVXVMcVZmOTV4MERxSEVvdG5YcFo1c05rb3RfQ2JzalNHTzFmN2x3NzBDUkZhTjZKaVl2cV9DWjhBWWVkR2xHQU9RMUZxeGh2MElNLUtoUGZ4TkRXbTFoRThrZTV5dw?oc=5",
    "data": "2026-11-30T10:10+00:00",
    "tipo": "decisao",
