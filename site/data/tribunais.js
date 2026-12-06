@@ -1,8 +1,19 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-06T09:44+00:00",
+ "atualizadoEm": "2026-12-06T21:39+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
+  {
+   "tribunal": "STF",
+   "tema": "STF tem maioria para validar Lei da Dosimetria",
+   "titulo_original": "STF tem maioria para validar Lei da Dosimetria",
+   "processo": "",
+   "relator": "Min. Alexandre de Moraes",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-validar-lei-da-dosimetria/",
+   "data": "2026-12-06T15:16+00:00"
+  },
   {
    "tribunal": "STJ",
    "tema": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
@@ -24,6 +35,17 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://noticias.stf.jus.br/postsnoticias/direito-sem-juridiques-saiba-o-que-e-tese-de-repercussao-geral/",
    "data": "2026-12-04T13:00+00:00"
+  },
+  {
+   "tribunal": "STF",
+   "tema": "Entenda: STF vai julgar ações contra Lei da Dosimetria",
+   "titulo_original": "Entenda: STF vai julgar ações contra Lei da Dosimetria",
+   "processo": "ADI 7966",
+   "relator": "Min. Alexandre de Moraes",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/",
+   "data": "2026-12-04T12:22+00:00"
   },
   {
    "tribunal": "STF",
@@ -68,25 +90,38 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeFFTVTFqYjNKbVFmTlFWeTBmYXBxQXQzbFBoWjMxME5LSjd6eEJWZk1ELVB4dDVfS3BmVjdBT0NYVGxCZDNnQ3BQdWtyU1dkeHlKNkpNaVlKckVLUkFUUzRzUmR4X1EydEhUNHg1cnhCNkpYQlFXVEd4STlpNjVXcHlRR1poczFGNGk2QkhiTFV0ZVVKSjNhUS1uX3Zsc3VucWNZTlpaRDh1M0I3RncydjZmYXowaV9sWEJ1T09jcU42WFRhRXFBTkkyVDRGUEpLV1dCV2NLb2xZZVlINU14aVlmMy1lQ0s1a1VwTWtlamg3VlhGaG84V2xxT05lTGo2dVF0d1RIN2p0bE45VDJj?oc=5",
    "data": "2026-12-02T20:42+00:00"
-  },
-  {
-   "tribunal": "STJ",
-   "tema": "STJ analisa 45 questões no novo regime de relevância e supera média mensal dos repetitivos",
-   "titulo_original": "STJ analisa 45 questões no novo regime de relevância e supera média mensal dos repetitivos",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS1BWQU11U2dEZWVEVjFVdlhvTEJFWGUtWUxjZGg4UFZySjhDUC0xTkwyMTFydlNaNGR3b2s2RzBjbllZQTVlbG04M2ZaUXFNdUtRYXpzeHdYYlBCSDZJanVCVVRrbW9rdHFnVGd4R3dDWUVCNFJpSHJlRFNnUjdTYV90TmdJVXpqbWpKQ3dxV2hZUzZ3YnV1Zk5tYXdHT0lWMWkzak9iU3BKVlZzdmdlaExTRTBRN2x2aHhCQnpSbDdZSlc1bi1aeTJlbFdEUXVGMjVLZFMyMXVTR0tMeWFKQU1LN1IzOWhnNzBvNi1NMzI5WVRpMUExc0NGdk9VN09fT0JfeHdn?oc=5",
-   "data": "2026-12-01T10:00+00:00"
   }
  ],
  "noticias": [
   {
    "tribunal": "STF",
+   "titulo": "STF tem maioria para validar Lei da Dosimetria",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDY1TDE2WlZhZGY0Mng4SlR1d0RWeFhvQjZzVXBrQXVjNWt4Z0IxMmhFcHNQNWp2WmxZNVYtZmNvbEZkRmN0Y2lCLUpSUHlMdXlWSy1GN3NkTkt1T2YwZ3psYTY2ME9Fb3pDc3JiS1Rqd25oUUZyOVd3T1NvY1NIeUx2bFRhNzdtdDZ3eUZNQkZseFU?oc=5",
+   "data": "2026-12-06T15:16+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVDFSWkpXVjdab1FMQlRCTHc2Z2pSZVFTSlA3SmNnUTBkYlRKZkt1VndDTHBiTkJEWlI5NXdod0RwdmlvY3haMmJhYjkyVzVScHJQUno3WUhWaFB6NzdJbzBuWkNvVDREZFN6b0xlX205dFhpb3N4bkRiWm03aUNwZDRIN1Ntb2liQTFnU1lYendlbjgtMmNmQmNveTNfc2tMVnlfa09VLTBFN0JZWlNIUGd4OFRCXzloVk5NcU1yeHdJNXBWSUJZUW9HV01CQmM0RzFnR1Y1Z2V1c2JGMTAzVWQxOUFvSmhRY09xTEtB?oc=5",
+   "data": "2026-12-06T11:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
    "titulo": "Ministro Sydney Sanches devolve à Justiça Federal inquérito contra ACM",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9idjZsODJuLVE3cmV2MzZCWW5mcHUzUjh2Q0lGYjZ5ZnMtM3BuQ2V2dl9WcXBIQzJNdE9NbklyTU5zWGR4VFhObUJkei1CNkNDQngyS2FjS1piUlNuTm9mX3dMMEhSOWMwWTExcTlEQWdGd2tvOWF5eUhGcw?oc=5",
    "data": "2026-12-05T18:46+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Relevância da Questão Federal e ACT Datalake CNJ e STJ",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYno1VDIwcEc3bG1oZks0Y2llYWVnZTlsWkxRWXJ2UW9XZ2NUTVloSHFoNHRyY3hPbktqbFFRQWhDSHlfOU9aQkZ6Rkt5RnRXTDM1V29tWnBOanpKWlNEZjV1bDVWa0J5MXNKd2RDLUx4QXV1bVZXbWdIaFpTSzA1Tg?oc=5",
+   "data": "2026-12-05T11:46+00:00",
    "tipo": "outros",
    "processo": ""
   },
@@ -215,6 +250,14 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Direito sem Juridiquês: saiba o que é tese de repercussão geral",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0dsX2loY1Q2MUFJRjVVM0VXc0w1RjZnWmxqZkh3Mkx1WHdVZ2RrRTJTcHpHb3U3ZmU1V29tbnkzS1RNYWQ1dzA1ZlNIVUxMRVVjcERJTXo2eDlxVmhOYy1jMEt4U0o3VGFqZEhFZ3BxZno1aUYya1hBV2d1U3FfeTlPRXY5QTRETnc5b2ZTUWxvSVJnLWJYUHVkTGRZbHVwbEIwRjg3MUw?oc=5",
    "data": "2026-12-04T13:00+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Entenda: STF vai julgar ações contra Lei da Dosimetria",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaFJuZWd0RmMzMTNfREtadUVJUVNNLXpYV3Blejl6aEVDNjJTb01UcnBCX3pUcGdta3oyRERPSWV5a1ViY3ZXSmhqUEh6ZHh5X21EY190YTQyeXJzWDg4aTdXazZtbkF3VkhsUHdjeEVtZ3NzVkgtNi1DZm55d0dkWTFsZ1VaeTBMd1RlYWtGLVFhN3N0OEVaYmU5RDc?oc=5",
+   "data": "2026-12-04T12:22+00:00",
    "tipo": "pauta",
    "processo": ""
   },
@@ -348,18 +391,18 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "Promulgação da PEC 18/2025 (PEC da Segurança Pública).",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUE0dnZXSXNFbWVrUG9LX29SUGFMRlNxTmR1SHV6MDVyMDdDT0dmNU11WWZhSndSbUFkX2tyS3dKLVRsZjFXTnZiVHN1dHIzSHR4UjBRSXNSaGtlMFZTeUh6S1haaHNZMXdRdmxaWmdQV1FsZlVncXp6MlY1cHFuTHF3cHNDTWlDSnRfb29URQ?oc=5",
-   "data": "2026-12-03T13:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "Confira a pauta do STF desta quinta-feira (3)",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNk1RYzVtS29VRE9UTkFMVW1ZQnp5NVFlTDBheWJaQXBUdVBCRWtteVVwQ202Ty1wWXpZTTkxb1VLVFB5MWlvNk1ZLVNLZ2tPUkd5amRibkNfLTZzMFBTNHgtSkFpRU8taXZadzlNN0JRYjJZdmtiV1FNcmN3OVVWMkcybEN5MVdubGhrNHljbE9mQQ?oc=5",
    "data": "2026-12-03T12:50+00:00",
    "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Promulgação da PEC 18/2025 (PEC da Segurança Pública).",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUE0dnZXSXNFbWVrUG9LX29SUGFMRlNxTmR1SHV6MDVyMDdDT0dmNU11WWZhSndSbUFkX2tyS3dKLVRsZjFXTnZiVHN1dHIzSHR4UjBRSXNSaGtlMFZTeUh6S1haaHNZMXdRdmxaWmdQV1FsZlVncXp6MlY1cHFuTHF3cHNDTWlDSnRfb29URQ?oc=5",
+   "data": "2026-12-03T11:41+00:00",
+   "tipo": "outros",
    "processo": ""
   },
   {
@@ -611,30 +654,6 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Painel – Panorama dos Tribunais Superiores. Local: Fortaleza/CE.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWV9mS1Bqdl9NdnFybnlwNVZKbElRRGZjV3d4T3ZDR1BxOFVvVjBaRl9ISE5wd3lqTlNwR3loS1JYQ0hnbGU1REsycmJNZHNyN1N1UmdwNlZTMXp0VERnRlFUY3FLRDF2TXUwNE94dGxlRGEySjBucjhoWjFYaTA4T3VBWThCVGlSNzdaQWZSZTNva0s2VHc1UUFn?oc=5",
-   "data": "2026-12-01T16:37+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Anúncio das Metas Nacionais do Poder Judiciário para 2027. Local: Fortaleza/CE.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2UwZnc4dXN3Vk5fTnRMRnhxLTZKU1U4Wk1vUGMyM05ndUxhbkYzWHRmMURZdXhfOS1rbGxwR2NGUmdZY0t5ako4VUZhR3RXQ2JlVzlHSkZqRlFnVkU1ZnN0a0R6bXpYY0FGeTFkdGFiNEJCcGVYY1FYV1FPM3NhZjN1b2FpX2tQSlY4RWRkRzExc0UzaFZRX0ExWTNGRmxHX3k0M1pwSmNSUkdnUm9Kbg?oc=5",
-   "data": "2026-12-01T16:37+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Lançamento da REDE ELO. Local: Fortaleza/CE.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWRraFA1SVRTZGRTOGQtLXdZMTYzbFhTLVg3TG5ZcnRhRjlIMklYbFl0S0toQ3NDbnNxeENkQUhUY0JISzdQRnpod3NsUGdxbUdXMmI3Y3BBWUJCTFE5dUd3YmotT3d4aGlVeEVhbDhqcXdlSkNWeHUtR0FpRFo2RHl3?oc=5",
-   "data": "2026-12-01T16:37+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdlVCem5ZYzNya0J1V3l3WEVXdXIxTkV3M1A4ZnFSLWVoeFdDLTZvODJjSTRFZGM5U25WNmVzeDY0S2ZXYkc1ZDI0dGxEVkgzUmpMODc0Q0pjc0dyc3lXZnBZUzUyZXdRaXVzVDZ1M2tOWVlDMnlFNjVrYS03OWtkTzFGaWVJdDl5eDREcXRLMHgzTkhxQjdhSmtVWU1taGRGQlhhQnFCWnlieEhueFMxVkdKdkVfbkhmUW11am1zRjRiZ0ozN0RWNDJRMEZhZHNwcWpaWFlQSWYxOVJGOC1PbVFsUzE5bzJBWDg1d3ItOGU5MndxelAwekxwQ3A1RUtnN0hBYVVubkV0STQwUTBpT3pKNlZTdndaLXc?oc=5",
@@ -656,14 +675,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS1BWQU11U2dEZWVEVjFVdlhvTEJFWGUtWUxjZGg4UFZySjhDUC0xTkwyMTFydlNaNGR3b2s2RzBjbllZQTVlbG04M2ZaUXFNdUtRYXpzeHdYYlBCSDZJanVCVVRrbW9rdHFnVGd4R3dDWUVCNFJpSHJlRFNnUjdTYV90TmdJVXpqbWpKQ3dxV2hZUzZ3YnV1Zk5tYXdHT0lWMWkzak9iU3BKVlZzdmdlaExTRTBRN2x2aHhCQnpSbDdZSlc1bi1aeTJlbFdEUXVGMjVLZFMyMXVTR0tMeWFKQU1LN1IzOWhnNzBvNi1NMzI5WVRpMUExc0NGdk9VN09fT0JfeHdn?oc=5",
    "data": "2026-12-01T10:00+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Encontro Nacional do Poder Judiciário reúne tribunais em Fortaleza para definir prioridades até 2032",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY0tVOU12NjRMdmE5c0wteUhiMDRFdlRZRDU2QnpjeF81U2VPTGhoa2lLckVpUmhuRWpWV2VVbVI5NzRzVHlUcjFhT0gxOWd5R1hBZ0xPYXVLYmxRb1ItcW9PTlJYNDZraWNwWW9zX3dlSDh4S1JfZ0xwZjN6NWc3ajE0TlkwTUZmTUE0bE5CQkplWkNhOFA1bTI1OXJuN28wWndXakd6R29PS2lzcW1VQzFUYk5XQ09Db2tTMENMcVBXdXplR2hnRlJRX3BUblUyaUxQVEJnTjAwSExOaEhxUXdtWFFiSTZHdm5qU3Vram1qRmRiWkJhTE5Ya1pLM1N1aGtXUUJLbW9Vb25uVkE5eDQ2Zw?oc=5",
-   "data": "2026-12-01T01:26+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -692,7 +703,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29) - STJ",
+   "titulo": "Mais de 19 mil pessoas realizaram a prova do Enam neste domingo (29)",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTzZ4TElRMDRtd2Zyb0lXMkF4QVpyR2Z2ZGVvaDZjOG9HcWNPMl9ETVR1bF9vWVIyZ1g1eV9GVGNfV0t3QngxQ01wa0tFaXhiUkFUYnVrMUlJajNSc1JSLU03SnNPNDdJTGxySk4wUjJPZjViRHUxbWNJQkFCTzFENGp4ZG10Ym5yUVpSQVB2bHlUOUZaMFV6T0lNRkRiWVZYVGtFbmZoNTRzMDBxVXJzajBZTWFYMF9rQTJRNFpQOHpPMXFndjZoS0RqaEI0UzZSdVMxQ0hsekVBdEdLZjFiS3ZGQXhUUzFj?oc=5",
    "data": "2026-11-30T13:42+00:00",
    "tipo": "decisao",
@@ -700,7 +711,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Não incide ICMS no fornecimento de smart cards às instituições financeiras",
+   "titulo": "Não incide ICMS no fornecimento de smart cards aos bancos",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMW0tNi1XSEliVTFBVVpYVzN4cGdHa1YyS3hMM0VUN05nVnVfdFdLd0t6QUhuWmd4QWFDX3NrS0xoWVhMOFBrMVRzSFBNTjVfMWtGdW11WVBYZmdYMF9oc3F0SFlPS2hIWVNOUmxMZl9ieE04NkI3VlN1Q3VHdHZSdFBGVXJHb0s4azA4dDJkcG9vbndFVXVMcVZmOTV4MERxSEVvdG5YcFo1c05rb3RfQ2JzalNHTzFmN2x3NzBDUkZhTjZKaVl2cV9DWjhBWWVkR2xHQU9RMUZxeGh2MElNLUtoUGZ4TkRXbTFoRThrZTV5dw?oc=5",
    "data": "2026-11-30T10:10+00:00",
    "tipo": "decisao",
@@ -716,9 +727,9 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Conheça as sugestões sobre funcionamento do cartão de crédito consignado apresentadas em audiência pública",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUHEzaS1wb1FrMDhiOUprM3diMUJnNEJsQ0MxR3UwQXFHWWV3NzJTUGhCSE9vQWhlRTNsb0FzY2xoWWFhdk9ueVB4OTlJTUZJaGJTQVRJeklVNVZFSDVLUkdsa1M0bldXME5TcHJuVzIzbzZrX1U0YnJ3UVBrNG80czIwZ2hvSHVrS0U5OFhycUwzSzRGMi04Y003SlgwZkg1QlhocTB4Z01nMjF2YXowWlpoQTREam56Rkg2RkdSbEdiWWYtaTBETTFnVEFTcGxsVHo4cXpzX1NXRGg5a3AxZG5pTGh5QXBOS0t0c2VwTlMzNlFsLXNJY0ktZHg5MjVHTDJOTnJGbVVDakdmMHRvemNPV0dlNFNsZzMw?oc=5",
-   "data": "2026-11-28T00:05+00:00",
+   "titulo": "Audiência Pública• 27 DE NOVEMBRO DE 2026",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXNoTnBwQVNxWk5Rdk56eXdyaExzTVI5UUhmRV81bXJOTlJPTzlyZXo3QTBzTXgzTDlaNXdZOEFhTmZQYzlzT05ndzlBMFlHWV9acHdZbmFRRTkzZW5yeXQ1N2lJTmhOMmxrU0l6Y2d5eE0wQ3FJYzh4VjZyNUVPZk9mekJJaFZqMno0RnNjWF9KVjRudzE2U0s3OGhZbGlNeFlWbVVfdG5aTHRo?oc=5",
+   "data": "2026-11-27T08:00+00:00",
    "tipo": "pauta",
    "processo": ""
   }
