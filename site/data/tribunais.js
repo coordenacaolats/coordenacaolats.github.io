@@ -1,8 +1,19 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-12T21:57+00:00",
+ "atualizadoEm": "2026-12-13T10:18+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
+  {
+   "tribunal": "STJ",
+   "tema": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026 - STJ",
+   "titulo_original": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026 - STJ",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOX2R3YXVISi1lV0tyNHhsWkx2M0pwc2xsTDY1R3FmMUdob3ZxbmpKZ3NmYi0xa2U3Y25mSVJwMUVGeUQzRnNfSE91LTBaUk1Yd3BfYVVya0lCUHRGS3BZOVdpX0MzWHU0QWRqekdSYlhFT29CVVlrdEVTRXBLSEtEQU1QN0gwOHBJNjFER1JfV3ZKVXlxMkVuUVdUdUZyMEZ1OEhGel9YdkxVOFp2VkhSaDRRamlEckE4LWZ5b3BXcDJOT1dzMlRWMkhlclhtVG1Qem5HdElrMGQ5TmpXa2lOc0Z5TXVYaTJ1WWdGeUtYbVM5STYzSVYzbk1MT0s1NFdvQ2ZTX0pyelFjS1hpR19TSmNVUjVDYVE?oc=5",
+   "data": "2026-12-13T10:00+00:00"
+  },
   {
    "tribunal": "STF",
    "tema": "Entenda: STF vai decidir regras de transição para implementação da jornada 5×2",
@@ -38,13 +49,13 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "tema": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-   "titulo_original": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
+   "tema": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo - STJ",
+   "titulo_original": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo - STJ",
    "processo": "",
    "relator": "",
    "placar": "",
    "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbnBWaGI2VnJiY1BlSDNZci1oX2VtT2hxb25wOGo0WHRuMDlTTmhTWkFnOVRxeHZKX1g2WFNBZzZpVjZyR1pfZUxNNnZJOXRIbktOeWdTQ0I4elpwb1pkOVR2RHR2XzlHaEZ2UDhweDJtczVsVEpma0pfSHhyUThqY0g4eXZBdER4WTUyNWtiNndnbXNqR3dqVXA4b2c4eEpGTm4xRnNZZzNQLWhPWndsQmVaS2dwdmRoc3BXbnpFemstcUFPX0wtdGJqUE9vYWJ2T2oySDd1bFhVMFFzNmRnMDFfQURhdWlFQnJJRW9VcGFmVDk2WDUtUDJvUGVjTGVGNnhaUkU5ZWNvZVluZ0Fraw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZnFPRFVmUm9fTVBMTU1mWTVuaGYxcFJWb2poZVNwaHQ5LXk0bmZINkVjUkVVWVNYZUlfcGxBZVVhUkE2TjNhTTFvWjl2M2FuZUc4TzJnbTJzSjFXSmpnM04wWkdObHJkSkRtUDg3RUVtT0lWQjFmWTl2T2V5cWxTVnNuZzk2b1VIM1Z3SGxpMnBEVGJpN2ZVbDYySVJKelB3dm55RElERzk1TWFFQUVqNHpncUhDLVZGYUdXbkZRbnlpQVJfYlFJWUhYdklodXkzUEgxT0J4T04xb2VuLXdLUGdSTi1SZmFZdnpaZkRPZ3FGNGM4TlVHZHlFczJRUnZfeVF2YnpRRXVCWk5iUkZTUw?oc=5",
    "data": "2026-12-09T18:19+00:00"
   },
   {
@@ -71,17 +82,41 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "tema": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
-   "titulo_original": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
+   "tema": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios - STJ",
+   "titulo_original": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios - STJ",
    "processo": "",
    "relator": "",
    "placar": "",
    "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOejVvWi1qRE9kb25obTBBUVE2cTFyZnY1a09vM2F3UTdYQ1pieG52YUpTS255VzZMeF9BQk40Q0phbTZJQTgyRkpjaXFELUNfakVBQ2FXTXlGV3lCNUVhNVROaC1DaFlFWWw5Z2dSRlMxeHBFa2dLNDhPQWZZTlpUVERPbmRMNEEzVU5sZlo0TzlBZ2lFMEd0cXN5ZjNuTzl0M1IxNVd5T2hWdmtUNFlWQ1BhZjdTOHl3d0Qtd2Y1UG9UTURsVDdzM3hJVmxHeDlVNFIzNmZvUWtiVlZodEV6akhQYUZ2Zk1ZVFVzcUFUb1Z1UWJ3MnZUOTVR?oc=5",
-   "data": "2026-12-03T11:20+00:00"
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWnVYSnZ6cC05dXg0ZTJSRzgyanRBWVVzdGc2THpSN3IteVlFeG1Ib2N6ZTBST0puOTA4Uy00b3JmRzlGSFhRUG55SjllaFdKT1hqUWRMckZ4YlpLcXdJbE1tbnlDaDM2SFE4TmZBMnk1cWhwRlNuNXZtSmt6ZDctTDhFREgwWWkwS0pvU3J1cWl2VmkxQ1dYZE1rRVRoY2laOVY5QWhvTHVWVENXcGdyQkJ3LUpJNFBZV2hzWXY2aXIzNU5OZ1FGNXJMT09BOXRvX1VQc196R0ZMSG9wMGI2NVAtSEdBSXpBOWNLdURwYVlLV0hJRnlYQU1NdHFRckFfQm1OWWx4ZktDX1Bl?oc=5",
+   "data": "2026-12-04T08:00+00:00"
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STJ",
+   "titulo": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026 - STJ",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOX2R3YXVISi1lV0tyNHhsWkx2M0pwc2xsTDY1R3FmMUdob3ZxbmpKZ3NmYi0xa2U3Y25mSVJwMUVGeUQzRnNfSE91LTBaUk1Yd3BfYVVya0lCUHRGS3BZOVdpX0MzWHU0QWRqekdSYlhFT29CVVlrdEVTRXBLSEtEQU1QN0gwOHBJNjFER1JfV3ZKVXlxMkVuUVdUdUZyMEZ1OEhGel9YdkxVOFp2VkhSaDRRamlEckE4LWZ5b3BXcDJOT1dzMlRWMkhlclhtVG1Qem5HdElrMGQ5TmpXa2lOc0Z5TXVYaTJ1WWdGeUtYbVM5STYzSVYzbk1MT0s1NFdvQ2ZTX0pyelFjS1hpR19TSmNVUjVDYVE?oc=5",
+   "data": "2026-12-13T10:00+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "retrospectiva de 2026 aborda decisões de direito privado - STJ",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORkRGdTVnbzdqaDBDNUtud3lpSkJycGpPeUFoeVJmZUt5Z1lERzE3QzBEMEkzUXFodlFHTXhpNGtPaFd6ZnlYYktmWVI2SlRHSURET1BDV0N6RjhtcERtY3I4U0hVZTZPSmE2c2FLZlZSeGVYZldwX0dwUmZCcU5RcW43WTB4SC01bmRtczN1RlFtUDBBano1eHdLVGN2VnVpeHlaaTh0dFdQYmp3TVU4eVpIdnBsZmZNZUtzTEJGalFheXluTlI1VjRQWW85NVB5aWtlaUZTYkJvRnNpYU9GYUlxamJobUREbDlJWjcycm1XR0VxTUZrTTRCdUhUcDZLY1FsclB3?oc=5",
+   "data": "2026-12-13T09:50+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "os casos de maior repercussão de 2026 no direito público - STJ",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPR1Fwb1h6WnhnWUhmTnRBTTA1YzJlT1JyVnpKbTNwakFjcGNfUi05ZVpZX19MTjhWUjZLSFhQOXdKYVEzS1J5aEtiaXBldFZUWE1sclYtWGlwemdYdEEtMWJpeExzZm5YTDlfdVhHczJMX0lueWNrLVJFMjBmTEZ5V2ZZc1BaUDVmRUc5NkpxS0JBTDBvZTlCZmdEbjVNT2d4WTh6Qk1XNUxOdUhqMjd3RTUxR3E1eExLTE5selhvd211NmZWX1pqN01ES0tyZ3ZXWFFWQ2o3MjlFQ29tV3llY1dSN3gtVGIyTkg5ZTNXa2dpS3lHU3FvNklRWVJiblVBdmc4QXpoQ1pvb1NpbGs1eHFwMkQzXzNmWGJIVzlpTFIwZw?oc=5",
+   "data": "2026-12-13T09:45+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "Supremo na Semana destaca consulta prévia a povos indígenas para obras públicas",
@@ -204,8 +239,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2tjOWpJekxHcFd1eGpFWlllRHZGN1B2SU5tN0RSemcyRG82WFhnYWpFUHQxdGhHZVFYWUlkSVdqQ1ZNWHROUndzNnU4dVU0Vjl2Vl9XeTk0bDRSbDZsS0xHYzJra1UzVG8tYmV1aFdTN2tveER0TkZhTVgyNHJGcUZWVHFrRWJ3cmtIRXpYQnVyZ1pGT0Z1MW42a1JwNERkdXV2c3AxTTQ1c0FhdjVDaG8wX3ZlTEQ1TE9xTVhkQWgyQm5vejZ1MTBRSi1uampfVU9vOExIZTJrcG9KeHVPT1JQOXo?oc=5",
+   "titulo": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas - STJ",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX0tlRkZreWRERHNCX3lOZ2xtYVF5TmpfTl9pZlZJb293REphUTdWUWJKOXFHdjFEWE5jQ0xhTmoweUhxSFRReVpjQUxEb19VcC14dm9SYVhWZnVsZzh5RFo5YWtpajBBRlQwTmNleUMzWGdHWmluclFsaF9mVEhPZzhqOHFkOEhpTFRYR084QlZLeVllWDBHb0FqQXlBLTlvaE9JTEpycHVwRm02dlJVR1NUZ1N1VjZfOHVlaTF1VG5GUjFHYUY5RGRaUkJGQWUybjJTR1R5c3JKSTV1TXJGWFA1aGY?oc=5",
    "data": "2026-12-10T22:59+00:00",
    "tipo": "institucional",
    "processo": ""
@@ -276,7 +311,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização",
+   "titulo": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização - STJ",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbEJTRmxXcEp3eTlFMlBEY3lyMnd0MFJTZzZlQlQ5NXlobElValVCZG81R2dJTDNXbTMwRUJ0WEN0cElPNEc3bnBZYUdueVVSbmZxTVJSem9vaG9sakctRlZrcHRvQWU3NWFDeEl4czZvdWh1Q001SDUtNm5VMk1JRmNpQ2x1d3VOTkJJa0xVS1pfVHRhcUpCMDhueEpJdTVIMlVMWklWbEktQjJGM3k2YjdZWUk1VWdrR2lMcGlZSEE1cUF0X1hCLXB5cGxpWWNxdzVBQ0Y5U0pxcFZaZC1Bd1pQcnVhTnhKdXdfR1NCeGZVd0lhaU5wNzJFSWJnbmVGVW1MYUVKOA?oc=5",
    "data": "2026-12-10T18:14+00:00",
    "tipo": "institucional",
@@ -288,6 +323,14 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMG1NNUJwSmJhVlJKWlozR2g5ekxTQ0ZXNXRKWHhVSHFKYmRVOE4wRF90V3UxVHI0bXZrbWRiSmo2eWlJYm9GWmlVMG5SMUtPeEdwdG8xVFdndzMwME9LOWh6aWhrY2NOX2piWGlwd3NVTEQ5QnlfSXR6VlE3dzJRQjM4ZlhhMHpPSDJ2UV8xdUh6Y01fbnl2Q2tGYWktbkFWVTlQdmhPWkRVYkNuN2FJeERuTjc?oc=5",
    "data": "2026-12-10T17:27+00:00",
    "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Aposição do retrato do Ministro Luís Roberto Barroso na Galeria dos Presidentes do Supremo Tribunal Federal.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV2c2cEU1VzVNd3VLRlJGanpKVXNlNmJ6SUtVVmg5QTRyS3ZkdlVMeTZjNWI5UGt5ZjNiYjYtTzF2dmZOYjVUM0ZLZjAzbl9VbXBVVHhkYXY0amhHQkNuSzF0SkRseTNNRVJIaFBucThTY091VDdoV1pvbUZQcVhTMlpaR3NSRHQ1YXBBeE55NDBiWkg3VVRGN0h2OVFFc191R291Mm9IcG1ITUVlME1CbmNZQk9IOHl5UWtEY3VsZmdGandSdmgyVmhyWGthdk91Y19MbHl1Njc5dw?oc=5",
+   "data": "2026-12-10T16:21+00:00",
+   "tipo": "outros",
    "processo": ""
   },
   {
@@ -332,7 +375,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
+   "titulo": "STJ realiza seminário internacional sobre crédito público e crise empresarial - STJ",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa1pCNFlna0NMMXVNbmNEeF84OWhnUkNncm83S3B3bnJOZVh4Z2dmX3k2VGRjeVV1b0VRMGZYQnZ1YkozakRBcHJOeWtMblAwdHVYOG9DTC1uTUoyTUxHWHAwTS1YZnhyOGtISHNkWEFIUkdVSHZlcG1KNFhlQ2Zvc2pULUhvUExsdi11M19OaXNvS3l1NUJvNDZNNmxkVTU2OWZYNWhBMjRNNjFjUWtBWTJDNTVWcFZUTy10cHM2aHNRTjFrZjItQy1FMEp3WUxsdzBBRGZQUkpnUEppbDBaeDh1YjhWaXZUdENydnE3ZmRxTDFa?oc=5",
    "data": "2026-12-10T10:00+00:00",
    "tipo": "institucional",
@@ -344,6 +387,14 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVNsbnZNSjkzdDlXaVo0UVlWeEpybkNGV2Z3Y2VXSURydll6M1NuUHNhbXJxbTljV2lfOFUwRldpbzFUbjFjMndJT2h1czRHQmpUVXNOUXFUOG50V0ZoOVJETGwzX1BvZHlPNUNpeDVTcjFjRXNKQXdlb0VMTUZPWA?oc=5",
    "data": "2026-12-10T08:00+00:00",
    "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF sedia lançamento de obra sobre perspectivas negras no direito",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzQzaEY1UzhLc1RNblpJTnphdkQxeDBGSzBjeGpLelJ3RHhBOFZ3X01nSXRVX18tMEZNSm1GOGhMcUtfVGhaa1pMX1BDbldvb1hMWUNoMlMxNjB4TnNDdTFfeDlYT1lPOTY0b0pWNnM4R2ZwVGhSNXppVDZsbHJ4TXF4cG5kdklrTTJ6YkJfWW1uZnJtYWUzOFhld2h0V3VaWWtzZzhzc2ZhM1py?oc=5",
+   "data": "2026-12-09T23:46+00:00",
+   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -396,7 +447,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
+   "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital - STJ",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTS1LZnNScjdsSWNCcDEwV1phWEpXTnN4ZEFHRXh3S2lEUjhQTDdWLWltQzFiamRfWXlkSl9OOFRkdlJibThoZjFqVThETFFKQ2N6VkVOV1h6YUo3VGZlYlpVdFNIMkRPM010SWw0ZVpmbnY5aTA4enJpMkc1RmgwWWhybzNIUkhtZVRCS3FDeTVEN0ZTeEhBWGVQSmNpcm13Wm45UjBEb2RzYTI4UDd0WXI3VFFkTzRUSWhMdTEyWVNEc1k5cVBWa0FyaDlNdzhtMHh1NmFoQWtsUFRDdlF6Y2x6NWlaRVlCTENCbG9jMUNTVjQ5T2pueGlHYkVxZ1dLSldHYXR5Z2tZdw?oc=5",
    "data": "2026-12-09T19:50+00:00",
    "tipo": "institucional",
@@ -412,8 +463,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbnBWaGI2VnJiY1BlSDNZci1oX2VtT2hxb25wOGo0WHRuMDlTTmhTWkFnOVRxeHZKX1g2WFNBZzZpVjZyR1pfZUxNNnZJOXRIbktOeWdTQ0I4elpwb1pkOVR2RHR2XzlHaEZ2UDhweDJtczVsVEpma0pfSHhyUThqY0g4eXZBdER4WTUyNWtiNndnbXNqR3dqVXA4b2c4eEpGTm4xRnNZZzNQLWhPWndsQmVaS2dwdmRoc3BXbnpFemstcUFPX0wtdGJqUE9vYWJ2T2oySDd1bFhVMFFzNmRnMDFfQURhdWlFQnJJRW9VcGFmVDk2WDUtUDJvUGVjTGVGNnhaUkU5ZWNvZVluZ0Fraw?oc=5",
+   "titulo": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo - STJ",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZnFPRFVmUm9fTVBMTU1mWTVuaGYxcFJWb2poZVNwaHQ5LXk0bmZINkVjUkVVWVNYZUlfcGxBZVVhUkE2TjNhTTFvWjl2M2FuZUc4TzJnbTJzSjFXSmpnM04wWkdObHJkSkRtUDg3RUVtT0lWQjFmWTl2T2V5cWxTVnNuZzk2b1VIM1Z3SGxpMnBEVGJpN2ZVbDYySVJKelB3dm55RElERzk1TWFFQUVqNHpncUhDLVZGYUdXbkZRbnlpQVJfYlFJWUhYdklodXkzUEgxT0J4T04xb2VuLXdLUGdSTi1SZmFZdnpaZkRPZ3FGNGM4TlVHZHlFczJRUnZfeVF2YnpRRXVCWk5iUkZTUw?oc=5",
    "data": "2026-12-09T18:19+00:00",
    "tipo": "pauta",
    "processo": ""
@@ -437,7 +488,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário - STJ",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNa0h1SWN2YXhabmNKWnJvMzZHSDRTdTRUTU5DQXpXX0ZHNnFVZU12R2l1eDFhQjA4aU54ZXAza3VQV2czdHE1T2wxZXQ0bmhyNnZsVHltRmdZMTQxNDlZQkQ2RTY3a3FfejAzc1VpS296UzhZYXRRTDhwM09naVFGN2dpcWt4WEVkbHFuZ09feVFWSW96SkI5UXhvQWNETDFXQUQ2WUVPM0IwVTBGY2hxcGQzQm5JZmxwU2oxY0lLc2UyYVF3c1hzZlFFMEtNcFFaN2QtR1RJRDRleDc2cHZBQVEyN3ZwZWxSVlJYR3RYRFBHbjVodldEaGRxRmhqczJ6eWJxdS1aNVBucFdreW9kTlpoVW9FSHV6bUZldDRRMEw1Zw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNW1GblAxQkN2dzFtWFhfaExpRU5qOWtWV3c0Qi1uTnR2SnpMRVMyUC0zeWtISmR3VjA0TExGZGZfT2ZQOFVhUkNDZEhBOFowS0stek1DT1d5bkdvRTVvamNCV1U2S0Q3VjNoTlpSV0ZmamJFaWFsbHdkQkY3amM1eHQ4WmFlbEpRa19BT1BWSjJmT05pMTNJV0xJS19QYThqdzdZVjVja0ZSZ3pGbTNfNXpVWTd0N1VSNzR2M2VpODJ5VGtjdTlpMWNXanZSSWRfbEZZYnZrb0I1NW9nZ0NSUzN1Z1dXb2Q2N2w5SWNyY0JseDVkSmlWVHl3aC1rR2xSNlpDYkljcUNaUzJsZUJtb0h5TVBZMkhzdGFBX21rSVI4UQ?oc=5",
    "data": "2026-12-09T15:21+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -468,15 +519,15 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZ0RTdjZZSHZOak5QbGZTYjdnTFEydXZ1NDFVaHppSXQyLW41Y29HM1FjemRnNWpwT2dIdnZtYkM1cGdvUWZlX19VR3NtdERldUx6eHlSNU5IUGpkRnFfb2o3WVJIbzdBbk54RHJlemJidGh3WEtpUThidWdkWGFTQjA5QjBuN3lWaEpobkFMNTJ0RWF5c3lBOG41NTlPMXRIU21ENlZ2ejFlT3ppcWxmV2I5dkFWSlZRNGNPTXJTRTNSWHJGRlRMLTVRRWwyQ1NkQ0JxTV9VT29vRUtJWXBDN1BjS3VoYXlzS2VQSTVQVU9iOUhXNFd3c0FLbTNFaExhc3FTMWt6TzRLLWp5?oc=5",
+   "titulo": "Mantida condenação do humorista Danilo Gentili por ofensas contra deputada federal Sâmia Bomfim - STJ",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQzNuZ053LVlzMERuZDZ1MWczdW53Ulc0dHJlMTBIZExBd2ZOa1Nsb0l5NVNkTUlROEJDZ3dEVm5pMVJxUk1mQTBBX1ZLeV9PcTEyVDdMUVZoUzdLamxCNFFBbThGSXpTTTRIQmxiNnBSQVdVbGdveFBRcmdUQzNweWQ4T1M0S2pwa1BMZC1mczhEVnBqaWxKYmFOQkZHYmNRaUZ3ZVlfU0ctZ3ItV0gtaWswWEZvZFNGNHcybHdhS0l0TVk1N2pQeC02UkVEZXY4MDRpYjVCdU1HZkpvU0pXMWluTjNpbVd4Z3QtalpDZ3ZGSmZ3N2tGLW00WW1ZNlJBTGUwN0c5bkVreEFq?oc=5",
    "data": "2026-12-09T10:00+00:00",
    "tipo": "decisao",
    "processo": ""
   },
   {
    "tribunal": "STJ",
-   "titulo": "Milhas aéreas integram patrimônio do titular e podem ser transmitidas por herança",
+   "titulo": "Milhas aéreas integram patrimônio do titular e podem ser transmitidas por herança - STJ",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa1lSb2NySkdtVDV3Y21UdzBzM0dISmRhVmxRMGtxZVg5dXlia1d4X3BXalBRNm5RbENYT0VWY2dZTVMtdmFlUExPZkNHNGlpdmdhRDhQQlFWV19WSm5qZVQtZDdNQ0F2R2tyVmJubzc2VmxUdkhIRk1EOUFHV0kzRnlXbzNGcEF4VWMwVEE3bWRVU1N0WFdZLVRodmE5QnRwTjhRMEFwSk9Bb2UwXzI1VGFtd0VpZVVweURhZWJuSVJrVWdqRjRnXzNyMEZmMkV3ZG44eDF4dHBCZUY5OHpUSTVsbzJQb0FUd3Q0NHpJTTd5MDFrbExTRnlR?oc=5",
    "data": "2026-12-09T09:50+00:00",
    "tipo": "decisao",
@@ -516,7 +567,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
+   "titulo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC - STJ",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdG8xX0RsQlp5QTBiQl93Wmt6b3ZhWmRKZTNLS09mTDlVRTFHZHFXV25zbElva0xLLVIycGdfLThjalh0bDByY3cwVVRNVnlDblM5RmljalE1WlAzVS1qc0duNVRBcm1qOVVtTHBwcGZNNDRMSF85dHlGb0RBNlpibGc3LWgxLUw2SlFXbkhZV09WVHpZaHFVZnhsRml2Tm9wZm9iZ1RSS3VVWGlkUUVIUnBBNDNIUHRyZmI5dUk5MkVVNHFjdGZMb0NSNXYzZ0NFbjU4QVFsNGZtYW0tUUkzNXd1ZTUtekhFR0JYa0l2SlNNN3ZYaWtEM3dkaVJLeTlPMF9MTXpZbGNwcFB2aklDNmNTcjNrVDlyNVJNUDRHNTZmZw?oc=5",
    "data": "2026-12-07T13:04+00:00",
    "tipo": "institucional",
@@ -540,7 +591,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
+   "titulo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ - STJ",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVDFSWkpXVjdab1FMQlRCTHc2Z2pSZVFTSlA3SmNnUTBkYlRKZkt1VndDTHBiTkJEWlI5NXdod0RwdmlvY3haMmJhYjkyVzVScHJQUno3WUhWaFB6NzdJbzBuWkNvVDREZFN6b0xlX205dFhpb3N4bkRiWm03aUNwZDRIN1Ntb2liQTFnU1lYendlbjgtMmNmQmNveTNfc2tMVnlfa09VLTBFN0JZWlNIUGd4OFRCXzloVk5NcU1yeHdJNXBWSUJZUW9HV01CQmM0RzFnR1Y1Z2V1c2JGMTAzVWQxOUFvSmhRY09xTEtB?oc=5",
    "data": "2026-12-06T11:00+00:00",
    "tipo": "decisao",
@@ -556,9 +607,33 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40",
+   "titulo": "Airbnb volta à pauta do STJ: entenda a discussão sobre aluguel de curta temporada em condomínios - STJ",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWnVYSnZ6cC05dXg0ZTJSRzgyanRBWVVzdGc2THpSN3IteVlFeG1Ib2N6ZTBST0puOTA4Uy00b3JmRzlGSFhRUG55SjllaFdKT1hqUWRMckZ4YlpLcXdJbE1tbnlDaDM2SFE4TmZBMnk1cWhwRlNuNXZtSmt6ZDctTDhFREgwWWkwS0pvU3J1cWl2VmkxQ1dYZE1rRVRoY2laOVY5QWhvTHVWVENXcGdyQkJ3LUpJNFBZV2hzWXY2aXIzNU5OZ1FGNXJMT09BOXRvX1VQc196R0ZMSG9wMGI2NVAtSEdBSXpBOWNLdURwYVlLV0hJRnlYQU1NdHFRckFfQm1OWWx4ZktDX1Bl?oc=5",
+   "data": "2026-12-04T08:00+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Primeira Seção ajusta critérios para valor de indenização em desapropriações; modulação de efeitos é mantida - STJ",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMnQ5QXdXekwyOTdQdkNnMEhTMVpMVy1BSUo0c3dHUnkzUWlBMkRxOTI4Y2tfa0hTcUc1OFlVeGExd2M2ZFRuel9TaC1oUEhkdnl5YTdiZ2ZWQVN6c1liZ21GTEdYTzVWVGZYdndXUXlCY0pfUU02LXBkeWJzNEFSV3AxMjJ6MWVrczdOcUlwdTBsbzJicDAxNU1IQ2YzN1VYZ051WUpzQi1ybThoREJYendKbkd5ZXhMdmF3a3Bqdmt1M0laT0FMREVSRURIc3ZfajF3dFFQVGl0WXdtRXNDT2JYeG4tRjZOakxERFBPSVJqLXJkSk1YLVN1TnJFQVJ2dDAtbnZ2cGtTajE2d05PMk1wcnIwaE9vY0wwNFlB?oc=5",
+   "data": "2026-12-04T08:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Terceira Seção transfere sessão ordinária de 3 de dezembro para o dia 9, às 13h40 - STJ",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOejVvWi1qRE9kb25obTBBUVE2cTFyZnY1a09vM2F3UTdYQ1pieG52YUpTS255VzZMeF9BQk40Q0phbTZJQTgyRkpjaXFELUNfakVBQ2FXTXlGV3lCNUVhNVROaC1DaFlFWWw5Z2dSRlMxeHBFa2dLNDhPQWZZTlpUVERPbmRMNEEzVU5sZlo0TzlBZ2lFMEd0cXN5ZjNuTzl0M1IxNVd5T2hWdmtUNFlWQ1BhZjdTOHl3d0Qtd2Y1UG9UTURsVDdzM3hJVmxHeDlVNFIzNmZvUWtiVlZodEV6akhQYUZ2Zk1ZVFVzcUFUb1Z1UWJ3MnZUOTVR?oc=5",
    "data": "2026-12-03T11:20+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "STJ analisa 45 questões no novo regime de relevância e supera média mensal dos repetitivos - STJ",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS1BWQU11U2dEZWVEVjFVdlhvTEJFWGUtWUxjZGg4UFZySjhDUC0xTkwyMTFydlNaNGR3b2s2RzBjbllZQTVlbG04M2ZaUXFNdUtRYXpzeHdYYlBCSDZJanVCVVRrbW9rdHFnVGd4R3dDWUVCNFJpSHJlRFNnUjdTYV90TmdJVXpqbWpKQ3dxV2hZUzZ3YnV1Zk5tYXdHT0lWMWkzak9iU3BKVlZzdmdlaExTRTBRN2x2aHhCQnpSbDdZSlc1bi1aeTJlbFdEUXVGMjVLZFMyMXVTR0tMeWFKQU1LN1IzOWhnNzBvNi1NMzI5WVRpMUExc0NGdk9VN09fT0JfeHdn?oc=5",
+   "data": "2026-12-01T08:00+00:00",
    "tipo": "pauta",
    "processo": ""
   }
