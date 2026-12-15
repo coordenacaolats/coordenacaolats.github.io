@@ -1,5 +1,116 @@
 window.LATS_INFORMATIVOS = [
  {
+  "numero": 3,
+  "semana": "2026-12-07",
+  "publicadoEm": "2026-12-14",
+  "titulo": "STF veda reforma automática de militar com HIV assintomático",
+  "abertura": "Entre 7 e 14 de dezembro, o STF decidiu sobre a reforma de militares com HIV, a consulta prévia a povos indígenas, a responsabilidade da imprensa por críticas e a transparência dos salários no Ministério Público. No STJ, os destaques são a intimação por WhatsApp na prisão civil do devedor de alimentos e a herança de milhas aéreas. Na pauta, o Plenário analisa a transição para a jornada 5×2 e o STJ vai definir a contribuição previdenciária sobre o rateio do Fundeb.",
+  "stf": [
+   {
+    "titulo": "Militar com HIV assintomático não pode ser reformado só pelo diagnóstico",
+    "resumo": "Em repercussão geral (Tema 1.310, RE 1447945, relator o ministro Alexandre de Moraes), o Plenário decidiu, por unanimidade, que a reforma de ofício exige incapacidade definitiva atestada por avaliação médica individualizada e homologada pela Junta Superior de Saúde; a condição de portador do HIV, sozinha, não basta. Para o relator, presumir a incapacidade de todo militar assintomático ofende a igualdade e a vedação à discriminação.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-proibe-reforma-automatica-de-militar-com-hiv-que-nao-apresenta-sintomas/",
+    "tribunal": "STF",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n03-stf.jpg",
+     "alt": "Ministro Alexandre de Moraes fala no Plenário do STF, ao lado do ministro Dias Toffoli",
+     "credito": "Sophia Santos/STF. Plenário, sessão de 10/12/2026",
+     "fonte": "https://www.flickr.com/photos/supremotribunalfederal/55708797463/"
+    }
+   },
+   {
+    "titulo": "Povos indígenas têm direito à consulta prévia, sem poder de veto",
+    "resumo": "Na ADI 5905, ajuizada pelo governo de Roraima contra os decretos que promulgaram a Convenção 169 da OIT, o Plenário reconheceu, por unanimidade, o direito de povos indígenas e comunidades tradicionais à consulta livre, prévia e informada sobre medidas que os afetem diretamente. Segundo o relator, ministro Luiz Fux, a consulta deve ser feita de boa-fé, mas não confere poder de veto nem exige, em regra, o consentimento dos consultados.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/povos-indigenas-tem-direito-a-consulta-previa-sobre-medidas-que-os-afetem-decide-stf/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "STF anula condenação de emissora por críticas de apresentador a policial",
+    "resumo": "Na Reclamação 78354, por 6 votos a 3, prevaleceu o voto do relator, ministro Edson Fachin: a condenação da emissora paranaense desrespeitou as ADIs 6792 e 7055, que exigem intenção de ofender ou culpa na divulgação de fatos sabidamente falsos para responsabilizar a imprensa. Ficaram vencidos os ministros Alexandre de Moraes, Luiz Fux e Dias Toffoli; o TJPR deverá decidir de novo à luz desses precedentes.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-anula-condenacao-de-tv-por-criticas-de-apresentador-a-policial-acusado-de-homicidio/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Consulta a salários no Ministério Público não pode exigir identificação",
+    "resumo": "Na ADI 7892, ajuizada pela Abraji, o Plenário Virtual acompanhou por unanimidade o relator, ministro Gilmar Mendes, e invalidou a regra da Resolução 281/2023 do CNMP que exigia a identificação de quem consulta a remuneração de membros e servidores. Para o relator, os dados salariais são de transparência ativa, e o cadastro prévio inibe o controle social.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-derruba-exigencia-de-identificacao-para-consulta-a-salarios-no-ministerio-publico/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Rondônia não pode exigir licenciamento ambiental para estações de telecomunicações",
+    "resumo": "Na ADI 8003, relator o ministro Dias Toffoli, o Plenário Virtual declarou, por unanimidade, a inconstitucionalidade de normas de Rondônia que exigiam licença ambiental e taxas para estações rádio base, por invasão da competência privativa da União sobre telecomunicações. A decisão segue a linha já aplicada a normas de outros estados, como Pará e Bahia.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-exigencia-de-licenciamento-ambiental-para-infraestrutura-de-telecomunicacoes-em-rondonia/",
+    "tribunal": "STF"
+   }
+  ],
+  "stj": [
+   {
+    "titulo": "Intimação só por WhatsApp não autoriza prisão civil do devedor de alimentos",
+    "resumo": "A Quarta Turma, por unanimidade e com relatoria do ministro Raul Araújo, revogou ordem de prisão expedida na Paraíba: o caráter excepcional da prisão civil exige a intimação pessoal do devedor (art. 528 do CPC), por oficial de justiça. Para o colegiado, as resoluções do CNJ sobre meios eletrônicos não afastam essa exigência legal.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/14122026-intimacao-do-devedor-de-alimentos-apenas-por-whatsapp-nao-autoriza-prisao-civil.aspx",
+    "tribunal": "STJ",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n03-stj.jpg",
+     "alt": "Fachada do Superior Tribunal de Justiça, em Brasília, ao entardecer",
+     "credito": "STJ (CC BY 2.0, reduzida). Fachada do STJ, em Brasília",
+     "fonte": "https://www.flickr.com/photos/stjnoticias/5187589222/"
+    }
+   },
+   {
+    "titulo": "Milhas aéreas integram o patrimônio do titular e passam aos herdeiros",
+    "resumo": "Segundo o STJ, os pontos com valor econômico integram o patrimônio do titular e se transmitem aos herdeiros com a abertura da sucessão; é abusiva, à luz do art. 51, IV, do CDC, a cláusula que cancela as milhas com a morte do participante. O entendimento diverge de precedente de 2022 da Corte, que havia validado esse tipo de cláusula.",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa1lSb2NySkdtVDV3Y21UdzBzM0dISmRhVmxRMGtxZVg5dXlia1d4X3BXalBRNm5RbENYT0VWY2dZTVMtdmFlUExPZkNHNGlpdmdhRDhQQlFWV19WSm5qZVQtZDdNQ0F2R2tyVmJubzc2VmxUdkhIRk1EOUFHV0kzRnlXbzNGcEF4VWMwVEE3bWRVU1N0WFdZLVRodmE5QnRwTjhRMEFwSk9Bb2UwXzI1VGFtd0VpZVVweURhZWJuSVJrVWdqRjRnXzNyMEZmMkV3ZG44eDF4dHBCZUY5OHpUSTVsbzJQb0FUd3Q0NHpJTTd5MDFrbExTRnlR?oc=5",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Quinta Turma determina novo júri por organização criminosa no caso da psicóloga",
+    "resumo": "No REsp 2.209.644, relator o ministro Reynaldo Soares da Fonseca, a Turma aplicou o Tema 1.087 do STF: a absolvição pelo quesito genérico quanto à acusação de organização criminosa armada foi considerada manifestamente contrária à prova, pois a defesa só discutiu autoria. A condenação pelo homicídio da psicóloga da Penitenciária Federal de Catanduvas foi mantida, e o novo júri trata só da outra acusação.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Prescrição por ofensas continuadas nas redes conta da última publicação",
+    "resumo": "A Quarta Turma manteve a indenização de R$ 20 mil que o humorista Danilo Gentili deve à deputada federal Sâmia Bomfim por publicações no X feitas entre 2018 e 2021, além da remoção das postagens. Para o colegiado, no dano continuado à imagem, o prazo prescricional começa na última publicação ofensiva.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/09122026-mantida-condenacao-do-humorista-danilo-gentili-por-ofensas-contra-deputada-federal-samia-bomfim.aspx",
+    "tribunal": "STJ"
+   }
+  ],
+  "pauta": [
+   {
+    "titulo": "Plenário Virtual julga a transição para a jornada 5×2",
+    "resumo": "Em sessão virtual extraordinária de 14 e 15 de dezembro, o Plenário analisa as ADIs 8041, 8042, 8051 e 8052, sobre a liminar do ministro Flávio Dino que fixou regras de transição da escala 6×1 para a 5×2, como a distribuição das 42 horas semanais em cinco dias. A CNI também questiona o decreto e a portaria do Executivo que regulamentam a nova jornada.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "STF definirá cálculo da aposentadoria de pessoas com deficiência após a Reforma",
+    "resumo": "O Tribunal reconheceu, por unanimidade, a repercussão geral do RE 1597638 (Tema 1.497): decidirá se a média dos 80% maiores salários foi mantida para pessoas com deficiência ou se vale o cálculo sobre todo o período contributivo. Ainda não há data para o julgamento de mérito.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-vai-decidir-se-calculo-da-aposentadoria-de-pessoas-com-deficiencia-mudou-apos-reforma-da-previdencia/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Primeira Seção decidirá sobre contribuição patronal no rateio do Fundeb",
+    "resumo": "Com a relevância reconhecida no REsp 2.270.423 (Tema 1.487, relator o ministro Sérgio Kukina), o STJ definirá se incide contribuição previdenciária patronal sobre o rateio do Fundeb e do Fundef pago a profissionais da educação. Os processos sobre o tema estão suspensos em todo o país.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-primeira-secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-fundeb-e-do-fundef.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "OAB questiona aumento de custas na Justiça Federal e no STJ",
+    "resumo": "Na ADI 8057, o Conselho Federal da OAB contesta a Lei 15.498/2026, que elevou as custas na Justiça Federal e no STJ; em outras duas ações, questiona a destinação de custas a fundos do MP e da Defensoria e cobranças de certidões no Rio de Janeiro. O relator, ministro André Mendonça, pediu informações sem analisar o pedido de liminar.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/oab-questiona-no-stf-reajuste-de-custas-judiciais-e-destinacao-de-recursos/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Rede questiona lei mineira sobre repasse de emendas parlamentares",
+    "resumo": "Na ADI 8070, distribuída ao ministro Gilmar Mendes, a Rede Sustentabilidade contesta a Lei estadual 26.081/2026, de Minas Gerais, que, segundo o partido, impede prefeituras de verificar a regularidade de beneficiários de emendas.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/rede-questiona-no-stf-lei-mineira-que-limita-exigencias-para-repasse-de-emendas-parlamentares",
+    "tribunal": "STF"
+   }
+  ],
+  "geradoComIA": true,
+  "email": "pendente"
+ },
+ {
   "numero": 2,
   "semana": "2026-11-25",
   "publicadoEm": "2026-12-02",

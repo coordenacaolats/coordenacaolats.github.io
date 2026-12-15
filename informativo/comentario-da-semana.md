@@ -1,4 +1,4 @@
-<!-- Informativo LATS nº 2 -->
+<!-- Informativo LATS nº 3 -->
 <!--
   COMENTÁRIO DA SEMANA — Informativo LATS
 
