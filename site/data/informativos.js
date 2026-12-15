@@ -108,7 +108,8 @@ window.LATS_INFORMATIVOS = [
    }
   ],
   "geradoComIA": true,
-  "email": "pendente"
+  "email": "2026-12-15",
+  "emailCampanha": 9
  },
  {
   "numero": 2,
