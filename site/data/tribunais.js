@@ -1,8 +1,19 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-17T15:34+00:00",
+ "atualizadoEm": "2026-12-18T00:08+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
+  {
+   "tribunal": "STF",
+   "tema": "STF avança em julgamento sobre critérios para esterilização voluntária",
+   "titulo_original": "STF avança em julgamento sobre critérios para esterilização voluntária",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTA1ZEpPRFR4REJMc1o2b1V6UG1xb25XeWJPSzM0ZU9DTjVVNXcyei1rWm9yMzhBc2E1bXhPNjFJQ2o2TnFPWnh1T1U3bnFVS09oVVJNQ0NxS0d0V01MZXpuN0tTN3BMMnNsWG94NHZvV2lZMkxXNjk3N3N1NEw5dkl4NVBYcFE2NUI1cnF0a2FlTTA5YzFPX2pQcnpSLUkySldIQmJGU2sxdnhmazdtX1A4dw?oc=5",
+   "data": "2026-12-17T22:16+00:00"
+  },
   {
    "tribunal": "STJ",
    "tema": "Relator vota para exigir que consumidor comprove tentativa de solução com fornecedor antes de acionar a Justiça",
@@ -68,20 +79,41 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaThPdWhHTHBYM1NxVmF4N1NJemxDbzhVS2hSVmFPN1FBdDBtWm1FbC1JMGxNTDBtaE9JVUs5SnNnOG56ZWVVdlBmQWdoNERINHJGOVJJUzVET0g4Z3lzOF9td2x0VzZud0VoZ0hfdld4eW8ybEpSMVp0aEQ2WWd2dmFENFQxODBWRU9QeEYwUHVFTGNOZm5LS1ZyVGFVYS1xRlY3V0pETkNaSWZtRGJjZS1uX1U4cVZtMk5zSnNYWUZuemZXQTI0MlU4RDlZQm9pVjFuSWhQdm1kUG1aS0wwc0VKVm9ydGVvd3JBQVYzM2xCVW9SR0IzTEZqSHpoN1hVazVHbk9hNm84LVlMUGdaSF93YzNHX2c?oc=5",
    "data": "2026-12-13T10:00+00:00"
-  },
-  {
-   "tribunal": "STJ",
-   "tema": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
-   "titulo_original": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaXJPVE5VbGJaUERkOE12OTl2YWNzcExJVVNQUkpoMnBoQTlyb0hEQTVOelZDbXBnSlV5dzBiSENpTTNPel9ZdE1ydGNDdUxzd2VpVjlOcVB0QUlsSmZaTzhFQ1lXV1VIaGFQY3MtRnZ2LVdydWZrMC1vZnJkd1VxX1NfZ1UwTEllNGYtNWZrUXJrOWU4dmZfM2tUMENoQ084LWdoeGE2SHNUR0J3TjJYbGVqSTY3d3l6MzRoTnB3M3BxR2RCNUlQejRtcjZVeFFEWVdmQjhvTll1SUdwdmtaLXNQOUNGcGU3RE9ZMzdKS18yQ0JReU5Od3cwaWNTN2pnMVJRSUo2dDVIcndoQUpYUnBLS2VtNUJLbUE?oc=5",
-   "data": "2026-12-11T10:05+00:00"
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STJ",
+   "titulo": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPYnJZWmMwNmRvMzJpczEzejZZTHM0NDV5WF9VU2E4eGhNYmRXVm44OWN2TG5DSWF1S0pHV3Faa1oxal8yd3dQMFVlWXdPUlg1bXpRZnpvNWtDT194X3ZMb1BUcDdvLTBTdXdlNFlGWmlTc1A4Rl9wR3lzdGEtajAtWm5jZmRGcVlSbkJHUW5ldG1GWk03N0Y5YjFONzN3YW9tbVpNUkhXOHFZV2xlaTBhZmNRQlhSTm5Ed2xvNG9IMDkzV21sRzZKX2xMeG9McFhhMTAxWFJMb2hha2t0dXczSjM5SlZhanVkVmRGLXRMTHp3UmJEMHdOQU42V0ZQYm82RnY5Q0pqWkVNQW8xZktkcVpQUzZLeW84eklfbzR1M1E?oc=5",
+   "data": "2026-12-17T23:21+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF autoriza prisão domiciliar para Rodrigo Bacellar, ex-presidente da Alerj",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2ZlLWtDTkFvS2RpSGFpcmtHTHRUU3Fpb0h6RHdxb0ZSZVdpa2JNTzNhamVhWjFwd3dESVNmampQZzJreDBHM0V3V2J5ZGpwQ0hmUklzOHp2WUZXX0F1UWpVX2ZwWTRtNUowbFQxR3JMVlM0anFxQ0hCUzNuc2dBNzZFMFJPdC1mNE94bnpUZmhUNzVWblNCWjQyWllUV3Jna2tNSmREcDljdEV2dzktYUo2b2JCTVNYVlE?oc=5",
+   "data": "2026-12-17T22:42+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF avança em julgamento sobre critérios para esterilização voluntária",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTA1ZEpPRFR4REJMc1o2b1V6UG1xb25XeWJPSzM0ZU9DTjVVNXcyei1rWm9yMzhBc2E1bXhPNjFJQ2o2TnFPWnh1T1U3bnFVS09oVVJNQ0NxS0d0V01MZXpuN0tTN3BMMnNsWG94NHZvV2lZMkxXNjk3N3N1NEw5dkl4NVBYcFE2NUI1cnF0a2FlTTA5YzFPX2pQcnpSLUkySldIQmJGU2sxdnhmazdtX1A4dw?oc=5",
+   "data": "2026-12-17T22:16+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Miguel Godoy integrará o Centro de Estudos Constitucionais do STF",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcklqZk9xOWtCNURjQWNHMl9VR1FvcU1IeWgyQzF6THdaQjdkTFU0VkJEdkg5cGJNZHF4S2N5ZEZMYUlQOTZLZE04SzZVdGxUeGlzNUl3cmcyUVZGcVF6U2E3cFVjam9TeWxVLS1lUUtVd2oyaDJFVzBJaVdidnhPMVBtUFhHeDQ3cy1QZDRmbWhXUXZjaUdfUjZaYVFZUnlESkI4ZDRyTHl5Y05N?oc=5",
+   "data": "2026-12-17T17:34+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "Dosimetria: STF inicia recálculo das penas dos condenados por atos contra o Estado Democrático de Direito",
@@ -109,7 +141,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Filtro da relevância é tema de documentário do STJ",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX0czWFE2RWF5bHY0Uy1jQUFYRmFZQThyQVJheVlUaTFvX2RWSU1mM2FBYUdRWGRxdUlEd3BpcHd5TVhKcW4tS2pnQ1dYV0paUWh5c3hLNkJveU5rVFFjeFBFZzB2eTVRYWM2S2Q3UGZJbGk5bWlBUjNyeWZNNTdhS1M0NWpRd2Vmd2RfZzZFRDlhdHFqMmQ5cUxqOGVpdWkwX0hRM0JpN2RzWkZFWUdqeEp6TXQwWC1jeUtVeWRBNTdIcUlWRzh1TUYxeXd0RE9hSkNOV0QyaTVDNFI0bjR5M0FMUE5EMzM5aGJIWDNYNEU1c0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNUdRTEZCa0RqSGlBdXgtTlpMdlE0X3ZTMjdpdHNQdDJkYUxsaTF3QVQxYUJ3NGlpWmdicExxVHQyT3lrZVJvWVlxUGt3RTZHS0d3ek9MLUJzajhTR2p0NGJkanpzbndxVUpHZVZWa19sNUVIMnVxV1F6bk54WUZpbGVibGtmbmVmcFVZRm12a3ZmLXFqZllrRlhrSnVEaWtCUzhrX0tJTERmYjdjaFJ4TlpGaU56dUxPYlFvZE1BTlZMT1pYRlJSejBRODBWWWZKaHlGT0wwWmU1Yi1DUGtVdlR4OVh2MEplRkRJOXBHV0p4TDA?oc=5",
    "data": "2026-12-17T10:35+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -252,7 +284,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Prisão domiciliar para mães visa proteger a criança, não a presa",
+   "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQlZVVW5DYlZFY1ZSVk9MTzl6ZURJaE1iR1hSXzAzZUJGNWtGX0JuV2pqWjk2YW50NEdXNkl2WlR3OGlZRnBPWkVMWHc3ZG1ReGV3d3JwNHQ3SFpaNzc2TkUzb1RUdEFkeWU1V0l0cEktSWpiZ0doVVJxa0w2bGR0OGR4MHByRS1CM3VONkp1UjFJNHRvak9ncmZzRmZNZ3JoYTY2VUhodEs5QnUwMm9hejlCU2pCaWkwS05jRmVjSTE0bHpPTHFhSWJzX2Jyc293eTZLOUYyajdOTW0zT01GNU4tdzVtR0Rvc1EzRGpXdTVMZEpfb3pCWi1BbW1TSXFRaFA3VkJvd0xrM0FheElxTHhoLUZjdw?oc=5",
    "data": "2026-12-15T23:12+00:00",
    "tipo": "decisao",
@@ -356,7 +388,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ Notícias aborda decisão sobre indenização por falha no airbag",
+   "titulo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWczOHpsX2hueFZYS0QwRG90bUJKNGljNzhzSEJhNHNOUGphcHVKczZyd1NBbDN0OGhNSUJ5M0Q1MWFVRFpiLU82RGg0VmM2TS1tMm1MY1pGbzYxMkR4MUt3NDhpRC05bnBLVFpIQU1Pbnp0ODBINHc2VGZtZWkyTzZONFRPVE5GYmJSWVBRWXNJSTRLOEFGUEtvcHRXbHl5MTFsTm9ZMzhvMXNlcE9NSnlyNGdaejNQSTFIb0lUX2dJaUNUaXB0TVhaanRnZ2tyeURNeEl5ZGU1aW5HR2JabDBmdEE0d0E0X3hKVmFMWEhFaU84VVFLSjJR?oc=5",
    "data": "2026-12-15T10:45+00:00",
    "tipo": "decisao",
@@ -392,14 +424,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHBiZ2xOUW9sTDFkYUFSYU83TFFrakZBZC1vMm1BY1hYd2ViODd5YmItTUVMQWdibTVBX2dTYldPeXZEdGFBSWZDbW1lTTlsSFAzUVYwT2E3UmxwR1ltcGd2R2pkSzdWaTEzM01QT3BBYTVhVUhlT01LTkFxb0V2eUs4azZrV3I0WTFvZmRaNGVGR19uQ2h2WjlxejFnZW9kbUF2aHlkUEQxVVNBUmVTektpdUhfcV95aDJwWlA0ZVZYNnBwRXY1QWt1aWtmZnA2dldjVUFUTnM2S1J0VU90WVJMSVp4Y3lXYkJjZFFiRzNyVW4yMjdjMGN1SWc?oc=5",
    "data": "2026-12-15T00:16+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Podcast Suprema discute contribuições da experiência acadêmica internacional para a pesquisa científica",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcnZ6ZGtSSDBnSGJ0blhNMTBzRE5GeGxzX1AxZVQzekE4eVdrSFVQZzR5VWJEeEdPYmw0T1pHVkhWWU9zUkFPYlZRUFVIcTk2eGcwNVVidUhGTm5rM3FHdjVJVU5LYTQtenp2bVlBTWlyVDVrZ1Njd08ycWhaMGEtS3lQdGl0c0xBTGxLc091T3cxZ1dydGprcmd2NnYyRkkwOTU0WDBDRF9GcTFXYnk2SzEySDlvdzcwZUVUNkJ3UklCRkwzQWdXbkpPaHhPcTl4QzllOHBLaXFLd0N6Tm9j?oc=5",
-   "data": "2026-12-14T21:04+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -456,14 +480,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLWREU2FjazRJQUJUSGJTZTQ5eXFnRUZZTmMxVXVBTlJrQU5KY29qVjdLbUhFOEVEcFdqM3BqXzNXY211OExQN0lRb2RFenQzcW0wU1BTX0F1dFFJV1cyZEpmbHQ5bXFnMUpidUU5Q2R5ZGprWjBqaEhPMzhrVUFZc3c1bExaaWNFbi1qZWl2ZXZFS1h2NjdBSjU3SW5wMXgxdjM2LVQ2ZExuN1VKdkxlSzFSdDVMZXpwQkFrTk1Ic3lXLXk1RHAwUmRsaDZWSDlmcnc?oc=5",
    "data": "2026-12-14T19:45+00:00",
    "tipo": "nova_acao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Assinatura de Acordo de Cooperação Técnica com a Receita Federal. Tema: Pop Rua. Local: CNJ.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLVU0SUU4ZVBwWGM1QnZ5Yl9TcHNXUW1CcEFKSUJnbGx1VWlpSmMyRDdWeDZrdWdwcHcxUVJHNTE4Vzd4MXI5Y0U0ZGNEY2xBeE8zREJ4S1B6c1RacUR3Y2U3UGNUMVBMTlRwanVsVWw0RXVYNGZHLUZKRTlyTld3SDFZZlg3RGVRaEZ0bWhxOGs1U2E4VlU0aFF0eTA3dmY4Z0hpMExqSi1fampHQ0hMOWczR1M3dXQyRUJxUkxWdw?oc=5",
-   "data": "2026-12-14T16:28+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -525,7 +541,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "os casos de maior repercussão de 2026 no direito público",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPR1Fwb1h6WnhnWUhmTnRBTTA1YzJlT1JyVnpKbTNwakFjcGNfUi05ZVpZX19MTjhWUjZLSFhQOXdKYVEzS1J5aEtiaXBldFZUWE1sclYtWGlwemdYdEEtMWJpeExzZm5YTDlfdVhHczJMX0lueWNrLVJFMjBmTEZ5V2ZZc1BaUDVmRUc5NkpxS0JBTDBvZTlCZmdEbjVNT2d4WTh6Qk1XNUxOdUhqMjd3RTUxR3E1eExLTE5selhvd211NmZWX1pqN01ES0tyZ3ZXWFFWQ2o3MjlFQ29tV3llY1dSN3gtVGIyTkg5ZTNXa2dpS3lHU3FvNklRWVJiblVBdmc4QXpoQ1pvb1NpbGs1eHFwMkQzXzNmWGJIVzlpTFIwZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNYUpIc24tVWRIUXQwVUd0elFqTk5iWm9JVjdaSFByeTA0NDI2Y056M3VURWpBWnB5OTI5V0UxWERrbTVvTXZNOTZ0NmNCSURoX2p6U1Y3UHBHalpJaGhSODNKeEllT1lVZ0I4WVJlSFN0ZnJrY0dwSnJVaG5nQms5SlU2ODllR19ZTW9uLXBEbkljUGdVSC1hSDhTbkp5WXNzR3B0Nkptd3dOVkxlLWk2YkEza25aT05hdzkza2xhb0w1MGxaUnlNdFNmWEtNeUFjZU5iRWVNNmhkY1IzOVhGOXg0NlZXNTBtaDFpRzlHWVJqZEQ2eXNMSmozMUoybF9VRHJuSl9zWnNTVDhkSU01RXB2RUtuVU5uSnlvX3B3blNjZw?oc=5",
    "data": "2026-12-13T09:45+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -568,14 +584,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYlQ2aG1WVWFGVzZ0REt6NjRSVnlVVlB4akRJVjlCMVlpaTVUYXNvWlEwSUdwUnk1QUdiQlllQlZfX2hXQ2cxWV9hSTkxYjlfdWZSbUFpaE55TXM4V3JISUlxSUZUUTV4TXVFekxodFpuaGpVM3FtRVBKX0tqVE4xZWlfdHZTcTZCYko0MzV1UTR5RENDN3U1ZnZBcmdpMVM0cnA2Umw0aVBIT0JXWm1CeGtON0sxMHNST29vLWhJakw5NzdHT3d1QjFWNzYwZ3lsdDdVelU3anlxb3c?oc=5",
    "data": "2026-12-11T10:50+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaXJPVE5VbGJaUERkOE12OTl2YWNzcExJVVNQUkpoMnBoQTlyb0hEQTVOelZDbXBnSlV5dzBiSENpTTNPel9ZdE1ydGNDdUxzd2VpVjlOcVB0QUlsSmZaTzhFQ1lXV1VIaGFQY3MtRnZ2LVdydWZrMC1vZnJkd1VxX1NfZ1UwTEllNGYtNWZrUXJrOWU4dmZfM2tUMENoQ084LWdoeGE2SHNUR0J3TjJYbGVqSTY3d3l6MzRoTnB3M3BxR2RCNUlQejRtcjZVeFFEWVdmQjhvTll1SUdwdmtaLXNQOUNGcGU3RE9ZMzdKS18yQ0JReU5Od3cwaWNTN2pnMVJRSUo2dDVIcndoQUpYUnBLS2VtNUJLbUE?oc=5",
-   "data": "2026-12-11T10:05+00:00",
-   "tipo": "pauta",
    "processo": ""
   },
   {
