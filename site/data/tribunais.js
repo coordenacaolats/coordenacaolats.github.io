@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-19T14:51+00:00",
+ "atualizadoEm": "2026-12-19T23:42+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -37,17 +37,6 @@ window.LATS_TRIBUNAIS = {
    "data": "2026-12-16T21:48+00:00"
   },
   {
-   "tribunal": "STF",
-   "tema": "STF conclui julgamento sobre validade da Lei da Dosimetria",
-   "titulo_original": "STF conclui julgamento sobre validade da Lei da Dosimetria",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX19QcWpXbTZ4djFtbm8wS1NTODlQdXYtVTI1OU50Q1kycGF5THBvTzNtYURaTHJXbkNWb3FucGp6ZFdmOF9OMzNfSm9UZjVieGVDdHI1UFRYblVjUTIzVzI4RkpKeGVhZXYzNlRzTzRhMEFrZ2h0MmM0bFNVRnU5YktJTDZiaWV6bDRZMnBHWnhkaVQ2U1FQYWtZR1djV05LakpUbFFCTHl6QkJwMUs4LVU0N0RrektHN1lnMldFWV9GTjIxYUhJSDVoVGRtZ2dJUlB0aTBkRHRvYkk?oc=5",
-   "data": "2026-12-16T14:55+00:00"
-  },
-  {
    "tribunal": "STJ",
    "tema": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
    "titulo_original": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
@@ -60,6 +49,38 @@ window.LATS_TRIBUNAIS = {
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STF",
+   "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
+   "data": "2026-12-19T15:00+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "- Superior Tribunal de Justiça",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGtPdVlxc2xERE01dElETXJMbzF0Mk52SWRBaVFIbXpUQVZOZnFEVG11cnZ0NEdqMUx6MmtKLThhNWlKMlhhdThuOHp1U2EzLV80OHVTSFNuS2RNWW9nbHFKbHZFdWg1NzZ3U0JNNXpfT1l3VDlRWG14SWNjbnRPYllPemVpaUl2NnMzUjd3?oc=5",
+   "data": "2026-12-19T14:36+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Câmara de Conformidade de Precatórios vai prevenir irregularidades e ampliar segurança jurídica",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOXJwX0V0a0hjX0VRcHYtYnVzaWppbkxNcWJQaW5KWHN2bGRyOE5fdnpYRzZ2dWVGWjBhbDJsT3o4Z1JPcG02VjRrVUpPTlQ0Rk5BVW1hNzFhUWpJdTRTYndNRGlfN2F6MUJrM2kzWTdtWm14cEczbkhLRkFJNVhHWjJJYXhGdEszb2ZyRnRoeUhOeWI5QUFveW1NNFhfV3NaTDZTNDRFNjl0SGhmZGJxTy1KRy14X0tVNW44WXY1dVF2dkRaTmVCbWkwVVZUNzMwTVNmVw?oc=5",
+   "data": "2026-12-19T14:28+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "8 de janeiro: confira recálculo das penas (atualizado)",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
+   "data": "2026-12-19T14:10+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
   {
    "tribunal": "STJ",
    "titulo": "Enfam encerra a última formação inicial de 2026",
@@ -135,7 +156,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "7,41 decisões por minuto em 2026 e início da relevância",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHRHWFYyRjdGUTVGOEQzVWd6aVdlS0Ewa2FtX2F5VTJVVUJoSlBGaEFPVy1TRHRPLUJDMDkzWjdVOVV6OVBoMFYtMHZQN2lkdEtiRHhYSElrRDJJcEN5aG1IaG1XX3YydklGVjJ2X3g4MzEwUHRBYkY2VEV1X0lGcmxHXzNJY3BIOHQwVTJRaDctUlFDeXVfOWRfaEQ0MzQ2SVZ4ZmV2TU45YXNLLXZZbHpyYXV4UEYwelZLNklsRXplT1NZQnZDMldjeG9FOXpyY0p3cXlIRzMwRDJNVmF2dlpFVlRKQm81elotYW5FNEN5UVZqMmFRbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYlVPQldUQllNdlhsWTdSTXJ5OUJQQTNWVVlNNWJQcVI4UGVfWVNoTHd5VU9xMHh4c2swb1BjWVVHS3BQVlNxcnFkWGQ5NkFfZWVwTUNKeXFUeHMzdmNZc1lLOUFOdXZWRDByX29jVWRGLThEYjFFbE5MMDRaU0ZlN1RaMUdWcXA2VTB3c2d4QUZTenQyVmlqMjZPbDk1cjVKSnBMeHJDSER0YklSdnQ1M0UtUG9SRjlwUjAxVS03UW9HMjY1dzJUdE1hNG5rdlhHVU1lbHBpSWd3ajRJOWdkRzFfOThRbW95MG55dGRIcko2NTVHVFB0bg?oc=5",
    "data": "2026-12-18T19:26+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -145,6 +166,14 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
    "data": "2026-12-18T19:15+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Agenda do presidente do Supremo para quinta-feira (05/04)",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wZkRIYXZsV0Q1cDd2ZGhBSm03SUVURndMcnJjODhNT21jRFNNZ0lSVGZrTWVub2xaNkFEOHhVTHRScW9uc2NwaUNyekhfRUhFSzNtc3dMSnlrelhXRmI2S3c5WXVvV2lBQ1haLWxWd2NoX1lzVGVzUmZmMA?oc=5",
+   "data": "2026-12-18T15:27+00:00",
    "tipo": "outros",
    "processo": ""
   },
@@ -170,14 +199,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNjRUaTBzbFRESVp5V3dadkwweENtVHRzQmtRaS1JOVpJNU9QcThuVFVKZ2M5MVltY0FKSl83WUx2Wmg3T2NuRGZVb2NXdkt4Mmg1Y29PU196WHExSEptaldzMlkydEdlMG51VFBPN2dQczlkZTZadW5iQURBaEJsQnZkVDVSdDk4Z1o1bTUyVTVFbklZOVFxclFoVGdKcDI2cWs0Q2VwaEkwUnRBbExqd0hjcE5FMHljZWhBNVdiMlRwNFhuOUg2cm1KMENVSEs4cnZqSVY2WHdYYXB0dHgzQklpRjRKUWp0ZEpLSUJZRXJ6MXhIUVE?oc=5",
    "data": "2026-12-18T12:55+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Agenda do presidente do Supremo para quinta-feira (28/06)",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WRFhRXzI1OVZidGh6cUNGYVg2dkpDaDRQNkhjcDZLa1c3OTQzejlqbnJvYU9nUzF3Y0Zpb3JCRUxPcVpiRkg0N1ZQNzZYM0EtcjhEMjdpTFo0VTBGb0NYQ3R2Q2UxUGptbTkyQVJkcmJBT0U5ODlJMmZ0Yw?oc=5",
-   "data": "2026-12-18T10:38+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
@@ -278,34 +299,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "- Superior Tribunal de Justiça",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGtPdVlxc2xERE01dElETXJMbzF0Mk52SWRBaVFIbXpUQVZOZnFEVG11cnZ0NEdqMUx6MmtKLThhNWlKMlhhdThuOHp1U2EzLV80OHVTSFNuS2RNWW9nbHFKbHZFdWg1NzZ3U0JNNXpfT1l3VDlRWG14SWNjbnRPYllPemVpaUl2NnMzUjd3?oc=5",
-   "data": "2026-12-17T09:36+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF suspende julgamento sobre cigarros com aditivos para tentativa de conciliação",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWc0U3I3Tlg3UWpIVFNYc01aR3N4SURxOFpwTXAtSUp0TzBPX1NWQ1hCem9yM1d0MFBOeVRSd2dDRzFpazlBS0c0QWlfYWJDZkZYUUxxcDJIRFRjc2d3c0JIQkZBX01CdXhLczdlbnlZZFhtSFMyTHdCRWJsOGhnSk9UWVFib2xrQUFPbW9PcmI3c1h3bF85NzF1U0NNQmotelhfaUk3X0JaR2lFTTZWNGlaNWl1cVZaU3RxTWgzNnRmZw?oc=5",
-   "data": "2026-12-16T21:53+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Relator vota para exigir que consumidor comprove tentativa de solução com fornecedor antes de acionar a Justiça",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGdrc3JEX1l2SlFmYlBtejNIVVFkSkgyMDhONk1YaFA3WnowQzQ3dEZRNnhSUDFidGJ6VFJVZ1hBOG5SM0M0dFE5TWJHdmNleThoMDBoNVZDRTdFZ1pJbTlkQTRaS1gzQjI0QlpUSm8zdTFtNU04a0lKRUdsUG42clFjUllBVTVUR29QWkZtSVBzWHFTM2VMbTZxMWFtR082dkw2R3RWYkhNTXJERGU2UzJUbEdmbzZmRmx5SHZuNFZrX3dFT2hkUU9hMHN5Qkl2YVBidGNMYXdfdHRLeWRYNEFBVEg2YmhIQ3EwaHhhdjBvVG9ic1V1VW9iZ0hhUEpDc3BTbGZUcklzbVZQTzVsSWFmeXB4MzEySTBnaUxVLXhBUQ?oc=5",
    "data": "2026-12-16T21:48+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWZqU21leVBfeDdIRHBpRExJSlpHRmNBTlJRX2IxR2VSRTVHQWdiLXkwUEI3WkotdFBjdkdnb08wNmlXSi1tRHZOWDkyMllCOGFuVkI4SmRzWGQwT2dFc3p0aHd4LTI4SUdYRGI4dWVMaWd5bnI1cWZDTTF1M2RrZzMxb0tudy1GdnhTTXlRNTlXMzlhUkZjVWxIUlNvc1Z5X21VV2RvRUMydzdJTm44MThzR3VZVnlTRWFfNldWa05ldUZnSHBMRE5oZkVCcjR1X0lUekJQQXozQjlzSVE?oc=5",
-   "data": "2026-12-16T21:21+00:00",
-   "tipo": "decisao",
    "processo": ""
   },
   {
@@ -314,14 +311,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0h3ZGdrREhQcWZxUHRycnJ5a2JIMFRyU0hCYzhtTUM1Ni1MX0VmbFh2YTU0dXVUMHZGNXQ1OWtpeEJ3Z1hDME5xNVZISndDdHQ0NVlLTHVLNTA3bklKWnlpZWwxa09nWF9PclRWb0xGaE5PakgyR0JQU1c0TXM0UWEyWFcyYWJETTA3RVFpWDNCNXN5UGxrRg?oc=5",
    "data": "2026-12-16T20:32+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Compliance Zero: nova fase apura suspeitas de irregularidades envolvendo BRB e Banco Master",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSTdpLVB3UkVMWTk5emlZYzhmVGc1OUNUbk1MblRrS3pFTkp3YWpDVGRrTE9BdDFIc0tLLWhCbzdLRkE1OU45aTJOM19nSXR6M2tfZVlIbmJtOGVxejE5TXo1bGQ2ajV1cWRQeXpySkhZWFdBbUg2T2drVDlzR1FTQ0xqa0RfM3FLVTdrYnFjSWVydk1oUzlfdTd0cU41ZGVuT3lYUk4zdzZhS2lJOGFoTGtSSFF4MEtwRUMzeWtienRPZTBsQzh5SlBsUzV6dw?oc=5",
-   "data": "2026-12-16T19:36+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
@@ -342,26 +331,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "STF conclui julgamento sobre validade da Lei da Dosimetria",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX19QcWpXbTZ4djFtbm8wS1NTODlQdXYtVTI1OU50Q1kycGF5THBvTzNtYURaTHJXbkNWb3FucGp6ZFdmOF9OMzNfSm9UZjVieGVDdHI1UFRYblVjUTIzVzI4RkpKeGVhZXYzNlRzTzRhMEFrZ2h0MmM0bFNVRnU5YktJTDZiaWV6bDRZMnBHWnhkaVQ2U1FQYWtZR1djV05LakpUbFFCTHl6QkJwMUs4LVU0N0RrektHN1lnMldFWV9GTjIxYUhJSDVoVGRtZ2dJUlB0aTBkRHRvYkk?oc=5",
-   "data": "2026-12-16T14:55+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF rejeita ação do PSD para questionar resultado da eleição para governador do RJ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTlYUTIwMDJRcl9UOHhTNW8wUGNmbWlmNlppMEZWamFCT29pclZTRDhGOG1MWk1wRDR5d2NYWXZyME9zbnFneGE3TWlteEVUNENVallnWk1vNHdnMTlTLUtRSXVXMDA1Y1d0aGhEMzZZZkZSQnVhWHJBeVVSczRTdUJmSU42dlU2NDU3UGpjdUZnNlZjUTlSeFIwdXJ4d01SdjY5bnViNG5nLVJmSkFiOVIxajlWQjVSeUFvekpDblE4UVp1?oc=5",
-   "data": "2026-12-16T12:30+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Confira a pauta do STF desta quarta-feira (16)",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN0ZJaEZtRG91SFpQLVY1cmtack1MLUpYT2ltQy1haTkzN1luRDk0aks1XzB0ZXE5aUZWVlpoYzBSeFpNcGVzdndxUVFZZFJCR2JsRUVONGJtb3JWUmxaN2hiLW8zV0lsakNVbXpEZlNaY2h6YWRLbkQyaGRqR1NXM3pucFNsaWxwQUdjbHJpcUZqYlU?oc=5",
-   "data": "2026-12-16T12:00+00:00",
-   "tipo": "pauta",
+   "titulo": "Sessão Solene de Posse da Promotora de Justiça Cláudia Braga Tomelin no cargo de Procuradora-Geral de Justiça do Distrito Federal e Territórios – MPDFT.",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRXdpZ1l4YXpGTGJCNnZHclFCU2hMdkZYYlEwRjFCUmhISWxOLVpNM2JSM1dmOUhMOXJHN2dnV0ZmcnhNbzVGMDB5WmdlVnpqRUFXR1BWdmJFM3RKNkhKM29Iak9zd1dHSk5BVkhGV1Bpa1k0UWM0VmR3cGgzZ3pPM0huYmN0SDUwQkdwcko1NVNZdE9HS0dHWXpYT0dydTNweE5ucWxrNDlQLXJGQkhvaXRMMHAyOEtwREkyLTRzbWF2Yng2dVJWMUx3RThXSXMtRU95NVpaVXZMMzNPS3lhZGR4STdwMkh6UmYwQlFoY0ZRbzgyZzlVWGNKTWgtYWhibjNMMEt1M2NCRXlTZzNDd2pn?oc=5",
+   "data": "2026-12-16T13:00+00:00",
+   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -437,14 +410,6 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "STF decide que escala 5×2 começa a valer nesta quarta (16)",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFE2ZjI2cm9wekFXSGU1SElITERsY3NpTkJBa2IzS0xuUW53LU1raHpzcW1hRVlQZTZBTmxHdVBHZkkzWGJseVlnWG1STS0xNm15bVFWNkdwZU1JLVMzN1pEQWRpSXhpSXZsdTk5Qlo5X01fZHl4MUgtVUlxVmdmalVEMF9zNFlLOHhLTFMzZUZHMHVMbkxXMG1PNWwyMUtpMnpQcDZ1V3ZzbGtSNWN3aFNJT3g?oc=5",
-   "data": "2026-12-15T19:17+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObFJ1Ni13c01WMm9IVTlkWlRuZGpvZ3hWdWJPTjhLRUZ0STVXQ05BTEdPRkFvU3YySFBqUGo2dzVrcC1vRUVqQWliRllrMDVxUy1uNjBOVGF1NVRDT3JKT1ZIUEdZd0QzWGVJd1pIemxyRzEzdEJ6dGpUdEw3YWpYVFRNWUJZcjRCTzJNUkpGc015WGNqTi1NOXo5UU9SZE9hc1dKMS05VVJsNTF4b0dnYk5MTWt2YkFJSk5jUnRxRjRLQkEzSlFUNlJIakxDSE54WHpVQ0lUOHRHbHBKQi1wd3VQLVpoN0JRX1FZY0tVTUN5Ym1uRzhLeEQzcm8wcGRyLU8wNVd1WkVvbEU?oc=5",
@@ -470,7 +435,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ Notícias aborda decisão sobre indenização por falha no airbag",
+   "titulo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWczOHpsX2hueFZYS0QwRG90bUJKNGljNzhzSEJhNHNOUGphcHVKczZyd1NBbDN0OGhNSUJ5M0Q1MWFVRFpiLU82RGg0VmM2TS1tMm1MY1pGbzYxMkR4MUt3NDhpRC05bnBLVFpIQU1Pbnp0ODBINHc2VGZtZWkyTzZONFRPVE5GYmJSWVBRWXNJSTRLOEFGUEtvcHRXbHl5MTFsTm9ZMzhvMXNlcE9NSnlyNGdaejNQSTFIb0lUX2dJaUNUaXB0TVhaanRnZ2tyeURNeEl5ZGU1aW5HR2JabDBmdEE0d0E0X3hKVmFMWEhFaU84VVFLSjJR?oc=5",
    "data": "2026-12-15T10:45+00:00",
    "tipo": "decisao",
@@ -510,14 +475,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWUgzemx3NUxTUTVQOVl1Q2p0ZklWc3kzZWY2cWRobTRBcXhycm1HaUdTeUhJOWpWVm5JYUVpSzBvSmRpLXBhN3hVQ2NTWENmOFEzVTM3Nzd2YVdYdlhhYndCZmpJUzZLbFdXdmE3S1MxZ1JuQjNVYmZTVWM1ckx4cVhGVUhqdE5SVkNCOThmMmFYRXR0b1hZdE9xeHVUaS1SNUJHajY4RURGZ2c0QlNJS3pTdnRiRk5STVNIaG9Zb1NGLXZUa0FaWk1mNUY3RHNQVUY0X1pCSnZ6SDRiSjJDOFV4b1lTUHR6elBSa1BDRXhjS1k1TFFXUjhvY3pONGZTVEs5UTFXQjlFc2tHWWFUZTR5R3dic0QyX0E?oc=5",
-   "data": "2026-12-14T20:54+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 14/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RmdEg3SF9JNTRkdVM4UTdnbXFXenVPOF9pZlBlWmtGNzhsUVIyWEZPbzZvYmxrZjdnaWlTSllrVUxuTzBhNHNFWFFhVTN0aEJybVlvRi1CSHdGc0Y2SHdpOHlRUzExLUI4YW9ZMUU5cGlQaHh1cXM0a3JLdk5GM2tCaDdHZjU0OGdqNFUyNUduV293MURnRQ?oc=5",
    "data": "2026-12-14T20:27+00:00",
@@ -549,11 +506,27 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STJ",
+   "titulo": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGYzRTlFaGhYcnZoV0FyWTdpa2FMQlI2Rl8tLU9KUHFWeHdkbkFWMERNb0t6ZlpHd0NRUTh5THRKb3RhWGVFbXBtSlBhTllDeGxpaktxWUN0ZndwOEZNOTVhRTAtbmxqYzBaamtmWlg2dWhRTmdINWZoTWlnTTlEWnRxekVwSDYtbDFmTndsUUt1bXVqeEgtQXdKVml4OFQ3ZERCZ0VublRzODl2dWRNSmE1RHpib293Mm9kYVZ6MlBiVzd4eTNPMl93eF96MlhLRE5vd1ZReHlGcWNUN1JYRURkdW9ZdEtNdDEyeWZRWjhFQkgwb0Y0?oc=5",
+   "data": "2026-12-14T10:05+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
    "tribunal": "STF",
    "titulo": "Galeria de Presidentes do STF recebe retrato do ministro Luís Roberto Barroso",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHZwTHZ1cFo1cGU3OFgwZ1hxNVVWVmQyNUJCNlFTM2xLTzZUSk9RQnJjR0VuX0pCczJ5cE9hZk9LeHd5cHpMRjlISzNobDFoSmJQWklPRWRmSnNFQ2Q2OGhfNXhrcGlrNFB1bklBcU1DR21GMWdtTlE5aUNIakxkaWxrbkZoSWt5YnR3clVheHh0eVVOa2l2d18wU2JqSWN2ZTBLdHozUmlyblFQZmFBTGxxRWRmU2FvUHZsXw?oc=5",
-   "data": "2026-12-10T21:33+00:00",
+   "data": "2026-12-10T08:00+00:00",
    "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Jornada de Diálogos Constitucionais Brasil-Colômbia: Mesa-redonda. Local: Corte Constitucional da Colômbia, Bogotá, Colômbia (horário local).",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYzh0NWdWZS1ZUnY5TDJlcVpFMmVCN2lWOUNVdUVpRE1VOW5UNkNZaTM5MFJSM05Cc240a1FGaF9DQ0xpX25WQ3poVTRBQ05zS1FRaTVkaHFjd1JKY2NyV3BLVG53dm1jQTJmeWtfYTZXbGV3VnQ4WEQybWR3cXFRLWx0WDBqcXIydm9JeXRRbGRuSW9kd1NEeU9TRWRLbkdqNzl3aW9pTXE1MTRGX0NxdVh0MTAtRURkZnZZV1RmaTltM2ZKaDZpakNNZWo1eEJT?oc=5",
+   "data": "2026-12-07T08:00+00:00",
+   "tipo": "outros",
    "processo": ""
   }
  ]
