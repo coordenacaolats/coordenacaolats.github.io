@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-19T00:03+00:00",
+ "atualizadoEm": "2026-12-19T14:51+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -60,6 +60,14 @@ window.LATS_TRIBUNAIS = {
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STJ",
+   "titulo": "Enfam encerra a última formação inicial de 2026",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFlFS1BYM0pYaXZNM3JuVEIteDhqVU82R2Uzc2Y1d2h3dUw5SjZYbTh6cEFLVDFmYldWdEFybWhOWmo5bHYtWllmN1IxQnVhV3FQeE1Cbk0wTUVBay1lN0huNnZKUmgzV1N2dGc5UDVmb2pQak5RNHh0NXQ4OTZVOTRmUmtacEdTTDh6SXJXQjE3OFZ0NnZYZUh0REV5blRzWWZiU0xPNUxvM0R0bU5xc3NRS0tFbTA?oc=5",
+   "data": "2026-12-19T01:23+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "Riscos psicossociais no trabalho: STF prorroga até março suspensão de penalidades previstas na NR-1",
@@ -174,7 +182,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Novo sistema de custas do STJ evita cobranças distorcidas - STJ",
+   "titulo": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQllDV2N1Q3BZVmtKNGgwV3d6bzMtNWJEYUVic3NUY3JrRFdqTEo3SzIxSGVRa1hlMHA3X3JsMzZueU9SX0ZnRkFCSFk5YURUajN1SkREaW94djd0YUZZVlIzNWl4YW50WkRDVGVmZU9RMjVleUlfWl9wQlZzOE9JM2NhcVAwYlhTSmNsTDVsS2lVSTV4bHdHS0kwdFJIeXRoVzVCTjl3bWtWV0lPUlVmTHdZSzhMam1WWXRFOU50UUl4Z3luUWxFbjdGME8wVU16LVNFUDM5N3BDOHBZcEZPWXlvQ0cwUlFRYWJlaUt6V19PZ2t2ckVJcEJxNllGY2pY?oc=5",
    "data": "2026-12-18T10:05+00:00",
    "tipo": "decisao",
@@ -366,10 +374,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ No Seu Dia debate aditamento em plano de recuperação judicial",
+   "titulo": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSnRxTFB1elJsR3VjWnkxUmRNRzIzOW13dnNGeVZ5U3N6R1hqZHNSdFdmMUxOazRaZjZjUHgtSEVUUFRFNXJ6WWVXQndDdFkwbzM5b1NZZjhTOTBYVHdMaVZidm5sZU1nZHVjWlVJaGpXNjZjek9TWjA4OG9NYkFkbF8wY0xVOEhJZl94bEpqLXZyTDhOLThwLVZDQkJUWVBUZ1YxWXN1NHpkY29PQllOV3JTcEpZUkJWUk9BSmt2MnFVMmhlWnBrX2wzU1BWbjBBaEx1OGpWUS1RR2RVaGF5c1VvYXA2eHRyWFBNRTlXT0txeGhqNmJsVnZFR281QQ?oc=5",
    "data": "2026-12-16T10:50+00:00",
-   "tipo": "decisao",
+   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -398,7 +406,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma - STJ",
+   "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPQlZVVW5DYlZFY1ZSVk9MTzl6ZURJaE1iR1hSXzAzZUJGNWtGX0JuV2pqWjk2YW50NEdXNkl2WlR3OGlZRnBPWkVMWHc3ZG1ReGV3d3JwNHQ3SFpaNzc2TkUzb1RUdEFkeWU1V0l0cEktSWpiZ0doVVJxa0w2bGR0OGR4MHByRS1CM3VONkp1UjFJNHRvak9ncmZzRmZNZ3JoYTY2VUhodEs5QnUwMm9hejlCU2pCaWkwS05jRmVjSTE0bHpPTHFhSWJzX2Jyc293eTZLOUYyajdOTW0zT01GNU4tdzVtR0Rvc1EzRGpXdTVMZEpfb3pCWi1BbW1TSXFRaFA3VkJvd0xrM0FheElxTHhoLUZjdw?oc=5",
    "data": "2026-12-15T23:12+00:00",
    "tipo": "decisao",
@@ -535,16 +543,8 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNam9XbXpZYkZFdFZkS25lYVRsOG9QRTNtcjI3SzV2RDlLQ2FlZ0Y5TGhMcFBoakMtc29YN1BfWlRVRkZmcmloNUZEUVlJdEFEcTY2U1JFVWRJcHAyUW1NMU5sWUYtcTl1bWJkd1docHhJdDFtakI1S0ZiVU96THVMdThKRHVwbTEtOEdKb1NFY1pIZFBRR055TmlqV0ptQU13d3FMbUx2eXNrV0ttT1dJZ1NGZ0dzOXJtaFlaTlpVck1GV01jd0FIaXJOWm0tUFZhY0ZmU2gxeVJTcHlEU21VdHVoNnlHUWUwZ3NfdW5TN1NtVjY1bUNXblVDMkpVYVdKUnRDdnZvVmxZUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVm5DbnhJcjFPbWVBZXJIcmdsWUo5SHpLMWRabGJhM1Vvd2pyUU9zT0MxUXJFaUMwdmRocjJTWktTX01vU2RkMXpTVWZLdDlxU3I4NVI2ZE1YZWM2MDBmMDREYjNXUm53eEQ5UjBIT0pXb1BSSWVncnBtblNXZVpobmdRdjRYNG85bjJtTFhjUFpYYXl1SzFSdEQtRDEtcXZZLUlva0x5T0lJRFItY1hGU1hteHFmQlVidnBLZkQ0TXlGLVNETFRCXzdjNlJobWNYMkdKWHIwUDJHWS1DNUhPb1FQNTVUa0lOOFp2aUJFUms3ek4tRFQteUpVOUlLMXdPejAxMXRPR1YyZw?oc=5",
    "data": "2026-12-14T15:29+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGYzRTlFaGhYcnZoV0FyWTdpa2FMQlI2Rl8tLU9KUHFWeHdkbkFWMERNb0t6ZlpHd0NRUTh5THRKb3RhWGVFbXBtSlBhTllDeGxpaktxWUN0ZndwOEZNOTVhRTAtbmxqYzBaamtmWlg2dWhRTmdINWZoTWlnTTlEWnRxekVwSDYtbDFmTndsUUt1bXVqeEgtQXdKVml4OFQ3ZERCZ0VublRzODl2dWRNSmE1RHpib293Mm9kYVZ6MlBiVzd4eTNPMl93eF96MlhLRE5vd1ZReHlGcWNUN1JYRURkdW9ZdEtNdDEyeWZRWjhFQkgwb0Y0?oc=5",
-   "data": "2026-12-14T10:05+00:00",
    "tipo": "decisao",
    "processo": ""
   },
