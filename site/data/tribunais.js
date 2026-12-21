@@ -1,8 +1,19 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-21T00:06+00:00",
+ "atualizadoEm": "2026-12-21T18:33+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
+  {
+   "tribunal": "STF",
+   "tema": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
+   "titulo_original": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
+   "data": "2026-12-21T17:57+00:00"
+  },
   {
    "tribunal": "STJ",
    "tema": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
@@ -24,17 +35,6 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzhPX0lUVERmQjNrRk55QzdYSFVRNGVqVENDUEE4M0FIOWJnLTFaTUIxMzM1VERjbzl5Y19rNWExZGUzRmRsNXRQcUlYc3FLSXo1MGJqVUZrTVp2N0dyUVZEOVdwZ3dUVlE3bnY3WWRQTGg2VUJFLUl6d2JzcktYVGlVZUJEYkhhMnI5alA2VlNwRndINWJPZUZuT2c3VzV1dHhLc1lPQWxIbmhhRWtYSmtXQkNKaV9VUGc4OUxR?oc=5",
    "data": "2026-12-18T12:26+00:00"
-  },
-  {
-   "tribunal": "STF",
-   "tema": "STF avança em julgamento sobre critérios para esterilização voluntária",
-   "titulo_original": "STF avança em julgamento sobre critérios para esterilização voluntária",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTA1ZEpPRFR4REJMc1o2b1V6UG1xb25XeWJPSzM0ZU9DTjVVNXcyei1rWm9yMzhBc2E1bXhPNjFJQ2o2TnFPWnh1T1U3bnFVS09oVVJNQ0NxS0d0V01MZXpuN0tTN3BMMnNsWG94NHZvV2lZMkxXNjk3N3N1NEw5dkl4NVBYcFE2NUI1cnF0a2FlTTA5YzFPX2pQcnpSLUkySldIQmJGU2sxdnhmazdtX1A4dw?oc=5",
-   "data": "2026-12-17T22:16+00:00"
   },
   {
    "tribunal": "STJ",
@@ -61,6 +61,46 @@ window.LATS_TRIBUNAIS = {
  ],
  "noticias": [
   {
+   "tribunal": "STJ",
+   "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
+   "data": "2026-12-21T18:20+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
+   "data": "2026-12-21T17:57+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF marca audiência sobre reparação de Brumadinho",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0k0SG50bUo4RVZhLXl3UHB6SElmY2tISUh1ZE5yWDdUSmYtblNMQ2IzaUVVNmh4Uzh0X0thc2QxMnJkR1FlQjJJVWpUN0lRQUw0cmZNcGoyZjJQamhoRDRRWTltZE9ZcG9pNWJWaXRyZkJIT0FwZ1MwemoxVTEyYXJmWUVXTVFYcUtxMVBaeUFUdTdNUWJF?oc=5",
+   "data": "2026-12-21T12:54+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Presidente do STF convoca sessão extraordinária para análise de questão de ordem sobre decisões monocráticas",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBQQjlFcmgxTW1NclF6T0t1NFpkbmE0eldqSGNTWmwtZ3p1aThoTHJOdmNHWGVGSjlKYTNkMWRIRHNmaFJwNExscU9teS1ZdkZfZEptVGx1SzJvM0dWYmVZM2NOa19MZWdPMG5OVUcyVEZoWjZuXy1xY2tfWUJQazZ2X215bGlUYkNlbUtMMEd6QlNFMDMwYnpNakItZ3NQeDJsdE1OSUFMYjJTZW5KYnB6eTItUHlBREhTM0RMSWxfNXR4WWJ3UE12M09hVWlQRDViRjRGSjlWWDNrcTdyZ1Nzbkg1QQ?oc=5",
+   "data": "2026-12-21T12:19+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRUFSekRlTDMxaDd3R0tyZURhak0zWEdzYUNxRW9TRFVNYjVOb205MVhlM3VNWnl6dno1Qm9Tdk1wbUdndUg0UjdZTFVZeUg1NXNVRmVvVHRwUldzWHc0S01NZW84SngwVEQyR0dHUmpkTy1HMEpYZmV5YzREYW10TEtIcDhlVy1HQW1KSkwwVjB3aEE3TEJBTjZ2aXkwSHptTHc4LWxGejFuUVV0NnE5WVR1N3UtWFJqbldaSUQweDlSWERkeWZNWWFHLUNrSF9FbllBaU5HbTJRVnpybVNpZEFfc3lqUm9NVmszZjZ0ZWlqSVUwMFhCWkwtLXFCbEZXRkpsSQ?oc=5",
+   "data": "2026-12-21T09:50+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
    "tribunal": "STF",
    "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
@@ -78,7 +118,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "8 de janeiro: confira recálculo das penas (atualizado)",
+   "titulo": "8 de janeiro: confira recálculo das penas",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
    "data": "2026-12-19T14:10+00:00",
    "tipo": "outros",
@@ -261,22 +301,6 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "STF autoriza prisão domiciliar para Rodrigo Bacellar, ex-presidente da Alerj",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2ZlLWtDTkFvS2RpSGFpcmtHTHRUU3Fpb0h6RHdxb0ZSZVdpa2JNTzNhamVhWjFwd3dESVNmampQZzJreDBHM0V3V2J5ZGpwQ0hmUklzOHp2WUZXX0F1UWpVX2ZwWTRtNUowbFQxR3JMVlM0anFxQ0hCUzNuc2dBNzZFMFJPdC1mNE94bnpUZmhUNzVWblNCWjQyWllUV3Jna2tNSmREcDljdEV2dzktYUo2b2JCTVNYVlE?oc=5",
-   "data": "2026-12-17T22:42+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF avança em julgamento sobre critérios para esterilização voluntária",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTA1ZEpPRFR4REJMc1o2b1V6UG1xb25XeWJPSzM0ZU9DTjVVNXcyei1rWm9yMzhBc2E1bXhPNjFJQ2o2TnFPWnh1T1U3bnFVS09oVVJNQ0NxS0d0V01MZXpuN0tTN3BMMnNsWG94NHZvV2lZMkxXNjk3N3N1NEw5dkl4NVBYcFE2NUI1cnF0a2FlTTA5YzFPX2pQcnpSLUkySldIQmJGU2sxdnhmazdtX1A4dw?oc=5",
-   "data": "2026-12-17T22:16+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWElHcDBVMDNVOWJkTEtEUEl2YjZGcTViSXdaMmRXZFFSUXFqYzhmVDNtcHluY2x4MlU3bkt5dkowU050WG5FUWZ6MHd1cWFOYjNYSUMzUlFzdUpxRmhXZ0NldEtfeVNqZkxCRlE5dTUyeVNEZFpjTkpSR2FnTHNQNldWaXNrcVdkTG95bzVaRXdIV3JfRVpkQW52bzlGTDFJQzJYM21uLTlXT1pQUmNiQWJ2VG5yX3ktdmhoX0MycHRTeXZ3c2hmWTdRV3VYUkZNWUdlTHBFNkRMTjUtUC1nWUY1LUM5WWdSQmNJZDhndXM3RThKa1Z4ODZjZk81ZFpmSjNxUnFra2ZEcVpyX3c?oc=5",
@@ -422,7 +446,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
+   "titulo": "STJ Notícias aborda decisão sobre indenização por falha no airbag",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWczOHpsX2hueFZYS0QwRG90bUJKNGljNzhzSEJhNHNOUGphcHVKczZyd1NBbDN0OGhNSUJ5M0Q1MWFVRFpiLU82RGg0VmM2TS1tMm1MY1pGbzYxMkR4MUt3NDhpRC05bnBLVFpIQU1Pbnp0ODBINHc2VGZtZWkyTzZONFRPVE5GYmJSWVBRWXNJSTRLOEFGUEtvcHRXbHl5MTFsTm9ZMzhvMXNlcE9NSnlyNGdaejNQSTFIb0lUX2dJaUNUaXB0TVhaanRnZ2tyeURNeEl5ZGU1aW5HR2JabDBmdEE0d0E0X3hKVmFMWEhFaU84VVFLSjJR?oc=5",
    "data": "2026-12-15T10:45+00:00",
    "tipo": "decisao",
@@ -455,17 +479,9 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWUgzemx3NUxTUTVQOVl1Q2p0ZklWc3kzZWY2cWRobTRBcXhycm1HaUdTeUhJOWpWVm5JYUVpSzBvSmRpLXBhN3hVQ2NTWENmOFEzVTM3Nzd2YVdYdlhhYndCZmpJUzZLbFdXdmE3S1MxZ1JuQjNVYmZTVWM1ckx4cVhGVUhqdE5SVkNCOThmMmFYRXR0b1hZdE9xeHVUaS1SNUJHajY4RURGZ2c0QlNJS3pTdnRiRk5STVNIaG9Zb1NGLXZUa0FaWk1mNUY3RHNQVUY0X1pCSnZ6SDRiSjJDOFV4b1lTUHR6elBSa1BDRXhjS1k1TFFXUjhvY3pONGZTVEs5UTFXQjlFc2tHWWFUZTR5R3dic0QyX0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQYUs5V1FubWxSVWdPODIySjFyaXF1LXNWODExeVNTSktoU3pjZ0NXV3BaZTByOG9rMGlBeHRVb200T2c4T29SX1d2aERFS1U0VUlYX2lkRnhLX2lDc01ReVZnMHktVU1KbnNmeko4ZHpoNDduYndSV01HZEtiWDZkY3hCcVZrdG9LUmszQXRqN082dmpEWnFJdDJSQldoYlQtNmZEM0F5MDVCdXFBb1hXNlF0aGhSR2R3elVfSXQ4V0pySVFNQk9URHdFYkdKOUNDdkxKQlRqTzJ1ZWVnVTFacXBhV2pwVk85dmtnUU5oTFEtSWhCUzBzWDRYTXU1ajU3VWF1WVRBcndPclZmRHJaNlVseFZpUS1DZVE?oc=5",
    "data": "2026-12-14T20:54+00:00",
    "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 14/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RmdEg3SF9JNTRkdVM4UTdnbXFXenVPOF9pZlBlWmtGNzhsUVIyWEZPbzZvYmxrZjdnaWlTSllrVUxuTzBhNHNFWFFhVTN0aEJybVlvRi1CSHdGc0Y2SHdpOHlRUzExLUI4YW9ZMUU5cGlQaHh1cXM0a3JLdk5GM2tCaDdHZjU0OGdqNFUyNUduV293MURnRQ?oc=5",
-   "data": "2026-12-14T20:27+00:00",
-   "tipo": "decisao",
    "processo": ""
   },
   {
@@ -489,14 +505,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Quinta Turma mantém condenação do empresário Thiago Brennand por lesão corporal contra mulher",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVm5DbnhJcjFPbWVBZXJIcmdsWUo5SHpLMWRabGJhM1Vvd2pyUU9zT0MxUXJFaUMwdmRocjJTWktTX01vU2RkMXpTVWZLdDlxU3I4NVI2ZE1YZWM2MDBmMDREYjNXUm53eEQ5UjBIT0pXb1BSSWVncnBtblNXZVpobmdRdjRYNG85bjJtTFhjUFpYYXl1SzFSdEQtRDEtcXZZLUlva0x5T0lJRFItY1hGU1hteHFmQlVidnBLZkQ0TXlGLVNETFRCXzdjNlJobWNYMkdKWHIwUDJHWS1DNUhPb1FQNTVUa0lOOFp2aUJFUms3ek4tRFQteUpVOUlLMXdPejAxMXRPR1YyZw?oc=5",
    "data": "2026-12-14T15:29+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGYzRTlFaGhYcnZoV0FyWTdpa2FMQlI2Rl8tLU9KUHFWeHdkbkFWMERNb0t6ZlpHd0NRUTh5THRKb3RhWGVFbXBtSlBhTllDeGxpaktxWUN0ZndwOEZNOTVhRTAtbmxqYzBaamtmWlg2dWhRTmdINWZoTWlnTTlEWnRxekVwSDYtbDFmTndsUUt1bXVqeEgtQXdKVml4OFQ3ZERCZ0VublRzODl2dWRNSmE1RHpib293Mm9kYVZ6MlBiVzd4eTNPMl93eF96MlhLRE5vd1ZReHlGcWNUN1JYRURkdW9ZdEtNdDEyeWZRWjhFQkgwb0Y0?oc=5",
-   "data": "2026-12-14T10:05+00:00",
    "tipo": "decisao",
    "processo": ""
   }
