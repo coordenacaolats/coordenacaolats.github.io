@@ -1,5 +1,110 @@
 window.LATS_INFORMATIVOS = [
  {
+  "numero": 4,
+  "semana": "2026-12-14",
+  "publicadoEm": "2026-12-21",
+  "titulo": "STF mantém início da CBS e do IBS em 2027; STJ valida notificação eletrônica",
+  "abertura": "Entre 14 e 21 de dezembro, última semana antes do recesso, o STF manteve o início da cobrança da CBS e do IBS em janeiro de 2027, prorrogou a suspensão das penalidades da NR-1 e homologou acordo para proteger depósitos judiciais administrados pelo BRB. No STJ, os destaques são a validade da notificação eletrônica para comprovar a mora do devedor fiduciante e a remoção de professores federais entre universidades. Na pauta, a Corte Especial começou a julgar se o consumidor deve tentar resolver o problema com o fornecedor antes de ir à Justiça.",
+  "stf": [
+   {
+    "titulo": "STF mantém início da cobrança da CBS e do IBS em janeiro de 2027",
+    "resumo": "Em sessão virtual extraordinária, o Plenário manteve, por maioria, a decisão do relator, ministro Dias Toffoli, que negou as medidas cautelares pedidas por confederações empresariais nas ADIs 8053 e 8071 para adiar a cobrança dos novos tributos sobre o consumo. Para o relator, a reforma preservou a anterioridade anual, pois o Senado já fixou em 10,5% a alíquota de referência da CBS para 2027; o ministro Luiz Fux divergiu em parte, por entender que a CBS deveria respeitar a noventena contada da resolução do Senado. A análise é cautelar, e o mérito das ações ainda será julgado.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
+    "tribunal": "STF",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n04-stf.jpg",
+     "alt": "Plenário do STF vazio, com as cadeiras dos ministros e a bandeira do Brasil",
+     "credito": "Andressa Anholete/STF. Plenário do Supremo Tribunal Federal",
+     "fonte": "https://www.flickr.com/photos/supremotribunalfederal/55528642598/"
+    }
+   },
+   {
+    "titulo": "Relator prorroga suspensão das penalidades da NR-1 sobre riscos psicossociais",
+    "resumo": "Em decisão individual, o ministro André Mendonça, relator das ADPFs 1316, 1333 e 1340, prorrogou por mais 90 dias, a partir de 23 de dezembro, a suspensão de multas e outras sanções ligadas a cinco dispositivos da NR-1 do Ministério do Trabalho sobre riscos psicossociais. A prorrogação busca dar tempo à tentativa de solução consensual conduzida com a AGU; a suspensão inicial, de junho, havia sido referendada pelo Plenário por unanimidade.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/riscos-psicossociais-no-trabalho-stf-prorroga-ate-marco-suspensao-de-penalidades-previstas-na-nr-1/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "STF homologa acordo entre DF e União para proteger depósitos judiciais no BRB",
+    "resumo": "Na ACO 3755, o relator, ministro Luiz Fux, homologou acordo entre o Distrito Federal e a União para proteger depósitos judiciais, precatórios e requisições de pequeno valor administrados pelo BRB para cinco tribunais estaduais, com a Caixa Econômica Federal como banco pagador. A eficácia do acordo depende da concordância desses tribunais, e o caso mostra a atuação do STF em conflitos federativos de natureza financeira por meio de sua competência originária.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-entre-df-e-uniao-para-proteger-depositos-judiciais-administrados-pelo-brb/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF",
+    "resumo": "Em decisão individual, o ministro Alexandre de Moraes arquivou o Inq 4831, aberto em 2020 para apurar suposta interferência do ex-presidente Jair Bolsonaro na Polícia Federal e condutas atribuídas a Sergio Moro. O arquivamento atendeu a pedido da PGR, para quem as diligências não reuniram elementos que sustentassem ação penal, o que ilustra o papel do Ministério Público como titular da ação penal.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-arquiva-inquerito-que-investigava-bolsonaro-e-moro-por-suposta-interferencia-na-pf/",
+    "tribunal": "STF"
+   },
+   {
+    "titulo": "Penas do 8 de janeiro começam a ser recalculadas pela Lei da Dosimetria",
+    "resumo": "Depois de o Plenário validar a Lei 15.402/2026 (ADIs 7966 a 7969), o ministro Alexandre de Moraes passou a recalcular, em decisões individuais nas execuções penais, as penas dos condenados por crimes contra o Estado Democrático de Direito, com prioridade para presos e penas menores. A lei manda aplicar só a pena mais grave entre crimes cometidos no mesmo contexto e reduz de um terço a dois terços a pena de quem agiu em multidão sem liderar ou financiar os atos; o STF afirmou que a norma não equivale a anistia.",
+    "link": "https://noticias.stf.jus.br/postsnoticias/stf-determina-recalculo-de-penas-em-mais-30-execucoes-penais-por-crimes-contra-a-democracia/",
+    "tribunal": "STF"
+   }
+  ],
+  "stj": [
+   {
+    "titulo": "Notificação eletrônica basta para comprovar mora do devedor fiduciante",
+    "resumo": "Pelo regime da relevância (Tema 1.488, REsp 2.162.311, relator o ministro João Otávio de Noronha), a Segunda Seção fixou, por unanimidade, que a notificação extrajudicial eletrônica comprova a mora na alienação fiduciária quando demonstrado o envio efetivo ao endereço eletrônico indicado pelo devedor, dispensada a prova de ciência pessoal ou de leitura. A tese estende ao meio eletrônico a lógica do Tema repetitivo 1.132, que dispensa a prova de recebimento da carta registrada, e orienta as ações de busca e apreensão em todo o país.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/17122026-relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-segunda-secao.aspx",
+    "tribunal": "STJ",
+    "imagem": {
+     "arquivo": "assets/img/informativo/n04-stj.jpg",
+     "alt": "Fachadas do edifício-sede do STJ, em Brasília, contra o céu azul",
+     "credito": "Max Rocha/STJ (CC BY 4.0, reduzida). Edifício-sede do STJ, em Brasília",
+     "fonte": "https://www.flickr.com/photos/stjnoticias/55712798818/"
+    }
+   },
+   {
+    "titulo": "Professores federais podem ser removidos entre universidades distintas",
+    "resumo": "Em recurso repetitivo (Tema 1.322, REsp 2.178.234), a Primeira Seção decidiu que os integrantes da carreira do magistério superior da Lei 7.596/1987 formam quadro único nacional, vinculado ao Ministério da Educação. Assim, a remoção entre instituições federais de ensino superior é possível nas hipóteses do art. 36 da Lei 8.112/1990, e a tese deve ser observada pelos demais tribunais (art. 927, III, do CPC).",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16122026-professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-primeira-secao.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Prisão domiciliar de mãe protege a criança, não beneficia a presa, diz Quinta Turma",
+    "resumo": "A Quinta Turma restabeleceu a prisão domiciliar de uma mãe de criança de 11 anos, ao afirmar que a substituição da preventiva prevista no art. 318-A do CPP é garantia da criança, terceira alheia ao processo, e não benefício à acusada. Para o relator, ministro Reynaldo Soares da Fonseca, as exceções devem ser interpretadas de forma restritiva e apoiadas em fatos concretos, não na gravidade abstrata da imputação, à luz da prioridade absoluta prevista no art. 227 da Constituição.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/15122026-prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-quinta-turma.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Buser não pode vender passagens individuais em fretamento, decide Segunda Turma",
+    "resumo": "A Segunda Turma decidiu, por unanimidade (REsp 2.195.525), que a plataforma não pode vender passagens individuais no chamado fretamento em circuito aberto, prática vedada pelo Decreto 2.251/1998 no transporte interestadual, e restabeleceu a sentença que proibia a oferta. O caso aplica entendimento firmado pela Turma em 2024 e trata dos limites entre o fretamento e o serviço regular de transporte de passageiros.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/18122026-segunda-turma-proibe-que-buser-venda-passagens-individuais-para-transporte-por-fretamento.aspx",
+    "tribunal": "STJ"
+   }
+  ],
+  "pauta": [
+   {
+    "titulo": "Corte Especial discute exigir tentativa prévia de solução antes de ação de consumo",
+    "resumo": "No Tema repetitivo 1.396 (REsp 2.209.304), o relator, ministro Ricardo Villas Bôas Cueva, votou para que o consumidor, em regra, comprove ter tentado resolver o problema com o fornecedor antes de ajuizar a ação; sem essa prova, o processo seria suspenso por 15 dias úteis, e não extinto de imediato. O ministro Humberto Martins acompanhou, e o julgamento foi suspenso por pedido de vista da ministra Nancy Andrighi; o debate opõe interesse de agir e inafastabilidade da jurisdição.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16122026-relator-vota-para-exigir-que-consumidor-comprove-tentativa-de-solucao-com-fornecedor-antes-de-acionar-a-justica.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "STJ definirá gratificação de médicos federais com duas jornadas de 20 horas",
+    "resumo": "Pelo regime da relevância (Tema 1.489, REsp 2.271.005), a Primeira Seção vai definir se médicos federais com jornada de 40 horas têm direito à GDM-PST calculada sobre duas jornadas de 20 horas, nos termos da Lei 9.436/1997. Até a definição da tese, os processos sobre a matéria ficam suspensos em todo o país, inclusive nos juizados especiais federais.",
+    "link": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/16122026-primeira-secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Segunda Seção definirá se cliente pode revogar sozinho débito automático de empréstimo",
+    "resumo": "Pelo regime da relevância (REsp 2.280.772), a Segunda Seção vai uniformizar o entendimento sobre se o correntista pode revogar unilateralmente a autorização de débito automático das parcelas de empréstimo bancário. A questão envolve as normas do Banco Central sobre cancelamento da autorização e a boa-fé objetiva nos contratos bancários.",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNkFKeGtNYTdwVFk3aVZvcmpSdGFoSEVSa05faEdMazhyeTdhemFiSkJRSHY3dkE0d1lsOWJjRDBtN0otYU5OSmx0dWhRdW9DTTNLRlY0SjQ4d3lHZ2l0ZVFrMGR6bXpnZGNBaC04amhrakdnTXFjVHQya1dUMW9uU1JhQ1ZGYUpLbXo1V0tBLWh1WGxObXR1UEstUDNYWVRwZFV5RzVNaFp2RERGVHg4c0IzNU1BMnZMS2k3akt2aTNldm1HbXhndUVxWGoxRXZ0b2tBSTI3dlBRUFNGeGJPT1NrYkxsWkotR1VrQTdjTnROaEZvN0ZMUWZxT2VpN3NpcmZTS3djYjFfcjAtbXhaNVl5dkNvUU9vd3QxQg?oc=5",
+    "tribunal": "STJ"
+   },
+   {
+    "titulo": "Plenário Virtual julga impulsionamento de propaganda eleitoral e créditos de ICMS sobre combustíveis",
+    "resumo": "Na sessão virtual aberta em 18 de dezembro, que vai até 5 de fevereiro de 2027, o STF analisa a resolução do TSE sobre impulsionamento de propaganda eleitoral nas redes (ADI 8022), o aproveitamento de créditos de ICMS em vendas interestaduais de combustíveis (RE 1362742), a privatização da Celepar, no Paraná (ADI 7896), e a eleição de foro prevista no CPC (ADI 7805).",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTQ4LTdnTlBHcDloZjRwXzV1ZzJiRENBQW9FNTFUajlwZm4wLTdTU25rWFNOYjJFbDJaam5LNWEtSUlwYU5jcldfVWxyd0piM1lsUEFVWnlQYm9RWDl6Y3E4eTBZQlM3X21ESkc0SE1CZUFyeUlwR1BLMjB2d2ZrSDNzNXVoRmVyRHJLYVFCUQ?oc=5",
+    "tribunal": "STF"
+   }
+  ],
+  "geradoComIA": true,
+  "email": "pendente"
+ },
+ {
   "numero": 3,
   "semana": "2026-12-07",
   "publicadoEm": "2026-12-14",
