@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-20T15:00+00:00",
+ "atualizadoEm": "2026-12-21T00:06+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -13,6 +13,17 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNjRUaTBzbFRESVp5V3dadkwweENtVHRzQmtRaS1JOVpJNU9QcThuVFVKZ2M5MVltY0FKSl83WUx2Wmg3T2NuRGZVb2NXdkt4Mmg1Y29PU196WHExSEptaldzMlkydEdlMG51VFBPN2dQczlkZTZadW5iQURBaEJsQnZkVDVSdDk4Z1o1bTUyVTVFbklZOVFxclFoVGdKcDI2cWs0Q2VwaEkwUnRBbExqd0hjcE5FMHljZWhBNVdiMlRwNFhuOUg2cm1KMENVSEs4cnZqSVY2WHdYYXB0dHgzQklpRjRKUWp0ZEpLSUJZRXJ6MXhIUVE?oc=5",
    "data": "2026-12-18T12:55+00:00"
+  },
+  {
+   "tribunal": "STF",
+   "tema": "STF realiza sessão de encerramento do Ano Judiciário 2026 nesta sexta-feira (18)",
+   "titulo_original": "STF realiza sessão de encerramento do Ano Judiciário 2026 nesta sexta-feira (18)",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzhPX0lUVERmQjNrRk55QzdYSFVRNGVqVENDUEE4M0FIOWJnLTFaTUIxMzM1VERjbzl5Y19rNWExZGUzRmRsNXRQcUlYc3FLSXo1MGJqVUZrTVp2N0dyUVZEOVdwZ3dUVlE3bnY3WWRQTGg2VUJFLUl6d2JzcktYVGlVZUJEYkhhMnI5alA2VlNwRndINWJPZUZuT2c3VzV1dHhLc1lPQWxIbmhhRWtYSmtXQkNKaV9VUGc4OUxR?oc=5",
+   "data": "2026-12-18T12:26+00:00"
   },
   {
    "tribunal": "STF",
@@ -194,10 +205,26 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STF",
+   "titulo": "Confira os destaques do Plenário Virtual",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTQ4LTdnTlBHcDloZjRwXzV1ZzJiRENBQW9FNTFUajlwZm4wLTdTU25rWFNOYjJFbDJaam5LNWEtSUlwYU5jcldfVWxyd0piM1lsUEFVWnlQYm9RWDl6Y3E4eTBZQlM3X21ESkc0SE1CZUFyeUlwR1BLMjB2d2ZrSDNzNXVoRmVyRHJLYVFCUQ?oc=5",
+   "data": "2026-12-18T14:07+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNjRUaTBzbFRESVp5V3dadkwweENtVHRzQmtRaS1JOVpJNU9QcThuVFVKZ2M5MVltY0FKSl83WUx2Wmg3T2NuRGZVb2NXdkt4Mmg1Y29PU196WHExSEptaldzMlkydEdlMG51VFBPN2dQczlkZTZadW5iQURBaEJsQnZkVDVSdDk4Z1o1bTUyVTVFbklZOVFxclFoVGdKcDI2cWs0Q2VwaEkwUnRBbExqd0hjcE5FMHljZWhBNVdiMlRwNFhuOUg2cm1KMENVSEs4cnZqSVY2WHdYYXB0dHgzQklpRjRKUWp0ZEpLSUJZRXJ6MXhIUVE?oc=5",
    "data": "2026-12-18T12:55+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF realiza sessão de encerramento do Ano Judiciário 2026 nesta sexta-feira (18)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzhPX0lUVERmQjNrRk55QzdYSFVRNGVqVENDUEE4M0FIOWJnLTFaTUIxMzM1VERjbzl5Y19rNWExZGUzRmRsNXRQcUlYc3FLSXo1MGJqVUZrTVp2N0dyUVZEOVdwZ3dUVlE3bnY3WWRQTGg2VUJFLUl6d2JzcktYVGlVZUJEYkhhMnI5alA2VlNwRndINWJPZUZuT2c3VzV1dHhLc1lPQWxIbmhhRWtYSmtXQkNKaV9VUGc4OUxR?oc=5",
+   "data": "2026-12-18T12:26+00:00",
    "tipo": "pauta",
    "processo": ""
   },
@@ -247,14 +274,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTA1ZEpPRFR4REJMc1o2b1V6UG1xb25XeWJPSzM0ZU9DTjVVNXcyei1rWm9yMzhBc2E1bXhPNjFJQ2o2TnFPWnh1T1U3bnFVS09oVVJNQ0NxS0d0V01MZXpuN0tTN3BMMnNsWG94NHZvV2lZMkxXNjk3N3N1NEw5dkl4NVBYcFE2NUI1cnF0a2FlTTA5YzFPX2pQcnpSLUkySldIQmJGU2sxdnhmazdtX1A4dw?oc=5",
    "data": "2026-12-17T22:16+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Acordo no STF prevê aumento gradual do limite orçamentário da Defensoria Pública da União",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHdBVGNENVdLbEllTUUxT0V6aUhHV1UxOV9yaGZjU3NYYllpSWdRVm1PdE82VUp4eW9ONWZXM2lKWFFIVkw5enlJSmJ3M3FyVi1SVmtXRVB3eXRWZDgzcWw3ZkhOeUtyUTQwd2g2djFnN3RfanI5Z2MxRjhBYXBSa1lkSHdlTGNKdUhKc05VUUlPZVlOTU1sYlFxTG55Rkt4UW5zX1JxelZHQl9OU3NmXzV5cTFJTFdTdGpIVDBIdzFLOHVrbTFhREZ6M3Q?oc=5",
-   "data": "2026-12-17T15:25+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
