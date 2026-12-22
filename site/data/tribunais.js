@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-21T18:33+00:00",
+ "atualizadoEm": "2026-12-22T02:31+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -61,9 +61,41 @@ window.LATS_TRIBUNAIS = {
  ],
  "noticias": [
   {
+   "tribunal": "STF",
+   "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
+   "data": "2026-12-21T22:46+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF aprova súmula vinculante sobre impacto fiscal de projetos de lei que aumentam despesas",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdGs1R0NSNDBvNEZaYzBWbjhDcERDRzBEYWdzcDFIdlVlaWJZUlFORzVVdG1oZGE0QV9NZjRPbUZ2MTJzMzRQSklVZ1NRb2tMS3ZPQS1Jcy1FLUQ5STdCWFNzUmlyLTVVZndiRmlod2dnMDBXMlpJOXpwRmE4LXJIaWo5SmxxS0VodVZBd2RSYmRnelFpRHVYY09oaUhYVjV2aHExcjZ5c2tyT3NtSms0Ym1pTlZ4ZU1xbTNYcVoyNjZ1Qkl5LTVRbjllYVFKUQ?oc=5",
+   "data": "2026-12-21T20:29+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF homologa aditamento a acordo entre União e DF sobre situação financeira do BRB",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzJrRExvZkZSVTcwRlRoRjV2RUpqYS1CcEFqeGZSS2VycDM2X0Nqc05TTG5jZGIxOTlJWnlrZjdDcTdMWW50clFHdTRENXZ2TmFQNkI0eVlwVU9yV0J4ZjF1cmtXc2pSQWhpRUdLaXJVWDRCUGVRRkp4blcyV2VqX2JFazhfQ3FSOXBXd04xTmJTTHoxZ2thbXExZktSWjdSd3dZMV90WTlnaVdiUE9TbnRZQTVjMzFKVnVzYi01S1BpYWc?oc=5",
+   "data": "2026-12-21T19:19+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Acordo de R$ 1 bilhão entre União e Rondônia sobre transposição de servidores é homologado",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzUtZlRoM0tHUHVjMHVPeG5HTTk4Y3ZjdmdhbkVoNzNPbzJqVF9TaGtFQTQyV2J3VVZMQnk1dFNzY25xMVdFRW5YQ0pmNnZEYXNSMTg1bm8zZUVGcEc0bWYxRGF2OFREd0swTjR0ZzBYcWJaMk5feGFiYzdPLWlHOEcyd19HUmhjdXVYN3Y4NkdlaHJGNk5JeXVzcG9VUHNyMTdJemRsM29RZ0p2VDZPSm8xc29xY2tnTG94RHNqNG5kbG1LYXdJbGFrb2I?oc=5",
+   "data": "2026-12-21T19:07+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVjVGaVdOZjQyZDZTQ2c5UzRVSl9lQlJvMU93OVQwWWU0UEwwX01WV1ZLSFh5MURLZDZ0VU5kSUNsZkdWejU2cGhZVEtIRFlRR1d4ZHZOdXFPTFVBSnB2dGV4X3FaeWg5OEdQRzRUb2E2dXZDcWtndWZtRjJYTjMzX1ZRZTBabGFwX0lNRy16RDloeC1kX0lUWk5sUTBjZ3lWSjZ6WGpoUERRd0ZEQ19qdEpfSDM2TVhXT3BLNFUtNkZfWjdiT24xR2NfTEFaMGYyUjJQd0daWU1wRnVyZllB?oc=5",
    "data": "2026-12-21T18:20+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -78,7 +110,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "STF marca audiência sobre reparação de Brumadinho",
+   "titulo": "STF marca audiência de contextualização sobre reparação de danos em Brumadinho",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0k0SG50bUo4RVZhLXl3UHB6SElmY2tISUh1ZE5yWDdUSmYtblNMQ2IzaUVVNmh4Uzh0X0thc2QxMnJkR1FlQjJJVWpUN0lRQUw0cmZNcGoyZjJQamhoRDRRWTltZE9ZcG9pNWJWaXRyZkJIT0FwZ1MwemoxVTEyYXJmWUVXTVFYcUtxMVBaeUFUdTdNUWJF?oc=5",
    "data": "2026-12-21T12:54+00:00",
    "tipo": "outros",
@@ -98,6 +130,14 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRUFSekRlTDMxaDd3R0tyZURhak0zWEdzYUNxRW9TRFVNYjVOb205MVhlM3VNWnl6dno1Qm9Tdk1wbUdndUg0UjdZTFVZeUg1NXNVRmVvVHRwUldzWHc0S01NZW84SngwVEQyR0dHUmpkTy1HMEpYZmV5YzREYW10TEtIcDhlVy1HQW1KSkwwVjB3aEE3TEJBTjZ2aXkwSHptTHc4LWxGejFuUVV0NnE5WVR1N3UtWFJqbldaSUQweDlSWERkeWZNWWFHLUNrSF9FbllBaU5HbTJRVnpybVNpZEFfc3lqUm9NVmszZjZ0ZWlqSVUwMFhCWkwtLXFCbEZXRkpsSQ?oc=5",
    "data": "2026-12-21T09:50+00:00",
    "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Supremo arquiva denúncia contra ministro da Fazenda e ex-secretário do Tesouro",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rRDh0YTZGRk1GbkppdWlTWGlCV2J4dXh3eUdscFY5ejZ5bVhFb3d3NmRpSXV4X1Z2d0xmTzJkb3BGRXNMbWdUOTlmU0JjZUVQeUgxdFFEcXFUcXo2Uk85ZVZRbE5Fcm5Oc3pubkNBWW1GVFBESGw2RHJUdw?oc=5",
+   "data": "2026-12-21T03:56+00:00",
+   "tipo": "outros",
    "processo": ""
   },
   {
@@ -207,25 +247,9 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "7,41 decisões por minuto em 2026 e início da relevância",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHRHWFYyRjdGUTVGOEQzVWd6aVdlS0Ewa2FtX2F5VTJVVUJoSlBGaEFPVy1TRHRPLUJDMDkzWjdVOVV6OVBoMFYtMHZQN2lkdEtiRHhYSElrRDJJcEN5aG1IaG1XX3YydklGVjJ2X3g4MzEwUHRBYkY2VEV1X0lGcmxHXzNJY3BIOHQwVTJRaDctUlFDeXVfOWRfaEQ0MzQ2SVZ4ZmV2TU45YXNLLXZZbHpyYXV4UEYwelZLNklsRXplT1NZQnZDMldjeG9FOXpyY0p3cXlIRzMwRDJNVmF2dlpFVlRKQm81elotYW5FNEN5UVZqMmFRbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYlVPQldUQllNdlhsWTdSTXJ5OUJQQTNWVVlNNWJQcVI4UGVfWVNoTHd5VU9xMHh4c2swb1BjWVVHS3BQVlNxcnFkWGQ5NkFfZWVwTUNKeXFUeHMzdmNZc1lLOUFOdXZWRDByX29jVWRGLThEYjFFbE5MMDRaU0ZlN1RaMUdWcXA2VTB3c2d4QUZTenQyVmlqMjZPbDk1cjVKSnBMeHJDSER0YklSdnQ1M0UtUG9SRjlwUjAxVS03UW9HMjY1dzJUdE1hNG5rdlhHVU1lbHBpSWd3ajRJOWdkRzFfOThRbW95MG55dGRIcko2NTVHVFB0bg?oc=5",
    "data": "2026-12-18T19:26+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
-   "data": "2026-12-18T19:15+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Agenda do presidente do Supremo para quinta-feira (05/04)",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wZkRIYXZsV0Q1cDd2ZGhBSm03SUVURndMcnJjODhNT21jRFNNZ0lSVGZrTWVub2xaNkFEOHhVTHRScW9uc2NwaUNyekhfRUhFSzNtc3dMSnlrelhXRmI2S3c5WXVvV2lBQ1haLWxWd2NoX1lzVGVzUmZmMA?oc=5",
-   "data": "2026-12-18T15:27+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
@@ -462,6 +486,14 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
+   "titulo": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMk01LU51YzNsdmpVOXFrV3l6dzNpVUhGb1RMN0ZSQ0hmZnBTUHVOakhkWmN1RHpaQU9XY0ZCT21mMWtyYzRhTE5aR2hISFduSmtWMHI3ZWJiN1ZvSVlxWnZOTFhoM1ZMbUx0RVBNM2V3UTRSblo1WnNzSUlzNmp2ZmxYOVFZTHp1V1Y5eHRXbGExRk95SllEZWx4bUotYzdXMGM0QVk0aDVQTEduZm9DdlM0dzRGSU5jVW5yRmtEcV82UmpDd3lnMUlqcDRpaHZNMmFsdjNxN3laT2NWVWdTaWgzWHZyRU8zOWdvUXZ1UXFxbjVONEE?oc=5",
+   "data": "2026-12-15T10:00+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
    "titulo": "STJ definirá se cliente pode cancelar débito automático unilateralmente",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNkFKeGtNYTdwVFk3aVZvcmpSdGFoSEVSa05faEdMazhyeTdhemFiSkJRSHY3dkE0d1lsOWJjRDBtN0otYU5OSmx0dWhRdW9DTTNLRlY0SjQ4d3lHZ2l0ZVFrMGR6bXpnZGNBaC04amhrakdnTXFjVHQya1dUMW9uU1JhQ1ZGYUpLbXo1V0tBLWh1WGxObXR1UEstUDNYWVRwZFV5RzVNaFp2RERGVHg4c0IzNU1BMnZMS2k3akt2aTNldm1HbXhndUVxWGoxRXZ0b2tBSTI3dlBRUFNGeGJPT1NrYkxsWkotR1VrQTdjTnROaEZvN0ZMUWZxT2VpN3NpcmZTS3djYjFfcjAtbXhaNVl5dkNvUU9vd3QxQg?oc=5",
    "data": "2026-12-15T09:50+00:00",
@@ -479,23 +511,15 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "STJ realiza seminário e incorpora biblioteca dos professores Rosa Maria e Nelson Nery na terça-feira (15)",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQYUs5V1FubWxSVWdPODIySjFyaXF1LXNWODExeVNTSktoU3pjZ0NXV3BaZTByOG9rMGlBeHRVb200T2c4T29SX1d2aERFS1U0VUlYX2lkRnhLX2lDc01ReVZnMHktVU1KbnNmeko4ZHpoNDduYndSV01HZEtiWDZkY3hCcVZrdG9LUmszQXRqN082dmpEWnFJdDJSQldoYlQtNmZEM0F5MDVCdXFBb1hXNlF0aGhSR2R3elVfSXQ4V0pySVFNQk9URHdFYkdKOUNDdkxKQlRqTzJ1ZWVnVTFacXBhV2pwVk85dmtnUU5oTFEtSWhCUzBzWDRYTXU1ajU3VWF1WVRBcndPclZmRHJaNlVseFZpUS1DZVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWUgzemx3NUxTUTVQOVl1Q2p0ZklWc3kzZWY2cWRobTRBcXhycm1HaUdTeUhJOWpWVm5JYUVpSzBvSmRpLXBhN3hVQ2NTWENmOFEzVTM3Nzd2YVdYdlhhYndCZmpJUzZLbFdXdmE3S1MxZ1JuQjNVYmZTVWM1ckx4cVhGVUhqdE5SVkNCOThmMmFYRXR0b1hZdE9xeHVUaS1SNUJHajY4RURGZ2c0QlNJS3pTdnRiRk5STVNIaG9Zb1NGLXZUa0FaWk1mNUY3RHNQVUY0X1pCSnZ6SDRiSjJDOFV4b1lTUHR6elBSa1BDRXhjS1k1TFFXUjhvY3pONGZTVEs5UTFXQjlFc2tHWWFUZTR5R3dic0QyX0E?oc=5",
    "data": "2026-12-14T20:54+00:00",
    "tipo": "institucional",
    "processo": ""
   },
   {
    "tribunal": "STJ",
-   "titulo": "Simpósio destaca importância do diálogo na implementação da relevância",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNQ3BPdzExR0VyelZSTWRhSllmTkRoVy1JSEdrdWZfYWVXTXdCN0ktV0Y1cWpidTJhMUJ2T2U0aTg1emdSMk10N1FMYXdRcFFRcDJtMjJjcjhLR0dqU3ZtS0xCYjdoRE8wbkNYenpTMTlKUzREYnlrQVJqb0JGSW1lWXViTGg1SHpqeXI1eVhkbVM5Yzh6c0RIakVVQUNNQXZmTGtPQzRIaE9nYXVKSy1DX1JYdFVkME5lMVpMclZDUU9DdUJPNUJJQ2xWM0V6dWxfSGJ4V2FUMExCTlowR2h2Y05XUE5fTDROZHZRQ3RpN1c4TkJPMGFjd1RKbEdxQVhMN21MRUtIU29QWldmUXBCd2ptUTlYdDNlRFN0c1FCNHU?oc=5",
-   "data": "2026-12-14T20:19+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "STJ lamenta falecimento do cacique Raoni nesta segunda (14)",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZnF2dzBBc3BKVndCVm1GRjJSdGpzOVVON0dYVU9JRHB5UmwxTy10MmN6bVlKSzAtSXVSbXFqWHR1dkxiQ1pIZjhrcjZ0Zm5pcmt6d3dpa2Z0akNodjFQbU81Yy0xdWFIclZDc0xIZ21UTy1KYnFrVkNGa0F6em9rYnZ6dERDTGNDWWhhNVpudTFsenpQNzExVjZtQTNMZHNodnVTU2JXaExnYWlycUc5RWhpM3gzRjNyeU5yU2NER3pNQ3ZGUWZoR1FzQVFPTGdaMXN4cVdGZ0l1ZWlQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSXQ3MjllcW9mZTFyM3J1NzJTVzVMYnllUEdORlh6N0RCeTZoV1RISkl1bkk2UDQwZEhxS1NRaHZnaXAyQ2s2Z3Z5RURVcWN6dWdfdjZxMVRlaTJ1SzB4YV9LMUdreDVfZkx1UDBjLUo2dTJsLVIxbGRIQkhlRUdjdVhHRjljd0NUdG1iVUFSX3ZzbmdoY2FDQ0tDNEh5Ujl5bnJFOGZwa190NHd2UnZTVGYwQmtNQ3ZadUQ4M2hDSkNFbUtqeFZDVEMzZjVTSlJDUkNaQXd5X3BaQldn?oc=5",
    "data": "2026-12-14T20:09+00:00",
    "tipo": "decisao",
    "processo": ""
