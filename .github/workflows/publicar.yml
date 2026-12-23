@@ -36,7 +36,7 @@ jobs:
       - name: Coletar notícias do STF e do STJ
         if: github.event_name != 'push'
         run: python scripts/atualizar_tribunais.py
-      - name: Informativo — comentário do membro e e-mail aos inscritos
+      - name: Informativo - comentário do membro e e-mail aos inscritos
         run: python scripts/informativo_email.py
       - name: Salvar alterações
         run: |

@@ -38,7 +38,7 @@ jobs:
             site/data/informativos.js
             informativo/comentario-da-semana.md
           commit-message: "Informativo LATS: nova edição para revisão"
-          title: "Informativo LATS — nova edição para revisão"
+          title: "Informativo LATS - nova edição para revisão"
           body: |
             O Claude redigiu a edição desta semana a partir das notícias oficiais do STF e do STJ.
 
@@ -54,5 +54,5 @@ jobs:
 
             Para corrigir um resumo, edite `site/data/informativos.js` nesta branch.
 
-            **3. Merge** — a edição vai para o site e, em seguida, **o e-mail é enviado aos inscritos**.
+            **3. Merge**: a edição vai para o site e, em seguida, **o e-mail é enviado aos inscritos**.
           labels: informativo

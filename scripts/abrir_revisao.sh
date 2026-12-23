@@ -69,11 +69,11 @@ Em *Files changed*, abra `informativo/comentario-da-semana.md` › menu ⋯ › 
 
 Para corrigir um resumo, edite `site/data/informativos.js` nesta branch.
 
-**3. Merge** — a edição vai para o site e, em seguida, **o e-mail é enviado aos inscritos**. Aprove em até 10 dias.
+**3. Merge**: a edição vai para o site e, em seguida, **o e-mail é enviado aos inscritos**. Aprove em até 10 dias.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
 C
-TITULO="Informativo LATS nº $NUM — revisão"
+TITULO="Informativo LATS nº $NUM - revisão"
 if [ -n "$PR" ]; then
   "$GH" pr edit "$PR" --title "$TITULO" --body-file "$TMP/corpo.md"
 else

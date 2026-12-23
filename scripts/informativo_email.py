@@ -54,7 +54,7 @@ CAMPOS = {
     "titulo": "Título do comentário",
 }
 MODELO = """<!--
-  COMENTÁRIO DA SEMANA — Informativo LATS
+  COMENTÁRIO DA SEMANA - Informativo LATS
 
   Cole aqui o comentário de um membro da Liga sobre uma decisão do STF (ou do STJ).
   Preencha cada campo depois dos dois-pontos e escreva o texto abaixo da linha "Texto:".
@@ -267,12 +267,12 @@ def brevo(metodo: str, caminho: str, corpo: dict | None = None):
             t = r.read().decode() or "{}"
             return json.loads(t)
     except urllib.error.HTTPError as err:
-        raise SystemExit(f"Brevo {metodo} {caminho}: HTTP {err.code} — {err.read().decode(errors='replace')}")
+        raise SystemExit(f"Brevo {metodo} {caminho}: HTTP {err.code} - {err.read().decode(errors='replace')}")
 
 
 def criar_campanha(ed: dict, teste: bool = False) -> int:
     marca = "[TESTE] " if teste else ""
-    assunto = f"{marca}Informativo LATS nº {ed['numero']} — {ed['titulo']}"
+    assunto = f"{marca}Informativo LATS nº {ed['numero']} - {ed['titulo']}"
     r = brevo("POST", "/emailCampaigns", {
         "name": f"{marca}Informativo LATS nº {ed['numero']}",
         "subject": assunto[:200],

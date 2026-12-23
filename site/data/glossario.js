@@ -1,5 +1,5 @@
 /* =====================================================================
-   GLOSSÁRIO DOS TRIBUNAIS SUPERIORES — LATS UFRN
+   GLOSSÁRIO DOS TRIBUNAIS SUPERIORES - LATS UFRN
    Para adicionar um verbete, copie um bloco { ... } e preencha:
      termo, sigla (opcional), tribunal ("STF", "STJ" ou "STF · STJ"),
      definicao (2 a 4 frases), base (fundamento legal), ver (termos relacionados).

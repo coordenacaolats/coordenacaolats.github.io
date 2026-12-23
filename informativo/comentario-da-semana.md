@@ -1,6 +1,6 @@
 <!-- Informativo LATS nº 4 -->
 <!--
-  COMENTÁRIO DA SEMANA — Informativo LATS
+  COMENTÁRIO DA SEMANA - Informativo LATS
 
   Cole aqui o comentário de um membro da Liga sobre uma decisão do STF (ou do STJ).
   Preencha cada campo depois dos dois-pontos e escreva o texto abaixo da linha "Texto:".

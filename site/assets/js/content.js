@@ -1,5 +1,5 @@
 /* =====================================================================
-   LATS UFRN — CONTEÚDO DO SITE
+   LATS UFRN - CONTEÚDO DO SITE
    ---------------------------------------------------------------------
    Este é o ÚNICO arquivo que vocês precisam editar no dia a dia.
    Para adicionar um membro, artigo, vídeo, podcast ou formulário,
@@ -92,9 +92,9 @@ window.LATS = {
       autores: "Vítor Augusto Monteiro Heronildes · Igor Freitas Perdigão",
       membro: "Vítor Augusto Monteiro Heronildes, Coordenador Geral da LATS",
       orientacao: "Prof. Dr. Ricardo Tinôco de Góes (UFRN · ESMARN), Juiz de Direito",
-      publicadoEm: "Dilemas do ordenamento jurídico em perspectiva: dos fundamentos teóricos à aplicação do direito. Editora Noeses, pp. 337–367.",
+      publicadoEm: "Dilemas do ordenamento jurídico em perspectiva: dos fundamentos teóricos à aplicação do direito. Editora Noeses, pp. 337-367.",
       palavras: ["Composição do STF", "Art. 101 da CF", "Magistratura de carreira", "Indicação presidencial", "Sabatina no Senado"],
-      resumo: "Até que ponto os requisitos do art. 101 da Constituição — notável saber jurídico e reputação ilibada — abrem espaço para indicações que deixam de fora a magistratura de carreira? O capítulo analisa a composição histórica do STF, o papel homologatório do Senado e a presença de um único juiz de carreira na Corte atual, e discute propostas de reforma à luz de modelos estrangeiros, como a densificação dos requisitos, a quarentena para ocupantes de cargos políticos e a reserva de vagas à magistratura.",
+      resumo: "Até que ponto os requisitos do art. 101 da Constituição (notável saber jurídico e reputação ilibada) abrem espaço para indicações que deixam de fora a magistratura de carreira? O capítulo analisa a composição histórica do STF, o papel homologatório do Senado e a presença de um único juiz de carreira na Corte atual, e discute propostas de reforma à luz de modelos estrangeiros, como a densificação dos requisitos, a quarentena para ocupantes de cargos políticos e a reserva de vagas à magistratura.",
       link: "artigos/escolha-ministros-stf-magistratura.html",
       pdf: "assets/docs/escolha-ministros-stf-magistratura.pdf" }
     /* Para adicionar outro trabalho, copie o bloco acima. Campos opcionais:
@@ -102,28 +102,28 @@ window.LATS = {
   ],
 
   /* =================================================================
-     VÍDEOS — PODCAST e AULAS GRAVADAS
+     VÍDEOS - PODCAST e AULAS GRAVADAS
      -----------------------------------------------------------------
      No campo "video" você pode colar QUALQUER um destes:
        • link do YouTube  (https://www.youtube.com/watch?v=XXXX ou https://youtu.be/XXXX)
        • link do Google Drive (arquivo compartilhado como "qualquer pessoa com o link")
-       • link do Spotify (episódio) — vira um player de áudio
+       • link do Spotify (episódio) - vira um player de áudio
        • arquivo de vídeo colocado na pasta assets/videos/ (ex.: "assets/videos/aula1.mp4")
-       • link do Instagram (Reels/post) — vira um botão "Assistir no Instagram"
+       • link do Instagram (Reels/post) - vira um botão "Assistir no Instagram"
      Deixe "video" vazio para mostrar o card como "em breve".
      O primeiro item de cada lista é o destaque (aparece no player grande).
      ================================================================= */
   podcast: [
-    { episodio: "EP 01", titulo: "EXEMPLO — Quem fiscaliza o guardião da Constituição?", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Primeiro episódio do podcast da LATS: os limites institucionais do STF e os projetos de reforma do Supremo.", video: "" },
-    { episodio: "EP 02", titulo: "EXEMPLO — Bastidores de uma sustentação oral", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Como se prepara uma sustentação oral perante os Tribunais Superiores.", video: "" },
-    { episodio: "EP 03", titulo: "EXEMPLO — Precedentes no STJ: o que muda na prática?", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Recursos repetitivos, IRDR e a força dos precedentes qualificados.", video: "" }
+    { episodio: "EP 01", titulo: "EXEMPLO - Quem fiscaliza o guardião da Constituição?", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Primeiro episódio do podcast da LATS: os limites institucionais do STF e os projetos de reforma do Supremo.", video: "" },
+    { episodio: "EP 02", titulo: "EXEMPLO - Bastidores de uma sustentação oral", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Como se prepara uma sustentação oral perante os Tribunais Superiores.", video: "" },
+    { episodio: "EP 03", titulo: "EXEMPLO - Precedentes no STJ: o que muda na prática?", convidados: "Convidado(a) a definir", data: "", duracao: "", descricao: "Recursos repetitivos, IRDR e a força dos precedentes qualificados.", video: "" }
   ],
 
   aulas: [
     { categoria: "Aula Inaugural", titulo: "Quis custodiet ipsos custodes? O Modelo de 1988, a Restauração dos Limites Institucionais e os Projetos de Reforma do Supremo", palestrantes: "Profa. Dra. Christine Peter · Profa. Dra. Ana Beatriz Presgrave · Prof. Dr. Pedro de Oliveira Alves", data: "", descricao: "Aula Inaugural da LATS, realizada na Assembleia Legislativa do RN.", video: "", instagram: "https://www.instagram.com/p/Dd_uB0CNJrL/" },
-    { categoria: "Capacitação STC", titulo: "Capacitação da AGU — XVIII Simulação de Tribunais Constitucionais", palestrantes: "Prof. Dr. Cláudio Seefelder", data: "2026-11-10", descricao: "Encontro remoto de preparação dos participantes da Advocacia-Geral da União.", video: "", capa: "assets/img/stc/agu-1-foto.jpg", instagram: "https://www.instagram.com/p/DfmwNsYFfGJ/" },
-    { categoria: "Capacitação STC", titulo: "Capacitação dos Advogados do Requerente — XVIII STC", palestrantes: "Dr. Jules Queiroz", data: "2026-10-29", descricao: "Primeira capacitação da edição, voltada aos advogados do requerente.", video: "", capa: "assets/img/stc/req-1-foto.jpg", instagram: "https://www.instagram.com/p/DfIIW-lFG7h/" },
-    { categoria: "Aula", titulo: "EXEMPLO — Introdução ao controle concentrado de constitucionalidade", palestrantes: "Nome do(a) professor(a)", data: "", descricao: "Aula do ciclo de formação interna da Liga.", video: "" }
+    { categoria: "Capacitação STC", titulo: "Capacitação da AGU - XVIII Simulação de Tribunais Constitucionais", palestrantes: "Prof. Dr. Cláudio Seefelder", data: "2026-11-10", descricao: "Encontro remoto de preparação dos participantes da Advocacia-Geral da União.", video: "", capa: "assets/img/stc/agu-1-foto.jpg", instagram: "https://www.instagram.com/p/DfmwNsYFfGJ/" },
+    { categoria: "Capacitação STC", titulo: "Capacitação dos Advogados do Requerente - XVIII STC", palestrantes: "Dr. Jules Queiroz", data: "2026-10-29", descricao: "Primeira capacitação da edição, voltada aos advogados do requerente.", video: "", capa: "assets/img/stc/req-1-foto.jpg", instagram: "https://www.instagram.com/p/DfIIW-lFG7h/" },
+    { categoria: "Aula", titulo: "EXEMPLO - Introdução ao controle concentrado de constitucionalidade", palestrantes: "Nome do(a) professor(a)", data: "", descricao: "Aula do ciclo de formação interna da Liga.", video: "" }
   ],
 
   /* ---------- Inscrições e formulários ----------
@@ -148,7 +148,7 @@ window.LATS = {
   ],
 
   /* =================================================================
-     STC — SIMULAÇÃO DE TRIBUNAIS CONSTITUCIONAIS (página verde)
+     STC - SIMULAÇÃO DE TRIBUNAIS CONSTITUCIONAIS (página verde)
      ================================================================= */
   stc: {
     edicao: "XVIII",
@@ -165,12 +165,12 @@ window.LATS = {
       texto: "A edição de 2026 tem por objeto a Ação Direta de Inconstitucionalidade nº 9.001, ajuizada contra uma lei fictícia que institui o cancelamento automático de benefício social de titulares que realizem apostas em plataformas on-line. Cabe ao Supremo Tribunal Federal decidir se a norma é compatível com a Constituição Federal de 1988."
     },
 
-    /* História da STC — linha do tempo */
+    /* História da STC - linha do tempo */
     historia: [
       { ano: "Origem", titulo: "Uma tradição do Curso de Direito da UFRN", texto: "A Simulação de Tribunais Constitucionais reproduz um julgamento perante o Supremo Tribunal Federal e se consolidou como uma das atividades acadêmicas mais tradicionais do Curso de Direito da UFRN, marcando gerações de estudantes." },
       { ano: "Até 2021", titulo: "Dezessete edições", texto: "Ao longo de dezessete edições, com sessões no Pleno do TJRN e parcerias com a Justiça Federal, estudantes ocuparam a bancada e a tribuna de um Plenário simulado. Em 2020, durante a pandemia, a STC promoveu uma série de lives sobre a Constituição." },
       { ano: "2026", titulo: "Nasce a LATS", texto: "A Liga Acadêmica de Tribunais Superiores da UFRN é lançada como herdeira do legado da STC, retomando essa trajetória com escopo ampliado: ensino, pesquisa e extensão." },
-      { ano: "2026", titulo: "XVIII edição — a tradição retomada", texto: "A Simulação volta sob a organização da LATS, com processo seletivo, capacitações com profissionais que atuam nas Cortes e sessão de julgamento em 27 de novembro." }
+      { ano: "2026", titulo: "XVIII edição - a tradição retomada", texto: "A Simulação volta sob a organização da LATS, com processo seletivo, capacitações com profissionais que atuam nas Cortes e sessão de julgamento em 27 de novembro." }
     ],
     /* ---------- Acervo das edições anteriores ----------
        Fotos e informações tiradas do Instagram da STC (@latsufrn, antigo perfil da Simulação).
@@ -221,8 +221,8 @@ window.LATS = {
     cronograma: [
       { data: "até 24/10", titulo: "Inscrições", texto: "Edital publicado e inscrições abertas para Ministros, Requerente, AGU e PGR." },
       { data: "27/10", titulo: "Selecionados", texto: "Divulgação dos acadêmicos selecionados para a equipe de participantes." },
-      { data: "29/10", titulo: "Capacitação — Advogados do Requerente", texto: "Com o Dr. Jules Queiroz, Advogado-Geral da Câmara dos Deputados." },
-      { data: "10/11", titulo: "Capacitação — AGU", texto: "Com o Prof. Dr. Cláudio Seefelder, Adjunto do Advogado-Geral da União." },
+      { data: "29/10", titulo: "Capacitação - Advogados do Requerente", texto: "Com o Dr. Jules Queiroz, Advogado-Geral da Câmara dos Deputados." },
+      { data: "10/11", titulo: "Capacitação - AGU", texto: "Com o Prof. Dr. Cláudio Seefelder, Adjunto do Advogado-Geral da União." },
       { data: "27/11", titulo: "Sessão de Julgamento", texto: "Das 8h às 16h30: sustentações orais, votos dos Ministros e proclamação do resultado pelo Plenário. Aberta a espectadores, com inscrição gratuita." }
     ],
 

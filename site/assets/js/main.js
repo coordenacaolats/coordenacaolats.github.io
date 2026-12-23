@@ -1,4 +1,4 @@
-/* LATS UFRN — comportamento do site (não precisa editar) */
+/* LATS UFRN - comportamento do site (não precisa editar) */
 (function () {
   const D = window.LATS || {};
   const $ = (s, el = document) => el.querySelector(s);
@@ -174,7 +174,7 @@
     </article>`;
   });
 
-  // Podcast — player em destaque + lista de episódios
+  // Podcast - player em destaque + lista de episódios
   const pod = $("#podcast-player");
   if (pod) {
     const eps = D.podcast || [];
@@ -336,7 +336,7 @@
 
   const sel = $("#selected");
   if (sel) sel.innerHTML = (S.selecionados || []).length ? S.selecionados.map(s => `<div class="reveal"><b>${esc(s.nome)}</b><span>${esc(s.funcao)}</span></div>`).join("")
-    : `<p class="empty">A lista completa foi divulgada no Instagram${S.selecionadosInstagram ? ` — <a href="${esc(S.selecionadosInstagram)}" target="_blank" rel="noopener" style="text-decoration:underline">ver publicação ↗</a>` : ""}.</p>`;
+    : `<p class="empty">A lista completa foi divulgada no Instagram${S.selecionadosInstagram ? `: <a href="${esc(S.selecionadosInstagram)}" target="_blank" rel="noopener" style="text-decoration:underline">ver publicação ↗</a>` : ""}.</p>`;
 
   // Lightbox
   document.addEventListener("click", e => {

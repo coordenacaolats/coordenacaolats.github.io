@@ -1,4 +1,4 @@
-/* LATS UFRN — Informativo, painel "Em julgamento" e notícias dos tribunais.
+/* LATS UFRN - Informativo, painel "Em julgamento" e notícias dos tribunais.
    Os dados vêm de data/tribunais.js e data/informativos.js (atualizados pelo robô)
    e de content.js (destaques escolhidos pela equipe). Não precisa editar. */
 (function () {

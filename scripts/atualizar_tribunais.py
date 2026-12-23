@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-LATS UFRN — coletor automático de notícias do STF e do STJ.
+LATS UFRN - coletor automático de notícias do STF e do STJ.
 
 O que faz:
   1. Lê as notícias oficiais publicadas em stf.jus.br e stj.jus.br
