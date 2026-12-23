@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-22T16:27+00:00",
+ "atualizadoEm": "2026-12-23T00:57+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -73,6 +73,30 @@ window.LATS_TRIBUNAIS = {
  "noticias": [
   {
    "tribunal": "STF",
+   "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
+   "data": "2026-12-23T00:55+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "decisão que proibiu a tese da legítima defesa da honra fortaleceu o combate à violência contra a mulher",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMDFIZWlWRFJwVVlId0FCMFF6aWtYMDBHNlFnbHVlX0cxXzhTckQybGdQZGdKelp6UUNOSk9TMlhuaVgtLU95S2cxcFlMTGZxOXp0ZnUycksxYWRxMHlVd1QxQzVfU0s2T2dVUG9mYjVwMEFOYWRDcUsySnNPWDBDdlBudW5yb09iOFptLXpOYlhMUHN4M051SXY1NmIxSEY2SDFUbDY1QmJ4OGZlV1hELXZmbGpxcERfc0hONlRaTjZfdUpGbjBQR3Zxc3JGSURGbXNMd05qX0t3d2hPdGt4ZV9JSTVvbmM1bDVZMTNTR0lEdnBl?oc=5",
+   "data": "2026-12-22T19:13+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Em mensagem de Natal, ministro Fachin reafirma compromisso do STF com a democracia e a Constituição",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT1JDTnZBYklWNFl5ZExCZW5FNjRwckoyMHZIcjROcjVQZDBwTUZqN1gtT1pwT3dfYlZmWXphQWUzREVoaERPNGRJNUdkU185SktneGMyZDdKUndKR1N4NGJaOEN3MGc3RGg3UUNYSzdnSGhGNHZxLVlTXzBfNmRHLVRwdTBNWmVnODVPZy1JUEJLTDh1alZfVEF3Z3JpSnBKRVJNUXh0UjhRdi1VLVo1ckswQjBBWS1oX2kxcTlONklsbEoxUHgyb3d4WWJVZnkwbHk1eGN4cEw?oc=5",
+   "data": "2026-12-22T16:34+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
    "titulo": "STF recalcula penas de lideranças regionais e financiadores da tentativa de golpe de Estado",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWlZNcUgxM1czQjhQczF5MUNlREphazFsbHhDVlpMTDBiWFRCTDNPRklnOTRrYmRydUFZbjZ6dkJVeXlVZms1VldDUmVraTBDSHlLWjZEeDEyc0l6TV8zWEJ3QWZCVWpCQ3RCYzJJNG1TcmoybTlaWTV5QU5RWmN6cUJtSlZVZHFqejhFbGtpSFlTeDNsVG5QZlB0c1ZnZUs5SVU5RFRpOGlmLVZLbklrVkxiakNZcDIwN25mUjhUczdzUVp2Njg2UHQ2aEJCTFE?oc=5",
    "data": "2026-12-22T16:15+00:00",
@@ -97,7 +121,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "assistido pela Defensoria Pública deve ser intimado por AR",
+   "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdVc2Y0tQUThXQkdpTnNlQ3JRRGRPUUVWRTc4bENwclJhX2dtMmh5UngzQmVwSFFPcnpEOXFfZHZZV0JIMWpLcVdTUnZTY1d6RFJQNmRLWEFNZU1WT3dnUmhuS0t1QXRmcjlrTDVDdEhmbG1UcjVmSHRRdnZqVlRNVmU3N3JKVG12U0JfRl9MYkR6bUk5WHd5b2lMT3N0SzE5REl5UXNzdXZaV2ZPS29zOHptbjhPdUFtWmcxWmFkMXVCdnBwVlEzV25ET2l3VzBTUXFsVllJZDNiS3BPVHdhU3U0Q3JlTjdFUWcyNklCUDYtUndSVmFSYmViVW1ZTDNhUXNUMEFDRWFybmJCRkQ5eVltbw?oc=5",
    "data": "2026-12-22T09:50+00:00",
    "tipo": "decisao",
@@ -145,6 +169,14 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
+   "titulo": "8 de janeiro: confira recálculo das penas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
+   "data": "2026-12-21T14:14+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
    "titulo": "STF marca audiência de contextualização sobre reparação de danos em Brumadinho",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0k0SG50bUo4RVZhLXl3UHB6SElmY2tISUh1ZE5yWDdUSmYtblNMQ2IzaUVVNmh4Uzh0X0thc2QxMnJkR1FlQjJJVWpUN0lRQUw0cmZNcGoyZjJQamhoRDRRWTltZE9ZcG9pNWJWaXRyZkJIT0FwZ1MwemoxVTEyYXJmWUVXTVFYcUtxMVBaeUFUdTdNUWJF?oc=5",
    "data": "2026-12-21T12:54+00:00",
@@ -177,14 +209,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
-   "data": "2026-12-21T08:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
    "data": "2026-12-19T15:00+00:00",
@@ -196,14 +220,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Câmara de Conformidade de Precatórios vai prevenir irregularidades e ampliar segurança jurídica",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOXJwX0V0a0hjX0VRcHYtYnVzaWppbkxNcWJQaW5KWHN2bGRyOE5fdnpYRzZ2dWVGWjBhbDJsT3o4Z1JPcG02VjRrVUpPTlQ0Rk5BVW1hNzFhUWpJdTRTYndNRGlfN2F6MUJrM2kzWTdtWm14cEczbkhLRkFJNVhHWjJJYXhGdEszb2ZyRnRoeUhOeWI5QUFveW1NNFhfV3NaTDZTNDRFNjl0SGhmZGJxTy1KRy14X0tVNW44WXY1dVF2dkRaTmVCbWkwVVZUNzMwTVNmVw?oc=5",
    "data": "2026-12-19T14:28+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "8 de janeiro: confira recálculo das penas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
-   "data": "2026-12-19T14:10+00:00",
    "tipo": "outros",
    "processo": ""
   },
