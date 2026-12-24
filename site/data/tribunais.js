@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-23T16:14+00:00",
+ "atualizadoEm": "2026-12-24T01:05+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -73,7 +73,23 @@ window.LATS_TRIBUNAIS = {
  "noticias": [
   {
    "tribunal": "STF",
-   "titulo": "STF libera votação de projeto que autoriza empréstimo de até R$ 30 milhões em município gaúcho",
+   "titulo": "8 de janeiro: confira recálculo das penas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
+   "data": "2026-12-24T00:00+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVmEzRW1qR3V4TUxkeUliTXhDOEM2ejN5bEJ1ZGludWptOGpNNFpMUWdwdDJKekFpZGp1TUJEVU9pUnJreTUzSmVlZnhYVGJyWnZET3VKWE5HN293WVdJdTBqVm1FbFlUZEF6YktHSlN1ZDNHbHpRX2k4ekZYS0NsZEJRS2d5dFpGZm1qUG1rc2FhMllCRXJ2NTFaTjJNVC1SMjExVXZWekU1M2hPSnBkX0hQWFpUQnptNEpZTGhCaDZxR3kxT2Q4cXoyczFIQW55aThuNmxvaWd4d1hzb3I5b093ZFI1aWtrcUpoR3Q4MEo2Z1E3a3FJSWpackRJVS1sREw5dHNhaURQX0s2YlVSLXJVRGRCTmZMTkdLMXd3?oc=5",
+   "data": "2026-12-23T14:40+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF libera votação de projeto que autoriza empréstimo de até R$ 30 milhões a município gaúcho",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOenVXd1lfR1hoR1BJRG5ZZUV3YzcxSDZRU3ZhN0FpQlZSYnJIcnhnS0w1aGphczVtUXIzbHc1ZzdQZXIyUjlxTkFybXBBOG9kemcxYnFOYm1lX0VvUDdtd19YZlg4LVphQy16dUo3dmlKR0hqOVlYZ3kzMUpJRzliai11eWp3dkQ0ZFdmUDVRZ1B2THdtUkZzU2ZmTW9hZTV0N1BKTk5SX3IwNldITFE4Y3U1ZENYbXd3ZkFiWDY2bnZLdWFaZVppaGl4Y2pLdmRtQ0E?oc=5",
    "data": "2026-12-23T14:29+00:00",
    "tipo": "decisao",
@@ -96,26 +112,10 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1sZnBuZzEybldJM1FZemZCOGpUOWhKa2p5VlJLRTJpRERzTzRvTVNSQWxLU0NPaEtnUHdPSVRmOW80VnNZUjkzVDBTWFZEMVQxVTJqSXFFLURfbENGNGpwZXdrbDlxemJnckN3NTJZcHJ3RjdyZ3I2ZWU4eS03akNJTExfeTFDS3A5eFlIdXIzQ1pTUUZlaldMZ0dLUQ?oc=5",
-   "data": "2026-12-23T10:57+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Acusada de esquema para levar drogas e celulares à prisão segue presa",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQW5fQlhabTNMS2JLX2FoY1dlTUFOQnFoek9peXV1bEx5UFk2U25BaWpVd1NycWMtd2trd0h5c05jbFpMeGN2U2REZzBGaHdEeE83Z01NSEdnVTZMcmdBVW1CVmVPdmdoWERWZTI2V2ZjamtEM25WdTRYcmowTGRLbEVIN29GSkpzR3laYmE2bTZCU0RqN1g4V19oY0tkNGhSSHRGSnBnSFVlOUhqQ2tpNHVSNTlHQU11Mk9GUmxObElQRWR6eW1DNnBDZEpjSXdfWWVCNi01b0c1R0VpOEFSdm1ZY3N5b0xMblFrWDJNcTYyekJOeUNqZ3lsRzBuSjlXekxWaGZJeThobEtoaGpONHdtZmhIS2c?oc=5",
    "data": "2026-12-23T10:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "STJ suspende bloqueio bilionário em ação sobre iluminação pública de SP",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcEhrY29IN1F5QzBFV1dEVlByQkVzUVZnNVY3OUE0c1RRYUl6M0JPeEhBUXdSbUZ2TVpvUEV0ZGRscnA0MWc4aWJPUC1vN2hNN3prUEx0eUU0aTRqX29ud0RWcEx5ZmhGUDFmUkt1TW82bXk5ZnZGbDJSOFlObkxoejdFOUJNM3NvNEZyeGx3cHlYeUJTa09XTkM1eWxFbUotRTIyUV9oUTNsRG00Y2wwZWs0b21PVkVscGxaTmk5cTQtMEpIODBvZDZ3OUxaWUd2QzRNR011UWdOR0tWNnZ5SVo5OFVlRnBLbDN5MURRRHhFOTNuRFgtVlBVWkppTERWVnBFaGZGOGhYSmtGRmpraDR1YzY0NDF1NTB4c3ZIVGNvbnlw?oc=5",
-   "data": "2026-12-23T09:55+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -202,7 +202,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVjVGaVdOZjQyZDZTQ2c5UzRVSl9lQlJvMU93OVQwWWU0UEwwX01WV1ZLSFh5MURLZDZ0VU5kSUNsZkdWejU2cGhZVEtIRFlRR1d4ZHZOdXFPTFVBSnB2dGV4X3FaeWg5OEdQRzRUb2E2dXZDcWtndWZtRjJYTjMzX1ZRZTBabGFwX0lNRy16RDloeC1kX0lUWk5sUTBjZ3lWSjZ6WGpoUERRd0ZEQ19qdEpfSDM2TVhXT3BLNFUtNkZfWjdiT24xR2NfTEFaMGYyUjJQd0daWU1wRnVyZllB?oc=5",
    "data": "2026-12-21T18:20+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -213,14 +213,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
    "data": "2026-12-21T17:57+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "8 de janeiro: confira recálculo das penas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
-   "data": "2026-12-21T14:14+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
@@ -292,14 +284,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWpPenNiWkxHTXpJeWhnelRVM3pxQjdEc1RxWTZEZ1BHcHpWMUU1dHZlR05Da2d4VC05d1hRV1p6NzVkd0I5eVFMVmR2dVdpOFVxWWYyOVYyNDlNSU9sc0Q1dEk2SjBEY2d4dFRuWUlqUFUzWDctYTFSOHQzX1E3dHQ0SmUxZWlrSHRnWW1UZVpvS2dENzA1TFNQSUEwYmRocTROR1l2dlItXzB5NTM3UmxPaG5KVWtOdDRpbXpaMkduZDBxOWZ3VW1IX0pIbWlxbHY0bFA0UER1b3RtbmFFSjBzSmVwTlJ0OUxfaFJJZmF5T1g4NnduVXRRZDlvRG9YeGdVbA?oc=5",
    "data": "2026-12-18T21:57+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5",
-   "data": "2026-12-18T21:22+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -489,14 +473,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 15/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERxc3lyNTBlLVAxY3FMYnBJd0pENk8xcXg5ZzVFcjJwMlU3eUtMOE5Gb2dGeUVhOWFfcjA1UTB2YzVNT3JNWFllNnlRT1ZObm94ZDR2TE1xWHo1d2k2SjA0SklpSUViQm9CUHZwNHRRY0E4a2dnNjNTVzd2SDNDcHhQTzV4d25hZlhCX1NISTNyLU1OQ3F1YQ?oc=5",
-   "data": "2026-12-15T20:28+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObFJ1Ni13c01WMm9IVTlkWlRuZGpvZ3hWdWJPTjhLRUZ0STVXQ05BTEdPRkFvU3YySFBqUGo2dzVrcC1vRUVqQWliRllrMDVxUy1uNjBOVGF1NVRDT3JKT1ZIUEdZd0QzWGVJd1pIemxyRzEzdEJ6dGpUdEw3YWpYVFRNWUJZcjRCTzJNUkpGc015WGNqTi1NOXo5UU9SZE9hc1dKMS05VVJsNTF4b0dnYk5MTWt2YkFJSk5jUnRxRjRLQkEzSlFUNlJIakxDSE54WHpVQ0lUOHRHbHBKQi1wd3VQLVpoN0JRX1FZY0tVTUN5Ym1uRzhLeEQzcm8wcGRyLU8wNVd1WkVvbEU?oc=5",
    "data": "2026-12-15T19:09+00:00",
@@ -533,6 +509,14 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMk01LU51YzNsdmpVOXFrV3l6dzNpVUhGb1RMN0ZSQ0hmZnBTUHVOakhkWmN1RHpaQU9XY0ZCT21mMWtyYzRhTE5aR2hISFduSmtWMHI3ZWJiN1ZvSVlxWnZOTFhoM1ZMbUx0RVBNM2V3UTRSblo1WnNzSUlzNmp2ZmxYOVFZTHp1V1Y5eHRXbGExRk95SllEZWx4bUotYzdXMGM0QVk0aDVQTEduZm9DdlM0dzRGSU5jVW5yRmtEcV82UmpDd3lnMUlqcDRpaHZNMmFsdjNxN3laT2NWVWdTaWgzWHZyRU8zOWdvUXZ1UXFxbjVONEE?oc=5",
    "data": "2026-12-15T10:00+00:00",
    "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "STJ definirá se cliente pode cancelar débito automático unilateralmente",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNkFKeGtNYTdwVFk3aVZvcmpSdGFoSEVSa05faEdMazhyeTdhemFiSkJRSHY3dkE0d1lsOWJjRDBtN0otYU5OSmx0dWhRdW9DTTNLRlY0SjQ4d3lHZ2l0ZVFrMGR6bXpnZGNBaC04amhrakdnTXFjVHQya1dUMW9uU1JhQ1ZGYUpLbXo1V0tBLWh1WGxObXR1UEstUDNYWVRwZFV5RzVNaFp2RERGVHg4c0IzNU1BMnZMS2k3akt2aTNldm1HbXhndUVxWGoxRXZ0b2tBSTI3dlBRUFNGeGJPT1NrYkxsWkotR1VrQTdjTnROaEZvN0ZMUWZxT2VpN3NpcmZTS3djYjFfcjAtbXhaNVl5dkNvUU9vd3QxQg?oc=5",
+   "data": "2026-12-15T09:50+00:00",
+   "tipo": "decisao",
    "processo": ""
   }
  ]
