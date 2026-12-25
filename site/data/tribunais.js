@@ -1,8 +1,19 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-25T01:01+00:00",
+ "atualizadoEm": "2026-12-25T16:12+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
+  {
+   "tribunal": "STJ",
+   "tema": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
+   "titulo_original": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzZUdk5hSUxRZk1ZQ1kxbVQwNDNOS0VHaGJmd3M1dlA2UHZRS2FGSkxvQ2wtcDFuU1NHNWpjOXlEUGx5Q2s3a05PMlhla2ZSZGJaN0hnRENWV2RxMmtaS1M2SHpnUzQ5Ny05QUR4MGFmSEpsa0ppdzlsS0tKSWY0MGwxYWY5M0xMV3hGand5RHJrbUtpMW9LajhoT2NpV1pNZU9xWE1QcXVaVEdBY0szeGlnckFlb3J5bjNldVkzR0N6VUhERF8zcDFTN2NlYTdaRlhTVzhMN0ZsNGpUeERFU2JWWnlfTy0wdlBHOTFXdnVGUWs?oc=5",
+   "data": "2026-12-25T09:50+00:00"
+  },
   {
    "tribunal": "STJ",
    "tema": "Primeira sessão julga 218 agravos da Presidência e baixa distribuição",
@@ -51,6 +62,14 @@ window.LATS_TRIBUNAIS = {
  "noticias": [
   {
    "tribunal": "STJ",
+   "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzZUdk5hSUxRZk1ZQ1kxbVQwNDNOS0VHaGJmd3M1dlA2UHZRS2FGSkxvQ2wtcDFuU1NHNWpjOXlEUGx5Q2s3a05PMlhla2ZSZGJaN0hnRENWV2RxMmtaS1M2SHpnUzQ5Ny05QUR4MGFmSEpsa0ppdzlsS0tKSWY0MGwxYWY5M0xMV3hGand5RHJrbUtpMW9LajhoT2NpV1pNZU9xWE1QcXVaVEdBY0szeGlnckFlb3J5bjNldVkzR0N6VUhERF8zcDFTN2NlYTdaRlhTVzhMN0ZsNGpUeERFU2JWWnlfTy0wdlBHOTFXdnVGUWs?oc=5",
+   "data": "2026-12-25T09:50+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 24/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3JEcGVHZEs5WHByNFA5NFJ1LXFJM0JqZ2ZkZHFCLUFOekh3Wl8wd3Fhd3c3azhCVExTNUVpWUMweDlvLTgtWF9GLW81MGtrZnUxM0w5TjczVWpXcE01MlNENTQtcUJzWmI2aVVTREJla0tQRUxqVVB4a2tjS3V5My1kdXhKX2ttbEV0bVQwMzJrWEFGeDUxUQ?oc=5",
    "data": "2026-12-24T21:41+00:00",
@@ -91,7 +110,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "nudez parcial não afasta crime de divulgação imagem íntima",
+   "titulo": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNlZLaXRKakNiSzZuT2s5eTdUM2ZRZk9mbnZQRjNYbEJ0eXp4MzF6aW9MZTBkOGYtV2UwR2E0bVRGeEdjS1dyNVlSR3JPcUg0TW1iRUFxTWRENERjaW5PaDRnUjY1UTVGcjBlak0yM19aNHdKMGNNWjBqRUdtUnc2dXVQR0xDczM4Y0JSM0t6RWFKQ3FkdWllY0ZNaGFPTnhKZlV0WkRMUGc4ZU1uODVHM1FCQUo2M2pWcW9ISmZCaVRCRHlPSlhnNng5aU9sdExBN2Nfc08xdnhqYXRLUG0zSjZjV241cjJtR09TRXhzdXB0Y0xOWXV4QjhZT2NfcjZ6RXlnX1Zqaml6RUE?oc=5",
    "data": "2026-12-24T09:50+00:00",
    "tipo": "decisao",
@@ -330,27 +349,11 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Riscos psicossociais no trabalho: STF prorroga até março suspensão de penalidades previstas na NR-1",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRm5wTEN3bHBoeGo2NW5nSXJDNjV6dUxldDVaVzI0N1NnLVN2Yjl4WGJ3UXNkcDZlVVdnellScWNCblpiczViUDUxM0syYk04MWFmU3N3YkZUVTU5ODJGWjBfSjE4YmxndHRGazJxZzZyUmgxS1V4QjR0d3NiZ3NDekVlMzZ5ZTIteUdKNkp5OTZnOWNtNnM2aV93WGNlWmdNZi1SMUNHdngzZjhlX3pwcUtLdEZLWGNUZXdGelVhR3FvUlVZcFV4Y3JyNFk5RGJSNDBqbDhmd2g?oc=5",
-   "data": "2026-12-18T22:17+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWpPenNiWkxHTXpJeWhnelRVM3pxQjdEc1RxWTZEZ1BHcHpWMUU1dHZlR05Da2d4VC05d1hRV1p6NzVkd0I5eVFMVmR2dVdpOFVxWWYyOVYyNDlNSU9sc0Q1dEk2SjBEY2d4dFRuWUlqUFUzWDctYTFSOHQzX1E3dHQ0SmUxZWlrSHRnWW1UZVpvS2dENzA1TFNQSUEwYmRocTROR1l2dlItXzB5NTM3UmxPaG5KVWtOdDRpbXpaMkduZDBxOWZ3VW1IX0pIbWlxbHY0bFA0UER1b3RtbmFFSjBzSmVwTlJ0OUxfaFJJZmF5T1g4NnduVXRRZDlvRG9YeGdVbA?oc=5",
    "data": "2026-12-18T21:57+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF homologa acordo entre DF e União para proteger depósitos judiciais administrados pelo BRB",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnRYclZDLTlOVzFJNkROSE80WWMtaDlTQ1FvSTROVmFUajVlcG1zU1NaV0pkdlRQXzFuV3ZVNFhmeWVkOTFzVFltXzVDR2NtVm9RdVpMc253Mjd5d1plTnZOX1pkVGoxaWhDaVVXM19LLVpjYTQ5UW9XbTNNRy1jVGhmajAyMzVyWmV3dHA1QklsUE1VMlVnOEo5VjJ2MTJQel9QcUlud29kUkdtVXc1eTAxam9aXzRKM1F0Y3lERmlhei16TTdyX2RpeXlqRlVEcEE?oc=5",
-   "data": "2026-12-18T21:55+00:00",
-   "tipo": "outros",
    "processo": ""
   },
   {
@@ -364,7 +367,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaW52ME9EdldJamxVbm9qcjlkNGZ6M0poOFZ4WE11cnNLaDFMUmprZ19TZnRlVHJ5RjJXNmtOWmE0UWtSZEtMTWlqb1JTX3Z1OFowVGJVNjh5ei16YXNVSW14MmZGN1ZVNFcwY2dFdEhWZy01anNKd2ZfYkthcjVXZ1pYeXZlVFNhbE5JS3RPNlZYcVBLMzU4MzU1cnZkRV95YW9sdHZfWFpnUjVZRllHSVZRUWFteEthZzQ4cXM3OWRxYm1EdVFoazNoVXJkUHhmMEdoTWF5QXh1emF1N0M1UGdEdk1vSG12YkR4N1RLZkg2WFM2YmY5bWt4MkliTFRyTnI3Qmg1eUJuQzh5OVdYdXN3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNWo0SVlQQUxXdWppNk9fTURJZVcxMlJfYnlKd0RKWG1IY1JuNVdPLVFGZE5feVkwYTNVVFRtc01rUkl3bmd2Tjh4V1k2OV9HYTg5aVVoQU82OVgwWndfMHh1NGVQTkhjWWxOSkdhT1loWkRFVlBNQWRUb2dCZl9kZWZ5Y0hmUmt4WU9TQ3hDUDlYclk3YjNIT2hTOFdGbW9OZzFFeDBLdi1mZjY4SEFEaUdkRkN5NkJQLWRHcGVDaWZXcjBjVUxXUE1hNnNLOV9NcUh6dHBpNTV6eTllNXJFT3BPLUVDRmpaVGJZT0FOUWNuWTlFaWw5VmhELUpvTXF4azFFM0lBa2xkQ0MySmxoWkhB?oc=5",
    "data": "2026-12-18T20:26+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -395,30 +398,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Novo sistema de custas do STJ evita distorções e estabelece valores mais proporcionais",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNmc5cnoyS000SkdwOHh0TlFXM1N6MjdqWmo0WFNPZ2V3TkdSQnNEWFh6d1QyVXpxdk9sd1Zsa1FPUG5NcWlrXzRIN1hBOUlMY1pXUDFUdkFJNFgyX1BDSXUwOHk3V3JEMG9mc0l6OEtwbEVDcmdXOEc4OFI4WWJHNndRUGk5cWpwclZIbl8wMXR1MklLZXZJWmFjNHpWdFVFWnFPT09NRkhIS3R5TEN5RE1nanNPQVNLbW5jcGVwYTJvTzhBeTduNU5BbnFmMDZxaFI2N1lHZ0tfdlBOczR5RTY1TVNZTUVCekN1QnE5WV9LaEhWZngtbFpKUlQ5R1pw?oc=5",
-   "data": "2026-12-18T10:05+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Crédito de adiantamento a contrato de câmbio pode ser cobrado em execução contra empresa em recuperação judicial",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdElRZHlJdWw5Rk9BMktHb2tUWVVoaW5nUE5rVmJVLU9nZnR2T2J1RnMxTmFHMkZINFBJNUJQQmZncGVBWlpOMHNiQm1kYllCZXl2VFdmTVRobXdLUS1DVGJicHZpUjRBUzkyWW81OHNXRFBXOXR2S185Wnhtem1QeGpNNnNNb3ZodTFZYWJxcFVydTk1TTQ4S0JrdTNHSHBSaUZmSnRmak1UaGxPaFoxUlJ3X2hBRVRERFdPRDRBNnpub0pSQnFnZVU2Y2VrMUcyemExb3BoVHpPYkJ2Y2RfYTFTSnE3ZXY2bVIyTFRraTItVE1vVDJoSlNaa2h2TmNaazZ2RkNKMEFXa1l5M1JjNmNXcWZCX2JYS1hrcFRuNVcybkE?oc=5",
-   "data": "2026-12-18T10:00+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Buser não deve vender passagem individual para transporte fretado",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd2EtZ3ItUUNsV2RDVUxFTzhJcUJKZk5uaF9TV1pQMGg1enVJVkNhZVhnQUY3MV9ERHRvSHBKUjFmY1pLSExfMlBGbklKaFgtaGZIYXBndmNzVkNKdl92WjEzLWJiM09DeExiTUxWQW1MWklCcTlNRS1RYjZNQlJXM2M5Rlh2c2ZDWkp2RHU3cEJPQm43ZXpxLTNMaHM5azQtREl4OVFQNE1kY0ZZd3VfaG1mTTI4X3I2Nng4Q3hsUlhfdGdpcnBYbHRMQTVuOW40RF9WZnJwLVA0RjJCTlhTc09SUHZoaE9VX2FOUFo1Y0t2SEJnaUNZWF9PbGQ4VEs3TlhvZw?oc=5",
-   "data": "2026-12-18T09:50+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 18/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVBVUlVwbjVWYUhEX2Rna0tSTVhsOWp4X2NFMFVHNmdqWmVlWVltY0R0SlJxeU80WHhfc3M5NnhBWXFLOGs2OE9lRUZWNXRiRDlvTk4tNzNYcThxTWVoTXNpV0RCQk9BNldTZzB4eWxDSzJRekhkMnJmWVJ5MGlWbXVmT2czdFhYNTBsX1lMYkJZdS1QY1M5Wg?oc=5",
    "data": "2026-12-18T08:00+00:00",
@@ -435,10 +414,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Seminário Internacional Crédito Público e Crise Empresarial: Transação, Recuperação e Segurança Jurídica",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMGZhTzZpM3kwTV9mVFo5NW5xUFl1MjRKeHNOVjE0OXVQY3Nubm83a3ktYjRKdU1XenhCOE05VE5ZOGVkdDNRR0tranVNR1RfUU54MlJFTlJjVDRFQkNTWGd3Q0l2TTR4d2d1QjBDVkZoTWtrcXRYQ01FQVVpTWhPRkJaUC16ZG5CYVV3Vm5sNGV2bUFJYVoyQ0NvNTF6VG5icG9saHluc3dEUjNHYlNTN21LZ3lLTmdzRnVrR2VSRzZtUldxYkJPQldSRzJkVVM5RlF2M1hObmZINld1UEN1X1VKQVFGRUh5UWg2V25KSE8tVzhnWTR5YnYyLUptZUMxa3dlb0NhVE5HbERNVHgwdkFYQXozNW90T1E2TWxn?oc=5",
-   "data": "2026-12-11T08:00+00:00",
-   "tipo": "institucional",
+   "titulo": "PORTARIA MPS Nº 1.728, DE 17 DE DEZEMBRO DE 2026",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDdHX1JNX1ZzeDA4aFA3SGpFODVEOWlaOTNfNlRCZG1xNXR6dkFDSllKS1p3a3JoUDI1Ql9yWmdPNS1sNnE4TlFsU1hiUS1pVWFDYmhDVDZnTlNzT003WlhRV25kRDhLb3hnSUJyMi0wMDNjYUZyS1hpVTd2RlZ4bkF1bFc5YU9EN1pTdWJWNHUzQQ?oc=5",
+   "data": "2026-12-17T08:00+00:00",
+   "tipo": "decisao",
    "processo": ""
   }
  ]
