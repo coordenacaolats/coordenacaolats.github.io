@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-25T16:12+00:00",
+ "atualizadoEm": "2026-12-26T00:50+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -46,17 +46,6 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
    "data": "2026-12-21T17:57+00:00"
-  },
-  {
-   "tribunal": "STJ",
-   "tema": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-   "titulo_original": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXpNWUgyQTVfWXA4M0wwcmZxQ2VhaWI3M1hhaEVHeWI4MnJzZmtkLUxVSGV1a3hEd3Uwb1pRdXgtQlFJS3ZLNkFPQm0yX2lxT20zTVF0VWk3THZPeElHdm9UODNXd3RPUXpLSnk1ajJkU0NJOWVoU0dtSnVpLUJsdDFTM1paeGlMclNjX2FaRHpSOXJ5QjJINnBmZkFFa0VkQmhJcUlMX19rbEhTQVNXeEF2dkFJbklwbXpyNjJjZDBFR1hkaDRIUE1tTWtsTkFKaGVBZURYR3MweTNjTENGSHJZcjRHSkk1RmZaNkdJc2E3cTBZQ2c?oc=5",
-   "data": "2026-12-18T12:55+00:00"
   }
  ],
  "noticias": [
@@ -173,6 +162,14 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STJ",
+   "titulo": "PORTARIA STJ/GP Nº 1.093, DE 23 DE DEZEMBRO DE 2026",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkdVQkp3b2thN1puRW5sRF9oNUFESHY3MEdJQnhzVDRPWThmcGF4Mlk1emNuVExyUjh2Q1Z2S1pfXzBFWlR2dWxFOWRVN3lmd054Sk1IZ003SG1nZF8wdjIzbE5xZEIzWHFwdHlFRE9KVWh0TTFYRUktZ1pwYkZ5Ymx4bkhQR05xaGpxMEcyTjI?oc=5",
+   "data": "2026-12-23T08:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
    "tribunal": "STF",
    "titulo": "135 anos do STF: decisão que proibiu tese da legítima defesa da honra fortaleceu combate à violência contra a mulher",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMDFIZWlWRFJwVVlId0FCMFF6aWtYMDBHNlFnbHVlX0cxXzhTckQybGdQZGdKelp6UUNOSk9TMlhuaVgtLU95S2cxcFlMTGZxOXp0ZnUycksxYWRxMHlVd1QxQzVfU0s2T2dVUG9mYjVwMEFOYWRDcUsySnNPWDBDdlBudW5yb09iOFptLXpOYlhMUHN4M051SXY1NmIxSEY2SDFUbDY1QmJ4OGZlV1hELXZmbGpxcERfc0hONlRaTjZfdUpGbjBQR3Zxc3JGSURGbXNMd05qX0t3d2hPdGt4ZV9JSTVvbmM1bDVZMTNTR0lEdnBl?oc=5",
@@ -215,7 +212,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdVc2Y0tQUThXQkdpTnNlQ3JRRGRPUUVWRTc4bENwclJhX2dtMmh5UngzQmVwSFFPcnpEOXFfZHZZV0JIMWpLcVdTUnZTY1d6RFJQNmRLWEFNZU1WT3dnUmhuS0t1QXRmcjlrTDVDdEhmbG1UcjVmSHRRdnZqVlRNVmU3N3JKVG12U0JfRl9MYkR6bUk5WHd5b2lMT3N0SzE5REl5UXNzdXZaV2ZPS29zOHptbjhPdUFtWmcxWmFkMXVCdnBwVlEzV25ET2l3VzBTUXFsVllJZDNiS3BPVHdhU3U0Q3JlTjdFUWcyNklCUDYtUndSVmFSYmViVW1ZTDNhUXNUMEFDRWFybmJCRkQ5eVltbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOd3E5cGFOaDRCdlNWSGM1ak02NWNNcDA0S01OOXlubVJTenVYVWxJYlNIbjVRcHF5YWdJRjRTUjE1X21zRFVJVHIxUGFxM2UtNFp2amtMSEtiTEZVT2RNZnJaV0hoVWNHRERFWlhtYjltQ2VNZV9WWTFrMl9keDRWVzJ1YWZIbWhaT0lWNjd2aDJwRDg5U1p2SVdjdmxmMEJwcHpJSE80aHc4eUlGS3h0TDZwN0huaE9kVVlNc2d6YzJLc1k2aVE2UnVKeFVkMERIejJpaG1BNV8xbzdsMTQtMmpZMGF6My1RR2k4cmNkRVdSRjFpZE5IbFR3c3VEc3ZaaVpHYzl1YzY4R3VKTmVXTVl5aw?oc=5",
    "data": "2026-12-22T09:50+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -285,17 +282,9 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Agenda do presidente do Supremo para quarta-feira (27/06)",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZMFNOR0N0TUM4dnplY3pubWdBeld3eW14Z0dhRTFYdHV3U2Z3aGR0RG1qYlNzNGQyRUNTODJZdkVwakg3ZmdnMnptT3BKVEV1aUN1WjFpWG8xUVQ5MDFZdVBJdEZaenVjZGFzNm9JWVVwOW5NeWw4bm1zVQ?oc=5",
-   "data": "2026-12-21T11:28+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaTJQend5Y3E2X1BBYUNZSm50QS05cklzR2l5a19wd29vNWxrWVdmWW84eHYwTzhzM2FzdmhHcjdNRmJSSlVndzgtMFNFdENQY1ZvRmFuN0tENW04cU5JQ0lWT3hOaWk1Vk5UeHBwcDZselJxV2xSbWJBaE9ZdE1XMjVGYkZQQkQxaDUtNmxHOFNrYzhfblZPa0xEQXpnQy1nVW02STVOSTJ5RHFVdnEyVElPWVl6dUlZOFdKcTR0M3BrWXFJTTJmWjV4REJ3WHR3dDhDVVBMN2Q2N1dFRTVZdENwT045ZFNSaXhIRGNfWGZKbGxqZTk3OURDd0Fkc1ZNNTd6dA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRUFSekRlTDMxaDd3R0tyZURhak0zWEdzYUNxRW9TRFVNYjVOb205MVhlM3VNWnl6dno1Qm9Tdk1wbUdndUg0UjdZTFVZeUg1NXNVRmVvVHRwUldzWHc0S01NZW84SngwVEQyR0dHUmpkTy1HMEpYZmV5YzREYW10TEtIcDhlVy1HQW1KSkwwVjB3aEE3TEJBTjZ2aXkwSHptTHc4LWxGejFuUVV0NnE5WVR1N3UtWFJqbldaSUQweDlSWERkeWZNWWFHLUNrSF9FbllBaU5HbTJRVnpybVNpZEFfc3lqUm9NVmszZjZ0ZWlqSVUwMFhCWkwtLXFCbEZXRkpsSQ?oc=5",
    "data": "2026-12-21T09:50+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -310,10 +299,26 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
+   "titulo": "SEI/STJ - 7369798 - Portaria STJ/GDG",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzM2UTI1YjhJMXVueGczSC1jR18zek4zYmZyVm96UU43UEpHZkRBWjZjYUhNbGJ0ZUFKNTc0OHo3T09mOE1FWll0cm1KandBVEFTdWRhYW5KT2l3N3BFUnd0Qk5oS2FSQUhyaFJ0OHg3d19SaFZpa25CYk4tRjJzZEpXSF9WdXlQcjBjdGRtaERYdw?oc=5",
+   "data": "2026-12-21T08:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - Dezembro/2026",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkg4UnBlbDE2TkFaNWtqb2RZRDRPVEpYbkx1Skl3MTNRbXl4dVl4Ti1lemNfa3VnMEhVdHpocFdHdHV3bUdGQUw3QlZUaDdBekdBNXM5bDZwalB5WmFFLXJsNkhJT2dRb0dZd05VTWZ4SHc0VTdsUFpxbUg3ZXh5XzVWSlJ2RHMzTkRjbWxCcTJiSW56STFfWDd3Zmc5djA?oc=5",
    "data": "2026-12-21T05:12+00:00",
    "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Supremo arquiva denúncia contra ministro da Fazenda e ex-secretário do Tesouro",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rRDh0YTZGRk1GbkppdWlTWGlCV2J4dXh3eUdscFY5ejZ5bVhFb3d3NmRpSXV4X1Z2d0xmTzJkb3BGRXNMbWdUOTlmU0JjZUVQeUgxdFFEcXFUcXo2Uk85ZVZRbE5Fcm5Oc3pubkNBWW1GVFBESGw2RHJUdw?oc=5",
+   "data": "2026-12-21T03:56+00:00",
+   "tipo": "outros",
    "processo": ""
   },
   {
@@ -350,54 +355,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWpPenNiWkxHTXpJeWhnelRVM3pxQjdEc1RxWTZEZ1BHcHpWMUU1dHZlR05Da2d4VC05d1hRV1p6NzVkd0I5eVFMVmR2dVdpOFVxWWYyOVYyNDlNSU9sc0Q1dEk2SjBEY2d4dFRuWUlqUFUzWDctYTFSOHQzX1E3dHQ0SmUxZWlrSHRnWW1UZVpvS2dENzA1TFNQSUEwYmRocTROR1l2dlItXzB5NTM3UmxPaG5KVWtOdDRpbXpaMkduZDBxOWZ3VW1IX0pIbWlxbHY0bFA0UER1b3RtbmFFSjBzSmVwTlJ0OUxfaFJJZmF5T1g4NnduVXRRZDlvRG9YeGdVbA?oc=5",
-   "data": "2026-12-18T21:57+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdm0xbTBkbTV5Q2xsLWxmMjh0Q01TNDdZcDZaX0FTM0x5dnRCVmgyclY4a0l2OW1Gd0ZrOTZia2pmcXdhRDVNcEYxZ2hveU9hR2NvVGtHdjh3NUE3eGRYQVBxb0l4eFd6LTg5SEhBZG9pWGJIcDdMMlpvTGxsamt1T2E5TU1wQXl0RUdkcFptMnNYZmtXM1E4VmdjRFBxMnplNmZNRVppdGhEWkZJaDg0QUV1S2hTajVrNERTYzd4YTBYMUhKeENGemdkWkpRX3gwT21rbHh6V3FVVGx3OERvMDVBdGtwN0dkZHB6ZWhUY0t1LXplU3JYSHMzRGM?oc=5",
-   "data": "2026-12-18T20:34+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Direito privado: órgãos julgadores ultrapassam 213 mil decisões e reduzem acervo em 27 mil processos",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNWo0SVlQQUxXdWppNk9fTURJZVcxMlJfYnlKd0RKWG1IY1JuNVdPLVFGZE5feVkwYTNVVFRtc01rUkl3bmd2Tjh4V1k2OV9HYTg5aVVoQU82OVgwWndfMHh1NGVQTkhjWWxOSkdhT1loWkRFVlBNQWRUb2dCZl9kZWZ5Y0hmUmt4WU9TQ3hDUDlYclk3YjNIT2hTOFdGbW9OZzFFeDBLdi1mZjY4SEFEaUdkRkN5NkJQLWRHcGVDaWZXcjBjVUxXUE1hNnNLOV9NcUh6dHBpNTV6eTllNXJFT3BPLUVDRmpaVGJZT0FOUWNuWTlFaWw5VmhELUpvTXF4azFFM0lBa2xkQ0MySmxoWkhB?oc=5",
-   "data": "2026-12-18T20:26+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Colegiados de direito público registram mais de 157 mil decisões ao longo do ano",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNamJBTEpVZGFyV1NSbUhBVzk3ck5zRFhLUkZwdVRjV1VONUJhY19FclAxekw4Sll0SjhBZnFueFJEM2RVZUZwam5MdEttMlVVek1zV3lCV2hnYnI0ZG1FdzZaczd0bGFVWTdibkcxLWcxLXdVdjU0MkNnTVlFYW5XcktlZmJsUnR5aUxWQmJ3YVZMbElTaU5QRmZLbjBWZGwwbjluX0dCWjJ2YWVFLVRJUklqRVNqSTJ0TlQ5M0FtRWdGYWxJUGE2VEtxVW5ZN3k4cDN0bjFkSWU5X3RJLS1VZ0dsVEhObFAxWDlhMmRyUEZWSUF0a09QcA?oc=5",
-   "data": "2026-12-18T20:18+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "7,41 decisões por minuto em 2026 e início da relevância",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYlVPQldUQllNdlhsWTdSTXJ5OUJQQTNWVVlNNWJQcVI4UGVfWVNoTHd5VU9xMHh4c2swb1BjWVVHS3BQVlNxcnFkWGQ5NkFfZWVwTUNKeXFUeHMzdmNZc1lLOUFOdXZWRDByX29jVWRGLThEYjFFbE5MMDRaU0ZlN1RaMUdWcXA2VTB3c2d4QUZTenQyVmlqMjZPbDk1cjVKSnBMeHJDSER0YklSdnQ1M0UtUG9SRjlwUjAxVS03UW9HMjY1dzJUdE1hNG5rdlhHVU1lbHBpSWd3ajRJOWdkRzFfOThRbW95MG55dGRIcko2NTVHVFB0bg?oc=5",
-   "data": "2026-12-18T19:26+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "STJ vai trabalhar com Ministério da Fazenda em pautas importantes para o país",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXpNWUgyQTVfWXA4M0wwcmZxQ2VhaWI3M1hhaEVHeWI4MnJzZmtkLUxVSGV1a3hEd3Uwb1pRdXgtQlFJS3ZLNkFPQm0yX2lxT20zTVF0VWk3THZPeElHdm9UODNXd3RPUXpLSnk1ajJkU0NJOWVoU0dtSnVpLUJsdDFTM1paeGlMclNjX2FaRHpSOXJ5QjJINnBmZkFFa0VkQmhJcUlMX19rbEhTQVNXeEF2dkFJbklwbXpyNjJjZDBFR1hkaDRIUE1tTWtsTkFKaGVBZURYR3MweTNjTENGSHJZcjRHSkk1RmZaNkdJc2E3cTBZQ2c?oc=5",
-   "data": "2026-12-18T12:55+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 18/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVBVUlVwbjVWYUhEX2Rna0tSTVhsOWp4X2NFMFVHNmdqWmVlWVltY0R0SlJxeU80WHhfc3M5NnhBWXFLOGs2OE9lRUZWNXRiRDlvTk4tNzNYcThxTWVoTXNpV0RCQk9BNldTZzB4eWxDSzJRekhkMnJmWVJ5MGlWbXVmT2czdFhYNTBsX1lMYkJZdS1QY1M5Wg?oc=5",
    "data": "2026-12-18T08:00+00:00",
@@ -417,6 +374,14 @@ window.LATS_TRIBUNAIS = {
    "titulo": "PORTARIA MPS Nº 1.728, DE 17 DE DEZEMBRO DE 2026",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDdHX1JNX1ZzeDA4aFA3SGpFODVEOWlaOTNfNlRCZG1xNXR6dkFDSllKS1p3a3JoUDI1Ql9yWmdPNS1sNnE4TlFsU1hiUS1pVWFDYmhDVDZnTlNzT003WlhRV25kRDhLb3hnSUJyMi0wMDNjYUZyS1hpVTd2RlZ4bkF1bFc5YU9EN1pTdWJWNHUzQQ?oc=5",
    "data": "2026-12-17T08:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "SEI/STJ - 7351309 - Portaria STJ/SAD",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTTViOUMyMlctb0ZndWY4WmFwT05TLUc3dTlvYkxCYXdzdElnSVZqMVZhTGpxNjRjQWpXWlpuYVVaSHYyazNwUzlnLXV1XzJBZmdDVnZ3ckt2Ym0wMzF4V1hRUU1ZcVplcFJCa1MyQW5EcF9YdG04d0VNZlJ5SVZXbFFlaFF3cHVqME8taHVENU4?oc=5",
+   "data": "2026-12-16T21:55+00:00",
    "tipo": "decisao",
    "processo": ""
   }
