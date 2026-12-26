@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-26T00:50+00:00",
+ "atualizadoEm": "2026-12-26T15:29+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -50,6 +50,14 @@ window.LATS_TRIBUNAIS = {
  ],
  "noticias": [
   {
+   "tribunal": "STF",
+   "titulo": "Presidente do STF abre prazo para ministro André Mendonça se manifestar sobre pedido de mudança de relatoria do caso Master",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNy1ZN3ZrTUJDSEstQ1NXY2pWSzNFS1F2X2c5Z3FwYm81VjNhQ25xaTFCNHNEbk5EVkplRFFrcHo5dWd1ZE9uUE53SUZ4cUdWUktsb0FaRmJXNjNkaWxOLWd1aTRSYndPMHlmR1c0UHl4TGVpTHlvRkZ0N0pUejdmUU9KYjV4QzJ4T1pxYzJJWklmdm1acjY5OHcyemdEZEVpQlJJSlNJUkZFR1VDeUtzVnZDQ01SQjFDZ3RvN2pYdlUtUF9yR2FBc3gzWEhIcVVKenFuOHBkZktqQTNoc0gxclktM3FTdU1tQUp6TkRsN3FVQXRSMjJaaEpR?oc=5",
+   "data": "2026-12-26T14:51+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzZUdk5hSUxRZk1ZQ1kxbVQwNDNOS0VHaGJmd3M1dlA2UHZRS2FGSkxvQ2wtcDFuU1NHNWpjOXlEUGx5Q2s3a05PMlhla2ZSZGJaN0hnRENWV2RxMmtaS1M2SHpnUzQ5Ny05QUR4MGFmSEpsa0ppdzlsS0tKSWY0MGwxYWY5M0xMV3hGand5RHJrbUtpMW9LajhoT2NpV1pNZU9xWE1QcXVaVEdBY0szeGlnckFlb3J5bjNldVkzR0N6VUhERF8zcDFTN2NlYTdaRlhTVzhMN0ZsNGpUeERFU2JWWnlfTy0wdlBHOTFXdnVGUWs?oc=5",
@@ -91,8 +99,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Busca em empresa exige indícios de que há provas no local da diligência",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOLTV0RlVHcnVVaDRtTnIzUlNGd2pfa3pRdENOM19QUTZBOVJKRGstWVJfVmNIYTJjR1lTSlBVZXFaQWpJcUVxWl9WamI2T19iWHBBalkwSkN1OXFaRHctREh5bTduVUp5bG9wNVhyQjlOYUlSbW1icFZUYVZEQl9EbjJYMFRMdnNISWpQdkR4b1FZVUh5cmlxb3QtaWtMamEydWpkajRyQXdpWnd2Q2x1ejVGQXFWWllRNkFVLWlva0FDcndzQnh1X1JLemVBaUQ1djA1TXp2dmdkYWM1MGc4aTFmZC00Y3VyVkhyS3pYTHROWGQxYk5RQ3hRYjBmMXpudkE4OWhYYlJBMGx2VXZFMmpB?oc=5",
+   "titulo": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPczRicnVFMEhwa0p4WEtaZ1hWSFIzc1V3SV84YldVMEdyYThXRzU3Zzd6dnFkNDBfdVBjNlU1ZWJpalVNeWtfaWxqREUzdjVpSTZiam50bDY3ZUloOFVPYXF3WXNEQnU3N2hxZy1nTHktZWJsdGpmalk1U0oxR1ltd0t0ZUtlRlg1b2dwYmRXSFlTZFRhNE5waGRNRkJrd0xaX05kLW9YYWJOcnc2MlpwVXJNc0xDRzRLREFuajBmdFlJQzAxVldBQUd4OWFvczZ2SjZYYjJGOU1IVV9WYWJaVHRsYXZTZWpFMm1NbVBPUkllSmoyMjlPUTRHWV96QXdxMExBY0NGcnNwQUtHQUMzSU53?oc=5",
    "data": "2026-12-24T09:55+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -134,6 +142,14 @@ window.LATS_TRIBUNAIS = {
    "titulo": "STJ alerta para o golpe do falso atendimento judicial",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkxCWm40R1A2NkNqYUxWWmkxS2U2UDF6X2FodXdCQUpOVjVtQmpOZml1VG1pMXhTS1J0UHVhSGU5N2hkZlp1Ynd4bWdpVjBDT2hWUjJ5YU1DaEFkV1c4MXQxNkZtTlBZT2xOTGwyWTQybjdWTHJMQlBPS3UzaF9rODZKVFZMTWxCRHUzMksteFEwRlFiRTJPcUE4bDZoYjhnOFlMbW8zS3FIME1Eem1RRHg4X0NUMFVfU0NQcWV1eFlabnp3Y0Jtd0tsem04a21UWlpENg?oc=5",
    "data": "2026-12-23T13:11+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF valida lei que atualizou custas judiciais no Maranhão",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORUNicFc5akFfUmZubEg2b1dGWDRrVU9HWUxRYU9QMFQ1Y3AxcHRiV292WEQ1X0Y4MkhIaXJKNm5aQm54QU9RZS1wcEZZVDEwR0hxY0xxQ3VSTF9Ic1VLSXBKMWJtSVhOTlFjVDJPR0JHNDJKVEVJTF9pd1M2NXJiZlhKX0hPaUhFZHA4azN2Rll2azdMTHctWXNoUWJtV3I4SWc?oc=5",
+   "data": "2026-12-23T11:01+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -311,46 +327,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkg4UnBlbDE2TkFaNWtqb2RZRDRPVEpYbkx1Skl3MTNRbXl4dVl4Ti1lemNfa3VnMEhVdHpocFdHdHV3bUdGQUw3QlZUaDdBekdBNXM5bDZwalB5WmFFLXJsNkhJT2dRb0dZd05VTWZ4SHc0VTdsUFpxbUg3ZXh5XzVWSlJ2RHMzTkRjbWxCcTJiSW56STFfWDd3Zmc5djA?oc=5",
    "data": "2026-12-21T05:12+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Supremo arquiva denúncia contra ministro da Fazenda e ex-secretário do Tesouro",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rRDh0YTZGRk1GbkppdWlTWGlCV2J4dXh3eUdscFY5ejZ5bVhFb3d3NmRpSXV4X1Z2d0xmTzJkb3BGRXNMbWdUOTlmU0JjZUVQeUgxdFFEcXFUcXo2Uk85ZVZRbE5Fcm5Oc3pubkNBWW1GVFBESGw2RHJUdw?oc=5",
-   "data": "2026-12-21T03:56+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
-   "data": "2026-12-19T15:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Câmara de Conformidade de Precatórios vai prevenir irregularidades e ampliar segurança jurídica",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOXJwX0V0a0hjX0VRcHYtYnVzaWppbkxNcWJQaW5KWHN2bGRyOE5fdnpYRzZ2dWVGWjBhbDJsT3o4Z1JPcG02VjRrVUpPTlQ0Rk5BVW1hNzFhUWpJdTRTYndNRGlfN2F6MUJrM2kzWTdtWm14cEczbkhLRkFJNVhHWjJJYXhGdEszb2ZyRnRoeUhOeWI5QUFveW1NNFhfV3NaTDZTNDRFNjl0SGhmZGJxTy1KRy14X0tVNW44WXY1dVF2dkRaTmVCbWkwVVZUNzMwTVNmVw?oc=5",
-   "data": "2026-12-19T14:28+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "8 de janeiro: confira recálculo das penas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
-   "data": "2026-12-19T14:15+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Enfam encerra a última formação inicial de 2026",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSl9rRGVEMjBlTmZOVEV4T2RMc2FJcXR6UlgtT196LXJDa3NxMnQwWEpnb2h4QXQ2ZHR0aTc0TnVsQUlLZW11elNRRktlbDZXWTZoY0ctaUE5U2U1ZGZXcXV6bUhLVm0talFOcUQtUURDOF9INkVVUEViS1phR1BLeTFkTUxlX184MVVfWGlXallVbWdpMWEtQUN2UTM3WW1DNGIzcUxSMTBvdDlsLUdkcEtWX3FVU1U?oc=5",
-   "data": "2026-12-19T01:23+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
