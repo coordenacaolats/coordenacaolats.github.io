@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-26T15:29+00:00",
+ "atualizadoEm": "2026-12-27T00:19+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -22,7 +22,7 @@ window.LATS_TRIBUNAIS = {
    "relator": "",
    "placar": "",
    "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOEdqMUd2UUdGOXFVNlRfczA2TGZvdXVZVUpaVE5RWjJtVG9ZS2FnVVZMX2hRWS1ETklTVTRVOTYxMUN2U0Q1OHNvalY1ZlJzbWJHcTRwNlZLTGpxc3ZodzFJYkFCNnJ1dUVFSHlvUVp0STNPbHVJRWYwTGxiUTlrc0g2QmFveml1QUZrNFFsVjQ2eTVzSHhvT2w0VVBXY0xBV1hqUDV5ekZmQ19KV245Zk9XdUxyRUZrQUVLSERTYmNjZFB0Smh3VVlwanBJN2JDVHMzWTFlRkR0Y1Z0SDlrMHViZmszOTdsb0FkaEVvelVnNDc5NE9heXJoeFItNGdTTng0REQ0SEtoS3ljSE95dk15V3FfMm5wZzRMa3RTTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOW4xczM2Q1FpWE5BQXpfQU9qVkRGQnpXYkg2QkpEN3AzekNNMHV0a3lhay1CTThGMHJfMVNzTDhoNTZTbW93SHhkY1Z0RlNBdlFuZmdad2lLckdfd3I3RXFsN0tsNXpWU3pHQnc0ZnUtUTBxLVhKQnl6QXpONjBzUS1BYVhqeW5LZnlYTkh3RzYxTVFFdFVHM3kwU1QzTWJsNXEwMjhoU0tPaWkxNnhEeENvX1NvVHZrc21aT0RQYURqNW95Z3FEcVp5UE5mYm5WN19DcXpTZTJjU240cERuNWVsX1VqSEE2LUJSRFlsWHNQOHVNMGUxLTJ1aXo3TGFka0xFclBITmJPRk8yTk9YU01uYnEyeDVLWVdQXzVNTQ?oc=5",
    "data": "2026-12-23T09:50+00:00"
   },
   {
@@ -124,7 +124,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWUpLWDdCcWpGcGpWd2hCNnU1U0ltV0dUeERQWU5jVUVzTUVaaHJuUnBreG5IXzZiVXdFeExUTTFkT1ByQk1QdVBTc1JaaF9zUll4T1BaS0QzTU9wbjR5NVBjSE9TOU1oVmkyaFF4a0ZmOThKa2FzRmc3dThJZ19ZY1JNeHZrdWItMHJUR3dvd1U0TmJPOE9kYzZBMmRSb0NoTVdYbG1BZzhjNXRaN0Z3YUpDY0RjbElDcUFscElqVXdSNkhFTVk0SkFMTTNVUEZCSDgzakpBSkRnZlczcHlvaHhqTUZqZlZsVl90VExrV0ZCZ0tPR3BjU1ZzRDk4TlBKVFFuYXhLRzU3ZEk2UXZrUC1nRkN3V3ZGcS13U0hR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVmEzRW1qR3V4TUxkeUliTXhDOEM2ejN5bEJ1ZGludWptOGpNNFpMUWdwdDJKekFpZGp1TUJEVU9pUnJreTUzSmVlZnhYVGJyWnZET3VKWE5HN293WVdJdTBqVm1FbFlUZEF6YktHSlN1ZDNHbHpRX2k4ekZYS0NsZEJRS2d5dFpGZm1qUG1rc2FhMllCRXJ2NTFaTjJNVC1SMjExVXZWekU1M2hPSnBkX0hQWFpUQnptNEpZTGhCaDZxR3kxT2Q4cXoyczFIQW55aThuNmxvaWd4d1hzb3I5b093ZFI1aWtrcUpoR3Q4MEo2Z1E3a3FJSWpackRJVS1sREw5dHNhaURQX0s2YlVSLXJVRGRCTmZMTkdLMXd3?oc=5",
    "data": "2026-12-23T14:40+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -172,7 +172,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Primeira sessão julga 218 agravos da Presidência e baixa distribuição",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOEdqMUd2UUdGOXFVNlRfczA2TGZvdXVZVUpaVE5RWjJtVG9ZS2FnVVZMX2hRWS1ETklTVTRVOTYxMUN2U0Q1OHNvalY1ZlJzbWJHcTRwNlZLTGpxc3ZodzFJYkFCNnJ1dUVFSHlvUVp0STNPbHVJRWYwTGxiUTlrc0g2QmFveml1QUZrNFFsVjQ2eTVzSHhvT2w0VVBXY0xBV1hqUDV5ekZmQ19KV245Zk9XdUxyRUZrQUVLSERTYmNjZFB0Smh3VVlwanBJN2JDVHMzWTFlRkR0Y1Z0SDlrMHViZmszOTdsb0FkaEVvelVnNDc5NE9heXJoeFItNGdTTng0REQ0SEtoS3ljSE95dk15V3FfMm5wZzRMa3RTTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOW4xczM2Q1FpWE5BQXpfQU9qVkRGQnpXYkg2QkpEN3AzekNNMHV0a3lhay1CTThGMHJfMVNzTDhoNTZTbW93SHhkY1Z0RlNBdlFuZmdad2lLckdfd3I3RXFsN0tsNXpWU3pHQnc0ZnUtUTBxLVhKQnl6QXpONjBzUS1BYVhqeW5LZnlYTkh3RzYxTVFFdFVHM3kwU1QzTWJsNXEwMjhoU0tPaWkxNnhEeENvX1NvVHZrc21aT0RQYURqNW95Z3FEcVp5UE5mYm5WN19DcXpTZTJjU240cERuNWVsX1VqSEE2LUJSRFlsWHNQOHVNMGUxLTJ1aXo3TGFka0xFclBITmJPRk8yTk9YU01uYnEyeDVLWVdQXzVNTQ?oc=5",
    "data": "2026-12-23T09:50+00:00",
    "tipo": "pauta",
    "processo": ""
