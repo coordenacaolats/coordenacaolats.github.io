@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-27T00:19+00:00",
+ "atualizadoEm": "2026-12-27T15:49+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -124,7 +124,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVmEzRW1qR3V4TUxkeUliTXhDOEM2ejN5bEJ1ZGludWptOGpNNFpMUWdwdDJKekFpZGp1TUJEVU9pUnJreTUzSmVlZnhYVGJyWnZET3VKWE5HN293WVdJdTBqVm1FbFlUZEF6YktHSlN1ZDNHbHpRX2k4ekZYS0NsZEJRS2d5dFpGZm1qUG1rc2FhMllCRXJ2NTFaTjJNVC1SMjExVXZWekU1M2hPSnBkX0hQWFpUQnptNEpZTGhCaDZxR3kxT2Q4cXoyczFIQW55aThuNmxvaWd4d1hzb3I5b093ZFI1aWtrcUpoR3Q4MEo2Z1E3a3FJSWpackRJVS1sREw5dHNhaURQX0s2YlVSLXJVRGRCTmZMTkdLMXd3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWUpLWDdCcWpGcGpWd2hCNnU1U0ltV0dUeERQWU5jVUVzTUVaaHJuUnBreG5IXzZiVXdFeExUTTFkT1ByQk1QdVBTc1JaaF9zUll4T1BaS0QzTU9wbjR5NVBjSE9TOU1oVmkyaFF4a0ZmOThKa2FzRmc3dThJZ19ZY1JNeHZrdWItMHJUR3dvd1U0TmJPOE9kYzZBMmRSb0NoTVdYbG1BZzhjNXRaN0Z3YUpDY0RjbElDcUFscElqVXdSNkhFTVk0SkFMTTNVUEZCSDgzakpBSkRnZlczcHlvaHhqTUZqZlZsVl90VExrV0ZCZ0tPR3BjU1ZzRDk4TlBKVFFuYXhLRzU3ZEk2UXZrUC1nRkN3V3ZGcS13U0hR?oc=5",
    "data": "2026-12-23T14:40+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -140,7 +140,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "STJ alerta para o golpe do falso atendimento judicial",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkxCWm40R1A2NkNqYUxWWmkxS2U2UDF6X2FodXdCQUpOVjVtQmpOZml1VG1pMXhTS1J0UHVhSGU5N2hkZlp1Ynd4bWdpVjBDT2hWUjJ5YU1DaEFkV1c4MXQxNkZtTlBZT2xOTGwyWTQybjdWTHJMQlBPS3UzaF9rODZKVFZMTWxCRHUzMksteFEwRlFiRTJPcUE4bDZoYjhnOFlMbW8zS3FIME1Eem1RRHg4X0NUMFVfU0NQcWV1eFlabnp3Y0Jtd0tsem04a21UWlpENg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkMyQWhvQUdRNGxnYnprMXV5dW55RFZNN245cW0yVUYxNnpidzRVTjMwVzJBNk1WU1diUm91RGZyUzh6M0tMVm1ZRHJaUVREOE84M0l6TjF4ZTVHRDVId2RXRktBd3FzeWlkeUlZcF92aDlpTlhSMTkydk92TEYtQUk0YmxnNFBlVnFhVlJBMVhtUGNGSlRLM2t1YVhoOXFPVDZCSVJPMnVmaUc0VlVnWC1sVGpwdk43a0p0NWhIV2lLcERKVDhMOExjb3ctM0V4bk9aOA?oc=5",
    "data": "2026-12-23T13:11+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -268,7 +268,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVjVGaVdOZjQyZDZTQ2c5UzRVSl9lQlJvMU93OVQwWWU0UEwwX01WV1ZLSFh5MURLZDZ0VU5kSUNsZkdWejU2cGhZVEtIRFlRR1d4ZHZOdXFPTFVBSnB2dGV4X3FaeWg5OEdQRzRUb2E2dXZDcWtndWZtRjJYTjMzX1ZRZTBabGFwX0lNRy16RDloeC1kX0lUWk5sUTBjZ3lWSjZ6WGpoUERRd0ZEQ19qdEpfSDM2TVhXT3BLNFUtNkZfWjdiT24xR2NfTEFaMGYyUjJQd0daWU1wRnVyZllB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
    "data": "2026-12-21T18:20+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -300,7 +300,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRUFSekRlTDMxaDd3R0tyZURhak0zWEdzYUNxRW9TRFVNYjVOb205MVhlM3VNWnl6dno1Qm9Tdk1wbUdndUg0UjdZTFVZeUg1NXNVRmVvVHRwUldzWHc0S01NZW84SngwVEQyR0dHUmpkTy1HMEpYZmV5YzREYW10TEtIcDhlVy1HQW1KSkwwVjB3aEE3TEJBTjZ2aXkwSHptTHc4LWxGejFuUVV0NnE5WVR1N3UtWFJqbldaSUQweDlSWERkeWZNWWFHLUNrSF9FbllBaU5HbTJRVnpybVNpZEFfc3lqUm9NVmszZjZ0ZWlqSVUwMFhCWkwtLXFCbEZXRkpsSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaTJQend5Y3E2X1BBYUNZSm50QS05cklzR2l5a19wd29vNWxrWVdmWW84eHYwTzhzM2FzdmhHcjdNRmJSSlVndzgtMFNFdENQY1ZvRmFuN0tENW04cU5JQ0lWT3hOaWk1Vk5UeHBwcDZselJxV2xSbWJBaE9ZdE1XMjVGYkZQQkQxaDUtNmxHOFNrYzhfblZPa0xEQXpnQy1nVW02STVOSTJ5RHFVdnEyVElPWVl6dUlZOFdKcTR0M3BrWXFJTTJmWjV4REJ3WHR3dDhDVVBMN2Q2N1dFRTVZdENwT045ZFNSaXhIRGNfWGZKbGxqZTk3OURDd0Fkc1ZNNTd6dA?oc=5",
    "data": "2026-12-21T09:50+00:00",
    "tipo": "decisao",
    "processo": ""
