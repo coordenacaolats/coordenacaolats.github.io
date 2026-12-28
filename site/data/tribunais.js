@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-27T15:49+00:00",
+ "atualizadoEm": "2026-12-28T00:31+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -114,6 +114,14 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STF",
+   "titulo": "8 de janeiro: confira recálculo das penas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
+   "data": "2026-12-24T08:00+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 23/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDNqeDZ3VHNJY3VueHZFTldHMW01YmYwQ0Ffd3B2c2pGY0dPTzJfcDRRZjJQaURMWTRNRTBmNXpXOHNnVjNXYThfeC14TUZJdkxrMWJaeDZrcnhtN1pqaDdIbklfVU9YWGVMdm1oTldobEJ6cUNocnRUUzk1bHgtcWlwaG9wZ1ExM2NHaXI3a3Z0NFFfaHBrcw?oc=5",
@@ -124,7 +132,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWUpLWDdCcWpGcGpWd2hCNnU1U0ltV0dUeERQWU5jVUVzTUVaaHJuUnBreG5IXzZiVXdFeExUTTFkT1ByQk1QdVBTc1JaaF9zUll4T1BaS0QzTU9wbjR5NVBjSE9TOU1oVmkyaFF4a0ZmOThKa2FzRmc3dThJZ19ZY1JNeHZrdWItMHJUR3dvd1U0TmJPOE9kYzZBMmRSb0NoTVdYbG1BZzhjNXRaN0Z3YUpDY0RjbElDcUFscElqVXdSNkhFTVk0SkFMTTNVUEZCSDgzakpBSkRnZlczcHlvaHhqTUZqZlZsVl90VExrV0ZCZ0tPR3BjU1ZzRDk4TlBKVFFuYXhLRzU3ZEk2UXZrUC1nRkN3V3ZGcS13U0hR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVmEzRW1qR3V4TUxkeUliTXhDOEM2ejN5bEJ1ZGludWptOGpNNFpMUWdwdDJKekFpZGp1TUJEVU9pUnJreTUzSmVlZnhYVGJyWnZET3VKWE5HN293WVdJdTBqVm1FbFlUZEF6YktHSlN1ZDNHbHpRX2k4ekZYS0NsZEJRS2d5dFpGZm1qUG1rc2FhMllCRXJ2NTFaTjJNVC1SMjExVXZWekU1M2hPSnBkX0hQWFpUQnptNEpZTGhCaDZxR3kxT2Q4cXoyczFIQW55aThuNmxvaWd4d1hzb3I5b093ZFI1aWtrcUpoR3Q4MEo2Z1E3a3FJSWpackRJVS1sREw5dHNhaURQX0s2YlVSLXJVRGRCTmZMTkdLMXd3?oc=5",
    "data": "2026-12-23T14:40+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -164,7 +172,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQW5fQlhabTNMS2JLX2FoY1dlTUFOQnFoek9peXV1bEx5UFk2U25BaWpVd1NycWMtd2trd0h5c05jbFpMeGN2U2REZzBGaHdEeE83Z01NSEdnVTZMcmdBVW1CVmVPdmdoWERWZTI2V2ZjamtEM25WdTRYcmowTGRLbEVIN29GSkpzR3laYmE2bTZCU0RqN1g4V19oY0tkNGhSSHRGSnBnSFVlOUhqQ2tpNHVSNTlHQU11Mk9GUmxObElQRWR6eW1DNnBDZEpjSXdfWWVCNi01b0c1R0VpOEFSdm1ZY3N5b0xMblFrWDJNcTYyekJOeUNqZ3lsRzBuSjlXekxWaGZJeThobEtoaGpONHdtZmhIS2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcFVRRTNEUnFoenhraVpPYi1JUV93YjZjRE5aZFBqc2J3OWpPaUI0Snk4dnVtQy1Ralh6VkFfV2tDYkhCVmxMaklwSDE2RTRJUDVRbHMtMU5QQVVZei1BUFZ0X3ZXekV6S2xnS0FLMVdlM0FvU2pEVU4yTnRObVFSRnJ5aGFzSUxmNFZ6SlJxWVNzcWFwTXVZblF2eFNQZVFWS192ZXMwRUxVQmRPbGdlbWZfeG9EOGo4V1BCTElmTXpMazRIbGdDaVpyUVE3V0R3NVFxT2M3dWxPTXA2ZjllOXZLSVBVUVpkZGt5aFFwWlpVRFoxQWRrSXJkMzd6RXlsN1VJWHJfeUVoMFptWFBLaHVSM0NPVnM?oc=5",
    "data": "2026-12-23T10:00+00:00",
    "tipo": "decisao",
    "processo": ""
