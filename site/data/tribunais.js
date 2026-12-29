@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-28T19:41+00:00",
+ "atualizadoEm": "2026-12-29T03:26+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -50,6 +50,14 @@ window.LATS_TRIBUNAIS = {
  ],
  "noticias": [
   {
+   "tribunal": "STJ",
+   "titulo": "Clipping de Legislação - 28/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2FxVjZNaTRoV2tCQUJvcmZpSXpIbkRHRWtaMUhtVkxYWjlfX3FGOVRyWDdnVFJBTEJDeU5Wc3A4OUNyMXctaERTUlJRTnNrelFzNllxaWNLdFFnUEY2dUptclk1dF85UWRMMjhoc0xyeVYwZHZ2YWQ5QWV5dF9uR0pva0M1aGlBbUc0VzdwblVZTWdseU12ag?oc=5",
+   "data": "2026-12-28T22:11+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
    "tribunal": "STF",
    "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subvenção de energia para pessoas de baixa renda",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3doRWN0MjBGTENsVGU1U3JXZnVTZ2RSdHgzYU1JZ1RseDh3Q3M5SHZzRFFVdEtRZElVdU9DSTF4ZzJ2RHoxRkh6NTBTNGlhYjV2UTk2UENoeDB2aG9pSm5rQ21Rc1FTZWdFSXZySEwteC15eEZMa25qU3VKM2pLN3lOWlM0ZGUtM2xYNFJyQXhtdF9WM1FNSHVacXR1c01UY0hORzY4ZTI0Z1ZNMGxiRHVvaHdtRWE2bml2VTZTMEhGN3Y4MWYyODNySTkwakd6eHZmeGM0MDVOSDE0?oc=5",
@@ -67,26 +75,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "PROPOSTA PARA DEBATE formulada pela Presidência EMENDA REGIMENTAL Nº XX, DE DEZEMBRO DE 2026 Altera dispositivos do Regimento",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRG5GcTBkS0VpQjBpUUI5ZDlTSjd5VXhrRU9HUUUtWGUtb203WXlrRnN5QkFvel9TQ0Z2NGxoakJUVEI5Q3Z2OE4xMldwblQwb0xTTXFlellGMDEtd1Z5dUp0aWhPSHBqaEUwMVg2TjU4dUZRNXliWHY5TU5kUG9ra19jazU2SWFERHFSemNLamN1RWVEV1JRSFByTDRNOXZqdU5BdFVXVU9YQQ?oc=5",
-   "data": "2026-12-28T15:47+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "Presidência do STF encaminha aos ministros proposta para fortalecer a colegialidade",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ250UEZIQzlNYnc5c21lUEZ1TGlodmFjVlRzaXczSlpBRFc3UHJRbHp5c0N5aDA3eGhRTVVsR3FqWVJmQVhIbzVvY05EdDRMMzJqTFBublVBa0J1S1JzVVpycWx3VEJyQ3lMTG90RVFLOW1fTmZyRFNWajJQNHhKMUxFZm5yd3JrcXZIbVF6WGxWVWswMkN1ejBlZ3dKdXZkRjgySkFiOTRQdlBWdVhfM0IxU1Y4Mjg3blIwcEJ5ZUNUUU1Z?oc=5",
    "data": "2026-12-28T12:51+00:00",
    "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "ÓRGÃO DE ORIGEM NOME DO CANDIDATO TJAC Luís Vitório Camolez TJAP Agostino Silvério Junior TJAP Jayme Henrique Ferreira TJAP",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHV4RGVlR1d1TFRYZkg0Rlo4b0pjd2I2dWJxRUlUX3dSN0U4TWdWSTBwYWNKdHpCaklhVlRpZmJtdFNiQ2x4R2JZcS10REpjZ3NfUnVhZmQ0SzkwRTBSOVFwSXlKenppTFVLRkhEd2FOZ21rZGtFNGdRV2w2c3NqdVZodjl4SE9IY08tek5rd1NiNXctN2JGRTNBcUFkV2tGbnZ0OEVtUFpBakc1QXhiWQ?oc=5",
-   "data": "2026-12-28T10:00+00:00",
-   "tipo": "decisao",
    "processo": ""
   },
   {
@@ -172,24 +164,8 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNlZLaXRKakNiSzZuT2s5eTdUM2ZRZk9mbnZQRjNYbEJ0eXp4MzF6aW9MZTBkOGYtV2UwR2E0bVRGeEdjS1dyNVlSR3JPcUg0TW1iRUFxTWRENERjaW5PaDRnUjY1UTVGcjBlak0yM19aNHdKMGNNWjBqRUdtUnc2dXVQR0xDczM4Y0JSM0t6RWFKQ3FkdWllY0ZNaGFPTnhKZlV0WkRMUGc4ZU1uODVHM1FCQUo2M2pWcW9ISmZCaVRCRHlPSlhnNng5aU9sdExBN2Nfc08xdnhqYXRLUG0zSjZjV241cjJtR09TRXhzdXB0Y0xOWXV4QjhZT2NfcjZ6RXlnX1Zqaml6RUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb2ZDQm1VblN0aWtSTmFsc1Fieno0YjNOOFZLRl95SnExeGtKUHdudlJvWE0yRlQ1dXg0bGRSeEhyRUt0YmtVcUpNekZuaWJMZEYwMklhRC1MNjNOQlVmdldEbl91c3VYa09oclRrbEJwZk4tZ1pXRlpKU041WTk5S1ppTThZZE14WjFfQWxlZ0R3TFFVZG45ZWF5cHQyZFVPNnI0NUZydmhYZzBGU3pRX09YQ3VHLVUxQks4YXRyYlM4ZlVBbTBkZ2ViRmk1ZDgzbWlwT0c3OGJnLThrNmRXaVpQOEFianJzYXBFakMtakV0VXJtREowMUFfY0Y4RkhwTS01U0tKMUF3ajg?oc=5",
    "data": "2026-12-24T09:50+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "8 de janeiro: confira recálculo das penas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
-   "data": "2026-12-24T08:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 23/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDNqeDZ3VHNJY3VueHZFTldHMW01YmYwQ0Ffd3B2c2pGY0dPTzJfcDRRZjJQaURMWTRNRTBmNXpXOHNnVjNXYThfeC14TUZJdkxrMWJaeDZrcnhtN1pqaDdIbklfVU9YWGVMdm1oTldobEJ6cUNocnRUUzk1bHgtcWlwaG9wZ1ExM2NHaXI3a3Z0NFFfaHBrcw?oc=5",
-   "data": "2026-12-23T18:13+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -331,42 +307,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
-   "titulo": "STF homologa aditamento a acordo entre União e DF sobre situação financeira do BRB",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzJrRExvZkZSVTcwRlRoRjV2RUpqYS1CcEFqeGZSS2VycDM2X0Nqc05TTG5jZGIxOTlJWnlrZjdDcTdMWW50clFHdTRENXZ2TmFQNkI0eVlwVU9yV0J4ZjF1cmtXc2pSQWhpRUdLaXJVWDRCUGVRRkp4blcyV2VqX2JFazhfQ3FSOXBXd04xTmJTTHoxZ2thbXExZktSWjdSd3dZMV90WTlnaVdiUE9TbnRZQTVjMzFKVnVzYi01S1BpYWc?oc=5",
-   "data": "2026-12-21T19:19+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Acordo de R$ 1 bilhão entre União e Rondônia sobre transposição de servidores é homologado",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzUtZlRoM0tHUHVjMHVPeG5HTTk4Y3ZjdmdhbkVoNzNPbzJqVF9TaGtFQTQyV2J3VVZMQnk1dFNzY25xMVdFRW5YQ0pmNnZEYXNSMTg1bm8zZUVGcEc0bWYxRGF2OFREd0swTjR0ZzBYcWJaMk5feGFiYzdPLWlHOEcyd19HUmhjdXVYN3Y4NkdlaHJGNk5JeXVzcG9VUHNyMTdJemRsM29RZ0p2VDZPSm8xc29xY2tnTG94RHNqNG5kbG1LYXdJbGFrb2I?oc=5",
-   "data": "2026-12-21T19:07+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
    "titulo": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa043RjF3TWctWTZ5bjZ0LW1BMlQwSWZpa0F3RHFsZjcxY3R4Tkd2SWdSY3Y4MC05YlBwczBYdGpidzRaT2g4LXZXSGlvbkFxUUNIQU4xMGNvemxTUk45cFFYMGswUDJGY0NjR2pEa2pwRVhQdGl6THg1MVB1Y21FeXVuV2ZINjlVRnRVbkFzeU9HblJEb21wckpEVTJuM0NxNFdKRGdfVmRza2w4TXhtdlhLR0xrSGtKTXdFQ3VGMS1teVFfYWFfa2xQcFpVSDJvRzVvb2lKd3BBY2hyVXQzdEVPTUVtREU?oc=5",
    "data": "2026-12-21T17:57+00:00",
    "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Presidente do STF convoca sessão extraordinária para análise de questão de ordem sobre decisões monocráticas",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBQQjlFcmgxTW1NclF6T0t1NFpkbmE0eldqSGNTWmwtZ3p1aThoTHJOdmNHWGVGSjlKYTNkMWRIRHNmaFJwNExscU9teS1ZdkZfZEptVGx1SzJvM0dWYmVZM2NOa19MZWdPMG5OVUcyVEZoWjZuXy1xY2tfWUJQazZ2X215bGlUYkNlbUtMMEd6QlNFMDMwYnpNakItZ3NQeDJsdE1OSUFMYjJTZW5KYnB6eTItUHlBREhTM0RMSWxfNXR4WWJ3UE12M09hVWlQRDViRjRGSjlWWDNrcTdyZ1Nzbkg1QQ?oc=5",
-   "data": "2026-12-21T12:19+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 21/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHB0aDFWdC1PT2kycWoxTUNMdFRIckd5RUpEcUF3cU93R1NBaG85U0ZPai1QNkprSTlORDBLX2dWV2xMaGxaRUpZMWpoWGdfZ1hDalRNejFoN2ljX25IVThNTExTMXpJOTlncXlnblhyQmx1UWdaNzB0bnpwZWFNNGhQc2pYWE9rcUJOeWRwZUtpVXBpSHVSYw?oc=5",
-   "data": "2026-12-21T08:00+00:00",
-   "tipo": "decisao",
    "processo": ""
   },
   {
@@ -378,41 +322,9 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
-   "data": "2026-12-19T08:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF homologa acordo entre DF e União para proteger depósitos judiciais administrados pelo BRB",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnRYclZDLTlOVzFJNkROSE80WWMtaDlTQ1FvSTROVmFUajVlcG1zU1NaV0pkdlRQXzFuV3ZVNFhmeWVkOTFzVFltXzVDR2NtVm9RdVpMc253Mjd5d1plTnZOX1pkVGoxaWhDaVVXM19LLVpjYTQ5UW9XbTNNRy1jVGhmajAyMzVyWmV3dHA1QklsUE1VMlVnOEo5VjJ2MTJQel9QcUlud29kUkdtVXc1eTAxam9aXzRKM1F0Y3lERmlhei16TTdyX2RpeXlqRlVEcEE?oc=5",
-   "data": "2026-12-18T08:00+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtWTDltWGdBUUQ5cG1RUGhfSlRhTmx4ZWRwMWMzMFdoTE9YdTVMNUd0Q2lhT3U5QXRJbm9sWWZ0R3lZOU9COUlrV29QRGV2d25CLXlwVVRvMkpfM2Y5MFBPU0NZaEdJbndxaFE1Ylgyc0xQZ2JUb2d4VjlOTmdMN3FMMU8yVW5EU3Y2X2wwdTBlbmI3YUZTZ3Y0U2lvN2JVLWMzeFBGZTBTdw?oc=5",
-   "data": "2026-12-18T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "SEI/STJ - 7345465 - Portaria STJ/SAD",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeThSUl8tUHJ6dnQwbXRXSFh3X1VpbVdqUEEza3RLSkJPUXRabHFpTThRLV9HeW1JWndHN0wwT2NXdVU1bGNFM2xPS1N4WjFmdm5uQ2Y1TzJHRl9HNHNrYlZHSEUwS3U2WmNhV0k0aFNjdXZrb0FaS0tJcHRsaG1vT2E3OFJUTWJtYzBJdG9OSVc?oc=5",
-   "data": "2026-12-18T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 18/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVBVUlVwbjVWYUhEX2Rna0tSTVhsOWp4X2NFMFVHNmdqWmVlWVltY0R0SlJxeU80WHhfc3M5NnhBWXFLOGs2OE9lRUZWNXRiRDlvTk4tNzNYcThxTWVoTXNpV0RCQk9BNldTZzB4eWxDSzJRekhkMnJmWVJ5MGlWbXVmT2czdFhYNTBsX1lMYkJZdS1QY1M5Wg?oc=5",
    "data": "2026-12-18T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
