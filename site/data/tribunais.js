@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-30T01:45+00:00",
+ "atualizadoEm": "2026-12-30T16:46+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -13,20 +13,33 @@ window.LATS_TRIBUNAIS = {
    "status": "Em pauta",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1FYSXp1cktsbms3WFJmYng1YkNKRUVSN3JGYmVKekhLTjk5bXAwaEs2N1BwRGx6RGxXZkp5cExTdDZSdFpXRWRlVlBBSVgwbTFmUGJRUV9nSVRTTm5nRlQ3U3VGRmRyWkNBSUdqcHNiaTdWN2ZKTGRPU09DQ2NfcnRoTVVQTmYycmVyN2sxVnE5bHNBLThzaEhSWE13UFhGNks4eVNSYVk2SXVNZWhPSURzTDg1Y2ZmcVg0RUpQRU5xbUQza1c4NjlHeG5HQ2Z6Ui01VjB4eTNiZGVYX1A4em94SDJJcUVoMG9rY3l4YkFGUlU?oc=5",
    "data": "2026-12-25T09:50+00:00"
-  },
-  {
-   "tribunal": "STJ",
-   "tema": "Primeira sessão julga 218 agravos da Presidência e baixa distribuição",
-   "titulo_original": "Primeira sessão julga 218 agravos da Presidência e baixa distribuição",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOEdqMUd2UUdGOXFVNlRfczA2TGZvdXVZVUpaVE5RWjJtVG9ZS2FnVVZMX2hRWS1ETklTVTRVOTYxMUN2U0Q1OHNvalY1ZlJzbWJHcTRwNlZLTGpxc3ZodzFJYkFCNnJ1dUVFSHlvUVp0STNPbHVJRWYwTGxiUTlrc0g2QmFveml1QUZrNFFsVjQ2eTVzSHhvT2w0VVBXY0xBV1hqUDV5ekZmQ19KV245Zk9XdUxyRUZrQUVLSERTYmNjZFB0Smh3VVlwanBJN2JDVHMzWTFlRkR0Y1Z0SDlrMHViZmszOTdsb0FkaEVvelVnNDc5NE9heXJoeFItNGdTTng0REQ0SEtoS3ljSE95dk15V3FfMm5wZzRMa3RTTQ?oc=5",
-   "data": "2026-12-23T09:50+00:00"
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STJ",
+   "titulo": "Novas custas no STJ entram em vigor em janeiro; saiba como calcular",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVFdUUnhoNWE5UUxjOUlpUncwNFZTampMR0UwT055dFpfbXBiQlR4U0VWLVdlYjNyVDJWY2tfLThLRHpIOWdXcGlrZERMTnd3Yjd0bUNCMFVFRzBhcHRlUVEydjYwOGpJY05ISWVqSjVZLUFJZVhyMV9aSmVsMEtabzRXaXNvMHNYZHo2b201YW40UGZNTDVtODFXaHNUT2kzcEtCM2JkZlZfaWFUU1lzbXhyYjFzS0MzbWxPeDZ3ZlJxbGJYRHdlVFdxYkszMVpDODlqTXhrelF3NkRUQ2NCTkJlM3pZZWJRSS0zRFdrclY1dThJOFNvUEJvSUxPeWtsT2dvQ1I2cXZ0NUNTOXJ3NU15SU5faWl2ZkI3N2YyZ3EyQQ?oc=5",
+   "data": "2026-12-30T12:05+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Suspeito de integrar grupo que traficava maconha em sofás segue preso",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJVMGJoY3diVERoTnM4ZzlZamNGZUNLWFgwYVpQaFB1RnNpM3JRbFE2YjhkWElqU29lV0ZGY0FIZEF4Q2M2aURiMjV4RkVsek9ja3RLNWNoeEpsZ1A0YXJYaUEwbTR0Z2tjXzJzdFZwVGFXWkFNUzAxbVlTN0I3RDd3a2VGY2NzUFBfZkxHcDdWaHA4Y0dqT3hxeDg0RTVuSnNBaWl3SzJTWVIxVW5KblNwN0RNRGdudnkwWUdqZVV1cEgtWkNCN2hhNXd2VDc5a3RSMUgzWVE2VVdKYnlOcjc4NThpWGYybUxkcg?oc=5",
+   "data": "2026-12-30T10:00+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Justiça deve avaliar cláusula arbitral se houver indícios de incapacidade",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOQlVNVTBCSmFvQU1oLWFHeGw4TzRUNnlWdzVMTy1NdzdHQnNnYVkteEtLbUI2WHhHSU81Ti1CczVBYkJObXFBdUJXWENWd1dNdnBPLUp6QnI1Z0JtMUVicHAzREZBZFZRUzVIR19aM2o2OFZHaGdyX3JCM2tobmFDTTB2TFpqdTA5c0dLbXhPSzhRck5vZ3ZRNlZiVXpEQ0F3S2dHVEZFdkM1eDAzZ1VsWVBWY0wycnVhOGVNaE5aaDVjVWVHbk03OVpCb05GNGJpN2lOUkpxNGpqekZENlBEeDg4OTQ3T1JUbFdPZ0IwNlVDcEdPeU5pZFlJM2JUaXg0X0hnLXdLUjgzMEdtejMtNGZEa2hFaWpFSjdnOUcwV3h3YUs5?oc=5",
+   "data": "2026-12-30T09:55+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "Partidos questionam arredondamento de votos válidos feito pelo TSE para aplicar cláusula de desempenho",
@@ -77,8 +90,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Mantida prisão de acusado de esquema de distribuição de drogas na PB",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObHZ2VUZBSXM4b0k4WGdaWGhNTDJSTWNoRGhUWTVVX2tSR0RXWEViS1hKNURDeENqMTNpdlpTMVBCMEV2bjhza2lzaGEydy1pT2RYOXh1SVBFbHZaVHFDdEFOTEl3Y3lPZzhhUkNib0x1RTNFZ3dGdEozay11Um53S2lFZzhKZERSRldJSGs3Vnd6aXVGWXpMaHJWVXQwRWRydzRRVU4yX2NYMGs3clB0V3VDcEdhZ25ERnh1YW5nMGFpNkNrNmZIZTY1dnRYZDBtaDNWUU5MZFo3MUh3Ums5UHlxNzZCWnpRbVRSLWdoMzJGZnZUY1BwMmlZaHJlam4xSFRXR2VWSnI?oc=5",
+   "titulo": "Operação Hangar Fantasma: mantida prisão de acusado de integrar grupo que distribuía drogas na Paraíba",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNN0FrTVVROGR2OV9RSkZmQ1R2U1M0emJMOUtuUEZNbHJUVTA4SDdpRnBhLUdTcGFydVNVYlVpMDVlbEtGWHBZRTFpLW1BcUo1R0hUdS1aRTY1RGxKRTFKTF9leG1KM013NDRvWXotU1ZEcWhXMFktOXlEWDNOY0ZxMkNicFZfUVA1OVhrQWlTWnE3UlZHRUlXa1Q2eHlKQ3d5aElPcXNpNEpoMGJZNWNmTmhHanBZeHpQeS1mMlVpQnBLVHl1RHhxdzlLWThPR3pGd2hCSmF4X3VKZmROYzBZSFctdTNaSEM5dXNId3NiQnJzbGt6OVoyYUZzLWFGd0dHZUhLQmFhSHk?oc=5",
    "data": "2026-12-29T10:00+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -141,7 +154,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "STJ terá sistema para calcular custas conforme novos critérios legais",
+   "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSE9vRzAtVFlSWTVOVXdJWFJNTXh3M2I2Wll5bjA5WVNVT3pUaXFjRHRaRXA1bmlaSjhoQTJzY1E4VzBVTThiUnhZa1VZdmdHQTliUlRHV0M0cEwwS2tubDBpczY2Y2FreXROeFhjQlkwV21NeFE4SGhaWFVSQWg1dUdqTTlmODNOTWZWQ3JlNjN0czhaREZRYkRpUTVrSGYxZTBNdnR5TTNyNWtvMFpuRnlWc3hydG9RanVrMllNb0R0SlFqYjhkaEI4dnFDVWRJc2s5WkFuMGxPTS1ib2lnMmZiZGVRQlpHVHhram5ZUzhoX1lxclhPZzZ0d2xTSUNlV3hKNC1NM3NqZWlKRDhJ?oc=5",
    "data": "2026-12-28T09:55+00:00",
    "tipo": "decisao",
@@ -149,26 +162,10 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdUNYbUJsYWlBaTdQYWlwV0tBNU1STUNyaU00dGs0Q041cUVGNUJDR3NUVEZ3cjZRTWFCYXZkRlk3dGNnbVlaSGNtYTJJQmpkTHBaSlotVTBBbFREN2F5SkVJOWV6T1ctM1RLSGpyVXpVcUxDZXZUSDRpZ2lSQ2ZxZDdDT083dEFVVzJNSm9KaDVjOFNtYU5aQmZWaEhMUXZIRm9Wei1pTGg4NGlnb0RHUVQ0dHB5Vl9KdWF3SnBFU0h1V1A3bGwzcG44Z0ttMHhzYlotVExrcC1KRWtDa0txQmU2UzhsaEwzd1VoMXhsSDc3QlNkcVhJUUx5b3dsc2g0MTNzNDUzd25Wd05xSWFB?oc=5",
-   "data": "2026-12-28T09:55+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYkIzOGhUbEs3VXVPdy1ldThMbDc0Ml91d1lCRS0zNmNWS2ZYOWlRSHVJajNSVXNMZ0tfSW1IdVVjdVA2MW40VHFDVmM4NWM4NV9ELUtoZDJTZ1p3WmU0bFBiV3BNZDFGWElYS29UT2NWNjNEazZ4em5xMHdGcnUzX1F4eUE4NmJ4LUZCb0hUNmVBSWRkLThDVW54Vmk2Wl9SVWhSYTZIdU1VY2I3WEptWEFZb2p4cUl6bGFyaG9nVks2bnZEVzMxMFVFWFFMRkthemwwQmhqdHNKbmxkYkdRd21hR0I4aE9hMDNTM2E0Z2RUWjlTZllsZWQwWHR5cUFDcXpXTS1nNXVxbEU1Ty1LdlVjbENmaUpwTDNaVXFydw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMkh5elZ2ekI4TkF2bG9mQUkxUnJYZy1FWjc3OWNiMHRIOV9jUnZ6UnFlRUdLbVZUbXhxd3BfVklTXzFnRE1XS2FDWGc2ZXZvN0VBT3hlODI5T1lCMklrTUpSSEUyTTNnYnRMWGxVQ3FsYkEwN2VlU1pTY0xpbkVIRjNuMmJMWEswR3czbG9iLTY5U181bWpzOTZ4Ump4TFdHZGJzZjZkLWo3dGhwUGF2UVVRQjBGdmdPRlhuZjJVclpFUjd6aTFmV2xqaXV2eThwU3pDUWxqNEtzQXJJS0JYbGFMMjA2MkVrNHNZNGp2Q1gwOExZQVFPR29qZWFlNDRYMlZWSTRZR1hMRlhuVzVTb0l5TEt5YTNYRVdjVUJiQQ?oc=5",
    "data": "2026-12-28T09:50+00:00",
    "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Presidente do STF abre prazo para ministro André Mendonça se manifestar sobre pedido de mudança de relatoria do caso Master",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNy1ZN3ZrTUJDSEstQ1NXY2pWSzNFS1F2X2c5Z3FwYm81VjNhQ25xaTFCNHNEbk5EVkplRFFrcHo5dWd1ZE9uUE53SUZ4cUdWUktsb0FaRmJXNjNkaWxOLWd1aTRSYndPMHlmR1c0UHl4TGVpTHlvRkZ0N0pUejdmUU9KYjV4QzJ4T1pxYzJJWklmdm1acjY5OHcyemdEZEVpQlJJSlNJUkZFR1VDeUtzVnZDQ01SQjFDZ3RvN2pYdlUtUF9yR2FBc3gzWEhIcVVKenFuOHBkZktqQTNoc0gxclktM3FTdU1tQUp6TkRsN3FVQXRSMjJaaEpR?oc=5",
-   "data": "2026-12-26T14:51+00:00",
-   "tipo": "institucional",
    "processo": ""
   },
   {
@@ -213,38 +210,6 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Mantida decisão que busca preservar serviço de iluminação pública em SP",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWUpLWDdCcWpGcGpWd2hCNnU1U0ltV0dUeERQWU5jVUVzTUVaaHJuUnBreG5IXzZiVXdFeExUTTFkT1ByQk1QdVBTc1JaaF9zUll4T1BaS0QzTU9wbjR5NVBjSE9TOU1oVmkyaFF4a0ZmOThKa2FzRmc3dThJZ19ZY1JNeHZrdWItMHJUR3dvd1U0TmJPOE9kYzZBMmRSb0NoTVdYbG1BZzhjNXRaN0Z3YUpDY0RjbElDcUFscElqVXdSNkhFTVk0SkFMTTNVUEZCSDgzakpBSkRnZlczcHlvaHhqTUZqZlZsVl90VExrV0ZCZ0tPR3BjU1ZzRDk4TlBKVFFuYXhLRzU3ZEk2UXZrUC1nRkN3V3ZGcS13U0hR?oc=5",
-   "data": "2026-12-23T14:40+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "STJ alerta para o golpe do falso atendimento judicial",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkMyQWhvQUdRNGxnYnprMXV5dW55RFZNN245cW0yVUYxNnpidzRVTjMwVzJBNk1WU1diUm91RGZyUzh6M0tMVm1ZRHJaUVREOE84M0l6TjF4ZTVHRDVId2RXRktBd3FzeWlkeUlZcF92aDlpTlhSMTkydk92TEYtQUk0YmxnNFBlVnFhVlJBMVhtUGNGSlRLM2t1YVhoOXFPVDZCSVJPMnVmaUc0VlVnWC1sVGpwdk43a0p0NWhIV2lLcERKVDhMOExjb3ctM0V4bk9aOA?oc=5",
-   "data": "2026-12-23T13:11+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcFVRRTNEUnFoenhraVpPYi1JUV93YjZjRE5aZFBqc2J3OWpPaUI0Snk4dnVtQy1Ralh6VkFfV2tDYkhCVmxMaklwSDE2RTRJUDVRbHMtMU5QQVVZei1BUFZ0X3ZXekV6S2xnS0FLMVdlM0FvU2pEVU4yTnRObVFSRnJ5aGFzSUxmNFZ6SlJxWVNzcWFwTXVZblF2eFNQZVFWS192ZXMwRUxVQmRPbGdlbWZfeG9EOGo4V1BCTElmTXpMazRIbGdDaVpyUVE3V0R3NVFxT2M3dWxPTXA2ZjllOXZLSVBVUVpkZGt5aFFwWlpVRFoxQWRrSXJkMzd6RXlsN1VJWHJfeUVoMFptWFBLaHVSM0NPVnM?oc=5",
-   "data": "2026-12-23T10:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Primeira sessão julga 218 agravos da Presidência e baixa distribuição",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOEdqMUd2UUdGOXFVNlRfczA2TGZvdXVZVUpaVE5RWjJtVG9ZS2FnVVZMX2hRWS1ETklTVTRVOTYxMUN2U0Q1OHNvalY1ZlJzbWJHcTRwNlZLTGpxc3ZodzFJYkFCNnJ1dUVFSHlvUVp0STNPbHVJRWYwTGxiUTlrc0g2QmFveml1QUZrNFFsVjQ2eTVzSHhvT2w0VVBXY0xBV1hqUDV5ekZmQ19KV245Zk9XdUxyRUZrQUVLSERTYmNjZFB0Smh3VVlwanBJN2JDVHMzWTFlRkR0Y1Z0SDlrMHViZmszOTdsb0FkaEVvelVnNDc5NE9heXJoeFItNGdTTng0REQ0SEtoS3ljSE95dk15V3FfMm5wZzRMa3RTTQ?oc=5",
-   "data": "2026-12-23T09:50+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "PORTARIA STJ/GP Nº 1.093, DE 23 DE DEZEMBRO DE 2026",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkdVQkp3b2thN1puRW5sRF9oNUFESHY3MEdJQnhzVDRPWThmcGF4Mlk1emNuVExyUjh2Q1Z2S1pfXzBFWlR2dWxFOWRVN3lmd054Sk1IZ003SG1nZF8wdjIzbE5xZEIzWHFwdHlFRE9KVWh0TTFYRUktZ1pwYkZ5Ymx4bkhQR05xaGpxMEcyTjI?oc=5",
    "data": "2026-12-23T08:00+00:00",
@@ -269,8 +234,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "SEI/STJ - 7369798 - Portaria STJ/GDG",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzM2UTI1YjhJMXVueGczSC1jR18zek4zYmZyVm96UU43UEpHZkRBWjZjYUhNbGJ0ZUFKNTc0OHo3T09mOE1FWll0cm1KandBVEFTdWRhYW5KT2l3N3BFUnd0Qk5oS2FSQUhyaFJ0OHg3d19SaFZpa25CYk4tRjJzZEpXSF9WdXlQcjBjdGRtaERYdw?oc=5",
+   "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
    "data": "2026-12-21T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -293,24 +258,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "RESOLUÇÃO Nº 719, DE 18 DE DEZEMBRO DE 2026.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX01FeUVuRk5KR19VQmJkeWZZM1l0LVhScjVfZmUyUmgwSGZ1dWZuT1ktQTZfMU1lU1A4SmtiYXl0bmUza2h5eEJNRFlGbmtQdjdyREwycFh3NWhlX0FuS09DWHBzM21QZ1pMZFdrNU5pQ1BIeDBVS3R3MzhaOXpXUmplT09FaGxHR3g4YXZDNVc?oc=5",
-   "data": "2026-12-18T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "Clipping de Legislação - 17/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzRfTVFkRDdLUmtZOHZqQlIxQVJWUkhOTXItd3NibTJwbjBXcTdtTGJxOHVHci1ySWl4dk44Q0VfZ20xUzFnUXptdGhfeHNUTl9zdzBNcnJFTF9pQ2lTRG05VFh5QkdldjY5X3BFQm9xV2VjMU90a2hEcFpZYWVWTGszaGc3NmlqcVVGQlRZQjBpbjlRRzhJOA?oc=5",
-   "data": "2026-12-17T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "PORTARIA MPS Nº 1.728, DE 17 DE DEZEMBRO DE 2026",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDdHX1JNX1ZzeDA4aFA3SGpFODVEOWlaOTNfNlRCZG1xNXR6dkFDSllKS1p3a3JoUDI1Ql9yWmdPNS1sNnE4TlFsU1hiUS1pVWFDYmhDVDZnTlNzT003WlhRV25kRDhLb3hnSUJyMi0wMDNjYUZyS1hpVTd2RlZ4bkF1bFc5YU9EN1pTdWJWNHUzQQ?oc=5",
    "data": "2026-12-17T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
