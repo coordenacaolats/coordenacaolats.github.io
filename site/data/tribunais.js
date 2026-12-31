@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-31T01:28+00:00",
+ "atualizadoEm": "2026-12-31T16:56+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -16,6 +16,46 @@ window.LATS_TRIBUNAIS = {
   }
  ],
  "noticias": [
+  {
+   "tribunal": "STF",
+   "titulo": "STF valida parcelamento de revisão geral anual de salários de servidores de Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMlgtc2c2bEE2dWFaRTVBN1JpdkRjX3BzSFVKVVB3eGNsX2ZUSjNuejllVDNOc0ctd3BNYzFqc1J2WlFxX3YwMlBhMThGZmlxVVg5Zm1tTFJXYTdvUkRGVjMzajQ0WUx0dVhEejZZSWtTRmNIbmliRnNXX3F1UDJqMG5ib25GR2dKMFR1VVBuQ0FBbjV4TW04RDZ6MENHZHNaSHdzZjZHR2RKY2NtUTJlNkNyV24wX0I3WU9pRzRUdGlGQQ?oc=5",
+   "data": "2026-12-31T15:00+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF afasta restrições a ingresso de mulheres na Aeronáutica",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUlGb204aG5sZTIyZ0dXYmFJc3J2cTl6OXRmSjRwSllMNjVMTDVZQW1kSmJBTHFZajRLN1huOTlVWXBFdmZPSUdsclVaaHhMV2t2ZUp0al9fenl4TnMxcXBtRzNhYWJNOUFyY2IwNW9EUXpRLURhZzloYllhLUF2U1dSOElBNFFvNXZ3YURmM294Z0F3bF84ampRa0ZmVmNWRlZRaw?oc=5",
+   "data": "2026-12-31T14:30+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Clipping de Legislação - 31/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNME53Y0hyelhOcXkzaFhfcnFEWnJ6SWt4ZzRCak4wOFVkTGRjR2pfbUhPMVVjOENCUmdIQ2xUSGRmQ0s1WWNHOWx2eHdVS19qV3laaGNyQ3JTbHpiSGM5VUx5U2VJcWJTV1NrNWlNNUtKZFNleEx0QnJYTTRBeVYza0Y3bi1MNFZ4ZjBrcXIwa3NJQzdHTjFrNA?oc=5",
+   "data": "2026-12-31T13:57+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Mantido monitoramento eletrônico de acusada de integrar grupo que praticava “golpe dos nudes”",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUUlGVHY2VEIxamVsMlVkT1hXUUVwOUZ2bDF3UE5mN0pMMFhvZWNlSWprWXVZcFg5VlVLci11NGVNcGJfdGlXMWs3NlZKNHBIc2F4V3E4UXJscm5tN1JLTzNFMlZIT3laTW02eGYyWFRkOVlBLTB6dUlBbjUzT1R4cDE4V1gwZkhtR3U4Y1lQR3hIdE5YQ3ZnaWQySklmQlQ1eHg4MTBFZjVLUFB5SFJ0VTlqVjRDNVItTUI5ZENCWmRLLTU0OGFCNFJzWnIyaHlUQnFQanF6ZGtFbE9nTmJ0NUJZV0dnZmJxdGowVU9DbTJpa1ZtX045UC1hOHp4TEVHcldBa2F5bXU4cnFYM2Z5b0w2d0FOV3lDU3hFSnN3TQ?oc=5",
+   "data": "2026-12-31T09:55+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Contribuição previdenciária sobre horas extras de empresas privadas",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOM2ZMTDhGTGdkeFF6UTl2aWhpU0EwV0hhTWVpWjZpaTJrT0V2NXhzbm5heUh1SmhSMFB1cWVBMXYxc2xTVWdqcFh6OVRpTm83d2J3cTZxbzZqX0M4Rkk0T1RnTW9rdlR2MEJBZVdiUV8zWDJaell1Zk5TQXpiek56ZC1OS0hObkptQUQxQThKeWM4cFUzc1UzSnVVeksxdU9peFFfdExKR2QtZmxyWmZKVEZla01yeldIMU1kbXVqOWl2LXJOaVE3UG9ScDhVNEgtMENnRnZtTlF1X1NfcHlMaWFhVGJQa2N5TUJRcl9qQ2RVNG52NlBJSWN4Z3Q4ajJTXy16WFduMTJIb0dFSVhZLWdJSkNmOUJ1aFRmZF9OUXk?oc=5",
+   "data": "2026-12-31T09:50+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "STF determina transferência de R$ 3 bilhões a sete estados por precatórios do Fundef",
@@ -66,7 +106,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Novas custas no STJ entram em vigor em janeiro; saiba como calcular",
+   "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVFdUUnhoNWE5UUxjOUlpUncwNFZTampMR0UwT055dFpfbXBiQlR4U0VWLVdlYjNyVDJWY2tfLThLRHpIOWdXcGlrZERMTnd3Yjd0bUNCMFVFRzBhcHRlUVEydjYwOGpJY05ISWVqSjVZLUFJZVhyMV9aSmVsMEtabzRXaXNvMHNYZHo2b201YW40UGZNTDVtODFXaHNUT2kzcEtCM2JkZlZfaWFUU1lzbXhyYjFzS0MzbWxPeDZ3ZlJxbGJYRHdlVFdxYkszMVpDODlqTXhrelF3NkRUQ2NCTkJlM3pZZWJRSS0zRFdrclY1dThJOFNvUEJvSUxPeWtsT2dvQ1I2cXZ0NUNTOXJ3NU15SU5faWl2ZkI3N2YyZ3EyQQ?oc=5",
    "data": "2026-12-30T12:05+00:00",
    "tipo": "decisao",
@@ -75,7 +115,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Suspeito de integrar grupo que traficava maconha em sofás seguirá preso",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJVMGJoY3diVERoTnM4ZzlZamNGZUNLWFgwYVpQaFB1RnNpM3JRbFE2YjhkWElqU29lV0ZGY0FIZEF4Q2M2aURiMjV4RkVsek9ja3RLNWNoeEpsZ1A0YXJYaUEwbTR0Z2tjXzJzdFZwVGFXWkFNUzAxbVlTN0I3RDd3a2VGY2NzUFBfZkxHcDdWaHA4Y0dqT3hxeDg0RTVuSnNBaWl3SzJTWVIxVW5KblNwN0RNRGdudnkwWUdqZVV1cEgtWkNCN2hhNXd2VDc5a3RSMUgzWVE2VVdKYnlOcjc4NThpWGYybUxkcg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa2lhUkdfUWpyUjUxMUZQMW1ZdGtQb21oM1REZGY2bm9xZFVaNDdGSnk1RTFnT1pCVTdjNVFEcEF0OEw2RTZzWkYxQWg1R1E3UmNaUElaX29aOFJzcXpSdDhXTlIyY3p2b0RIV2VMSWlWVzlMVGh6Q0xkS2cya01iaHAxVEpRMnkwcUgxRUU2eDRDbVFXUFBKeHZSYXJFXy0xSnFSS0cxWUo0b0QtNWc5NTJKMlNhVkhsS3YxZjl0NThyNnRaeTBGTkJSb3p1TE50eno0bEsyWlhYVl9BSldGZjE4RmlTMURQQzFEQQ?oc=5",
    "data": "2026-12-30T10:00+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -170,6 +210,14 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STF",
+   "titulo": "STF lança guia de atendimento ao público sobre liberdade religiosa",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNrWU0tU2ZyczVXNHpfZm1UNVZKR0dkRDB6UzQyZkFIeXI1N3JlOWR5VXo4ZzVmQ0Q1VmE1blpheVVEZGRFTXc4V3dYTHhEVVF6SlNWM2xhNHJMbUZNUnRfeDFRYjZrM3lFTDFaTUkyYWtlRUJUaHdvV2QxTlVZVGgzaHBZb01lS3Zydjh1SDR2SW9keEtESTVPbmR4R1FVMUNjX3JXZ0VLUmhMbHc?oc=5",
+   "data": "2026-12-28T20:01+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
    "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subvenção de energia para pessoas de baixa renda",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3doRWN0MjBGTENsVGU1U3JXZnVTZ2RSdHgzYU1JZ1RseDh3Q3M5SHZzRFFVdEtRZElVdU9DSTF4ZzJ2RHoxRkh6NTBTNGlhYjV2UTk2UENoeDB2aG9pSm5rQ21Rc1FTZWdFSXZySEwteC15eEZMa25qU3VKM2pLN3lOWlM0ZGUtM2xYNFJyQXhtdF9WM1FNSHVacXR1c01UY0hORzY4ZTI0Z1ZNMGxiRHVvaHdtRWE2bml2VTZTMEhGN3Y4MWYyODNySTkwakd6eHZmeGM0MDVOSDE0?oc=5",
    "data": "2026-12-28T19:01+00:00",
@@ -182,22 +230,6 @@ window.LATS_TRIBUNAIS = {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEVGZWlUSVl3MkNmLTd0RU5PblZiR0doRWpvM2ZlTnctZFR1cXhMMGU5anpwVkVvZ2VJMTl2XzBQZDEwYThpVEFSVm9YQkpuV2RQeWpCOXJBUUZqUVBCUEQ0T0hZbG5aTlRHbGlqU0d2MS1BX1hIV1BLMC0tZEFmVm5zeXNTMnBSZDhmYWZ3c3owYVZ3RmxEeGYzZzduRXk0WExnQnFlSUw1b19WUGFGUjhZOFBEX0ZjZWsxSzV6bmRYazJKdUtGZno5dFp5bmM?oc=5",
    "data": "2026-12-28T18:16+00:00",
    "tipo": "nova_acao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Presidência do STF encaminha aos ministros proposta para fortalecer a colegialidade",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ250UEZIQzlNYnc5c21lUEZ1TGlodmFjVlRzaXczSlpBRFc3UHJRbHp5c0N5aDA3eGhRTVVsR3FqWVJmQVhIbzVvY05EdDRMMzJqTFBublVBa0J1S1JzVVpycWx3VEJyQ3lMTG90RVFLOW1fTmZyRFNWajJQNHhKMUxFZm5yd3JrcXZIbVF6WGxWVWswMkN1ejBlZ3dKdXZkRjgySkFiOTRQdlBWdVhfM0IxU1Y4Mjg3blIwcEJ5ZUNUUU1Z?oc=5",
-   "data": "2026-12-28T12:51+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "ÓRGÃO DE ORIGEM NOME DO CANDIDATO TJAC Luís Vitório Camolez TJAP Agostino Silvério Junior TJAP Jayme Henrique Ferreira TJAP",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHV4RGVlR1d1TFRYZkg0Rlo4b0pjd2I2dWJxRUlUX3dSN0U4TWdWSTBwYWNKdHpCaklhVlRpZmJtdFNiQ2x4R2JZcS10REpjZ3NfUnVhZmQ0SzkwRTBSOVFwSXlKenppTFVLRkhEd2FOZ21rZGtFNGdRV2w2c3NqdVZodjl4SE9IY08tek5rd1NiNXctN2JGRTNBcUFkV2tGbnZ0OEVtUFpBakc1QXhiWQ?oc=5",
-   "data": "2026-12-28T10:00+00:00",
-   "tipo": "decisao",
    "processo": ""
   },
   {
@@ -229,22 +261,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Clipping de Legislação - 24/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3JEcGVHZEs5WHByNFA5NFJ1LXFJM0JqZ2ZkZHFCLUFOekh3Wl8wd3Fhd3c3azhCVExTNUVpWUMweDlvLTgtWF9GLW81MGtrZnUxM0w5TjczVWpXcE01MlNENTQtcUJzWmI2aVVTREJla0tQRUxqVVB4a2tjS3V5My1kdXhKX2ttbEV0bVQwMzJrWEFGeDUxUQ?oc=5",
    "data": "2026-12-24T21:41+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPczRicnVFMEhwa0p4WEtaZ1hWSFIzc1V3SV84YldVMEdyYThXRzU3Zzd6dnFkNDBfdVBjNlU1ZWJpalVNeWtfaWxqREUzdjVpSTZiam50bDY3ZUloOFVPYXF3WXNEQnU3N2hxZy1nTHktZWJsdGpmalk1U0oxR1ltd0t0ZUtlRlg1b2dwYmRXSFlTZFRhNE5waGRNRkJrd0xaX05kLW9YYWJOcnc2MlpwVXJNc0xDRzRLREFuajBmdFlJQzAxVldBQUd4OWFvczZ2SjZYYjJGOU1IVV9WYWJaVHRsYXZTZWpFMm1NbVBPUkllSmoyMjlPUTRHWV96QXdxMExBY0NGcnNwQUtHQUMzSU53?oc=5",
-   "data": "2026-12-24T09:55+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb2ZDQm1VblN0aWtSTmFsc1Fieno0YjNOOFZLRl95SnExeGtKUHdudlJvWE0yRlQ1dXg0bGRSeEhyRUt0YmtVcUpNekZuaWJMZEYwMklhRC1MNjNOQlVmdldEbl91c3VYa09oclRrbEJwZk4tZ1pXRlpKU041WTk5S1ppTThZZE14WjFfQWxlZ0R3TFFVZG45ZWF5cHQyZFVPNnI0NUZydmhYZzBGU3pRX09YQ3VHLVUxQks4YXRyYlM4ZlVBbTBkZ2ViRmk1ZDgzbWlwT0c3OGJnLThrNmRXaVpQOEFianJzYXBFakMtakV0VXJtREowMUFfY0Y4RkhwTS01U0tKMUF3ajg?oc=5",
-   "data": "2026-12-24T09:50+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -285,14 +301,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Clipping de Legislação - 18/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVBVUlVwbjVWYUhEX2Rna0tSTVhsOWp4X2NFMFVHNmdqWmVlWVltY0R0SlJxeU80WHhfc3M5NnhBWXFLOGs2OE9lRUZWNXRiRDlvTk4tNzNYcThxTWVoTXNpV0RCQk9BNldTZzB4eWxDSzJRekhkMnJmWVJ5MGlWbXVmT2czdFhYNTBsX1lMYkJZdS1QY1M5Wg?oc=5",
    "data": "2026-12-18T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 17/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzRfTVFkRDdLUmtZOHZqQlIxQVJWUkhOTXItd3NibTJwbjBXcTdtTGJxOHVHci1ySWl4dk44Q0VfZ20xUzFnUXptdGhfeHNUTl9zdzBNcnJFTF9pQ2lTRG05VFh5QkdldjY5X3BFQm9xV2VjMU90a2hEcFpZYWVWTGszaGc3NmlqcVVGQlRZQjBpbjlRRzhJOA?oc=5",
-   "data": "2026-12-17T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
   }
