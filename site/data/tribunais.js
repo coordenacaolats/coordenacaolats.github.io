@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-30T16:46+00:00",
+ "atualizadoEm": "2026-12-31T01:28+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -17,6 +17,54 @@ window.LATS_TRIBUNAIS = {
  ],
  "noticias": [
   {
+   "tribunal": "STF",
+   "titulo": "STF determina transferência de R$ 3 bilhões a sete estados por precatórios do Fundef",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWmZJYVYwMzByUWFnR1hlbzVpZl9YeVlMT1FNd25KdzhjeUtBc2w1REVvR2ZpTEstODNlYlJ3Nk5PSS1Eai0zalZwTEVGaE5SalA1Vk5XTGRvQ2EzSE9zY000TjhSQlFpZnRrOU9SVDUwbkFpSUZRVG45ZndSZjg5LVZhNXdDdllfZUxmYVA2NlE4TWFOaTQtQU5DUXVPNVdlOHFXTGtwRmx5ZWk0MDRyQkc1TmFza2VqMTBQRENuSDBuclpV?oc=5",
+   "data": "2026-12-30T22:07+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF mantém penas de Jair Bolsonaro e demais integrantes do Núcleo Crucial da tentativa de golpe de Estado",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmRkTFUyd0hBVVJCdF9rdUZqRkNmNG5ZYXh2Z0tRWkQ5VjZleHIyaFVzVWY2R2xHbXZCSVJxdDE2cGN5RWp5bG8yYkdicEF1NDJJeWJGengzUTRkdnFfR2F1d192eEltLWVrandsbGJiVGdiTkxod1liVjVmSU1QeS1XcnU0RzlwM2otaTNGNUxJX1ZXQy1ZM3N2OGlQZ0llYVVpQloxSmRoOW00Y1pWb3JtMGZidFdMZVdqYVZweDJjMHZ2WWs4ZzZEQV96dlhCM2FGRFBSRHlrN1I4TjFlUVNn?oc=5",
+   "data": "2026-12-30T21:11+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Partido pede ao STF nova eleição para Mesa Diretora da Câmara Municipal do Rio de Janeiro",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzMxZEpxUHFudklLZ0hzYXZtWHN1ZGRVZUJNTi1fMks1SG1CLXhrOVF1Tmk2c2VHTTNuQkwwX2xUc0stX3ZtMU56UjlsanVUTV9kOXpuWll3ckQ1VG9DMWNMUnVOZVk2bTlSeEh6RVlvSmYxbDItTDg2eURJV2c2dVRvOGt3Uno2RE5kd2RDa0pGaVZqX29PWGpqVmZuWE41cWtiRzlFVFJoejZzcWNiTm9nZ3dRUVNxNEZDdWQ2RnlOeldwMS1RUWlBczU?oc=5",
+   "data": "2026-12-30T18:18+00:00",
+   "tipo": "nova_acao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "STF valida lei que garante transporte gratuito a professores da rede pública em Mato Grosso",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcGhjYm5BcHdlOUYyZENrSzh5XzBTcFdCOFZjeGFsM2c3TEZ6MFUwZ2Fwa255NG80U2xDY1MzTVoxZjRpZW4tRGhEWFhOaDFtckpiWElGcFpjRXUxWHpndjFYcC04V2R0bmxYQ05XRkpuNVVMaGFkWmRlQm4tMl9JdjhUT2tSdjZZWkFlaWQ1bC1JVzhtMk5TelVVXy13aU9FYzgwRW8yZl9xVjhMLUxuRmptaVJvNzFRSEJmcTlZZUpGT0dyNG5vSWpFZVpvV2M?oc=5",
+   "data": "2026-12-30T17:48+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Clipping de Legislação - 30/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRZUEhCT3poRUgtTVJnRTVXTFJkXzJRNER3RmotdDZZa1diOXF3czIxal92dUNXM0JDVDBodWM2SU1RMnVQWjdYWmdBQjdldkxNMjlkR05pdDc2Tm5CWF9BaUJnd2VkMFEzYTZwNUFwdi1rOE1JbkZSU044TGZXNUZtUFNXTXE1WVNfcjRUYzM2TUFVNlZVUA?oc=5",
+   "data": "2026-12-30T17:07+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "STJ é competente para julgar ex-governador acusado de calúnia contra ministro do STF",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSjlhc2g2eFhSMHNMbG1xT1hlaW16dGtOVUJWTTFPM1lNRUM4d1BpQm4xUW1CYTJ1QXJ0MFFyZC1BaEtyNlZTbkZfeXcwaE9HTG81ZHZmM0l0QjE0Z3RXN1pvVkNvejcwMFRyZWZYQVhXSm84MzFZSjhhQ09SdTdZdXQzWi1WT1VwaV9QaHdWRmVtNWUwY3E2ZTEtc1ZxZlBoZW5BVms0OWxiYW11ZG5HYzREbVRraHA5dzRMOVJRU2tScHh2dENva2xOZ0FvNkhjaTRBSWpRWW5xeHVTZHVEaGMwVkw5MWZWOGJNdXZkM3FUZ1l0UVlRYWdBbmtvQQ?oc=5",
+   "data": "2026-12-30T16:55+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
    "titulo": "Novas custas no STJ entram em vigor em janeiro; saiba como calcular",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVFdUUnhoNWE5UUxjOUlpUncwNFZTampMR0UwT055dFpfbXBiQlR4U0VWLVdlYjNyVDJWY2tfLThLRHpIOWdXcGlrZERMTnd3Yjd0bUNCMFVFRzBhcHRlUVEydjYwOGpJY05ISWVqSjVZLUFJZVhyMV9aSmVsMEtabzRXaXNvMHNYZHo2b201YW40UGZNTDVtODFXaHNUT2kzcEtCM2JkZlZfaWFUU1lzbXhyYjFzS0MzbWxPeDZ3ZlJxbGJYRHdlVFdxYkszMVpDODlqTXhrelF3NkRUQ2NCTkJlM3pZZWJRSS0zRFdrclY1dThJOFNvUEJvSUxPeWtsT2dvQ1I2cXZ0NUNTOXJ3NU15SU5faWl2ZkI3N2YyZ3EyQQ?oc=5",
@@ -26,7 +74,7 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Suspeito de integrar grupo que traficava maconha em sofás segue preso",
+   "titulo": "Suspeito de integrar grupo que traficava maconha em sofás seguirá preso",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJVMGJoY3diVERoTnM4ZzlZamNGZUNLWFgwYVpQaFB1RnNpM3JRbFE2YjhkWElqU29lV0ZGY0FIZEF4Q2M2aURiMjV4RkVsek9ja3RLNWNoeEpsZ1A0YXJYaUEwbTR0Z2tjXzJzdFZwVGFXWkFNUzAxbVlTN0I3RDd3a2VGY2NzUFBfZkxHcDdWaHA4Y0dqT3hxeDg0RTVuSnNBaWl3SzJTWVIxVW5KblNwN0RNRGdudnkwWUdqZVV1cEgtWkNCN2hhNXd2VDc5a3RSMUgzWVE2VVdKYnlOcjc4NThpWGYybUxkcg?oc=5",
    "data": "2026-12-30T10:00+00:00",
    "tipo": "decisao",
@@ -202,25 +250,9 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 23/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDNqeDZ3VHNJY3VueHZFTldHMW01YmYwQ0Ffd3B2c2pGY0dPTzJfcDRRZjJQaURMWTRNRTBmNXpXOHNnVjNXYThfeC14TUZJdkxrMWJaeDZrcnhtN1pqaDdIbklfVU9YWGVMdm1oTldobEJ6cUNocnRUUzk1bHgtcWlwaG9wZ1ExM2NHaXI3a3Z0NFFfaHBrcw?oc=5",
-   "data": "2026-12-23T18:13+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "PORTARIA STJ/GP Nº 1.093, DE 23 DE DEZEMBRO DE 2026",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkdVQkp3b2thN1puRW5sRF9oNUFESHY3MEdJQnhzVDRPWThmcGF4Mlk1emNuVExyUjh2Q1Z2S1pfXzBFWlR2dWxFOWRVN3lmd054Sk1IZ003SG1nZF8wdjIzbE5xZEIzWHFwdHlFRE9KVWh0TTFYRUktZ1pwYkZ5Ymx4bkhQR05xaGpxMEcyTjI?oc=5",
    "data": "2026-12-23T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 22/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGo4Si1IWmlEMWpkV3A5OTBEdGhtVVFsV3MyOHNwTUZhYjNrUUNEdmt4S2p0ZnFVT25DMnpuaVJEdlVnSTdndWgtNk9tZGxKd01UeTAtSWZRb25VTzdoSXpnYTNVUE5DWERTLXN1TlhsWVZTSk1qUDYzdHpBSXdUZlpWa0d5cTl2MTZoRUM3V3EzY1RpUDFuZg?oc=5",
-   "data": "2026-12-22T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -261,14 +293,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Clipping de Legislação - 17/12/2026",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzRfTVFkRDdLUmtZOHZqQlIxQVJWUkhOTXItd3NibTJwbjBXcTdtTGJxOHVHci1ySWl4dk44Q0VfZ20xUzFnUXptdGhfeHNUTl9zdzBNcnJFTF9pQ2lTRG05VFh5QkdldjY5X3BFQm9xV2VjMU90a2hEcFpZYWVWTGszaGc3NmlqcVVGQlRZQjBpbjlRRzhJOA?oc=5",
    "data": "2026-12-17T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "SEI/STJ - 7351309 - Portaria STJ/SAD",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTTViOUMyMlctb0ZndWY4WmFwT05TLUc3dTlvYkxCYXdzdElnSVZqMVZhTGpxNjRjQWpXWlpuYVVaSHYyazNwUzlnLXV1XzJBZmdDVnZ3ckt2Ym0wMzF4V1hRUU1ZcVplcFJCa1MyQW5EcF9YdG04d0VNZlJ5SVZXbFFlaFF3cHVqME8taHVENU4?oc=5",
-   "data": "2026-12-16T21:55+00:00",
    "tipo": "decisao",
    "processo": ""
   }
