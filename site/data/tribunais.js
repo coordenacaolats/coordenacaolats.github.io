@@ -1,21 +1,17 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2027-01-01T01:46+00:00",
+ "atualizadoEm": "2027-01-01T17:03+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
- "emJulgamento": [
+ "emJulgamento": [],
+ "noticias": [
   {
    "tribunal": "STJ",
-   "tema": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-   "titulo_original": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-   "processo": "",
-   "relator": "",
-   "placar": "",
-   "status": "Em pauta",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1FYSXp1cktsbms3WFJmYng1YkNKRUVSN3JGYmVKekhLTjk5bXAwaEs2N1BwRGx6RGxXZkp5cExTdDZSdFpXRWRlVlBBSVgwbTFmUGJRUV9nSVRTTm5nRlQ3U3VGRmRyWkNBSUdqcHNiaTdWN2ZKTGRPU09DQ2NfcnRoTVVQTmYycmVyN2sxVnE5bHNBLThzaEhSWE13UFhGNks4eVNSYVk2SXVNZWhPSURzTDg1Y2ZmcVg0RUpQRU5xbUQza1c4NjlHeG5HQ2Z6Ui01VjB4eTNiZGVYX1A4em94SDJJcUVoMG9rY3l4YkFGUlU?oc=5",
-   "data": "2026-12-25T09:50+00:00"
-  }
- ],
- "noticias": [
+   "titulo": "Clipping de Legislação - Junho/2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXdhS1k0ZHM1V0ZIMlZFajdHeGx0dmVEb3lKeGpaSFlEWEZRTWJ6ZWhlMTVQckF1LTJUUGpDNlVrcHktSmttdTJROWtwZEU2T0RLTWx6aEt1c01GUENFbm5teGpMbE5ab1VHc1ljQk5vdUFoLWh3SE4xU0djWE1ORHA0bE0zRVdPNTh3LTV5LWtJUzJjTFVGOHYwcS1LV28?oc=5",
+   "data": "2027-01-01T08:24+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
   {
    "tribunal": "STF",
    "titulo": "STF valida parcelamento de revisão geral anual de salários de servidores de Goiás",
@@ -115,7 +111,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVFdUUnhoNWE5UUxjOUlpUncwNFZTampMR0UwT055dFpfbXBiQlR4U0VWLVdlYjNyVDJWY2tfLThLRHpIOWdXcGlrZERMTnd3Yjd0bUNCMFVFRzBhcHRlUVEydjYwOGpJY05ISWVqSjVZLUFJZVhyMV9aSmVsMEtabzRXaXNvMHNYZHo2b201YW40UGZNTDVtODFXaHNUT2kzcEtCM2JkZlZfaWFUU1lzbXhyYjFzS0MzbWxPeDZ3ZlJxbGJYRHdlVFdxYkszMVpDODlqTXhrelF3NkRUQ2NCTkJlM3pZZWJRSS0zRFdrclY1dThJOFNvUEJvSUxPeWtsT2dvQ1I2cXZ0NUNTOXJ3NU15SU5faWl2ZkI3N2YyZ3EyQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVlQtQ3I4aEJJRHlkcVp3ak9xbk94WXBNVkphTTllNHBBZTEyNlZLaFhEYm5LdHI2SXBGSGs1c2JSck5tNG5YZ296cXp4MHVfbmp5ZkRxVUNPbU1ZWjUyaXJ6UGNsT2UzSFhtSUZhNnpKWUZfQU9LNFRqU1RtNU5xSzZReENOZFp6NkZGY2RHX3F0ZWs3V3UydUgzUmNGbjY5QldRU0hDVUp0b1lqaktHWl9UeGt0clBtVVlaQVdsRjlWSjdNblJKYkRMY3B3NVRIV2hPUlVmUzh5Z3A4dE91d0ItRzFoZUcwRFNqN1VfUldnMnM1bDg1M1BiSWxhU0F6cWwwTWVWY3EwM3EtbllNbS14T01ieW12UlhGVzd5VzBLZw?oc=5",
    "data": "2026-12-30T12:05+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -217,30 +213,6 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
-   "tribunal": "STF",
-   "titulo": "STF lança guia de atendimento ao público sobre liberdade religiosa",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNrWU0tU2ZyczVXNHpfZm1UNVZKR0dkRDB6UzQyZkFIeXI1N3JlOWR5VXo4ZzVmQ0Q1VmE1blpheVVEZGRFTXc4V3dYTHhEVVF6SlNWM2xhNHJMbUZNUnRfeDFRYjZrM3lFTDFaTUkyYWtlRUJUaHdvV2QxTlVZVGgzaHBZb01lS3Zydjh1SDR2SW9keEtESTVPbmR4R1FVMUNjX3JXZ0VLUmhMbHc?oc=5",
-   "data": "2026-12-28T20:01+00:00",
-   "tipo": "institucional",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "STF limita efeitos de decisão que afastou ICMS sobre subvenção de energia para pessoas de baixa renda",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3doRWN0MjBGTENsVGU1U3JXZnVTZ2RSdHgzYU1JZ1RseDh3Q3M5SHZzRFFVdEtRZElVdU9DSTF4ZzJ2RHoxRkh6NTBTNGlhYjV2UTk2UENoeDB2aG9pSm5rQ21Rc1FTZWdFSXZySEwteC15eEZMa25qU3VKM2pLN3lOWlM0ZGUtM2xYNFJyQXhtdF9WM1FNSHVacXR1c01UY0hORzY4ZTI0Z1ZNMGxiRHVvaHdtRWE2bml2VTZTMEhGN3Y4MWYyODNySTkwakd6eHZmeGM0MDVOSDE0?oc=5",
-   "data": "2026-12-28T19:01+00:00",
-   "tipo": "outros",
-   "processo": ""
-  },
-  {
-   "tribunal": "STF",
-   "titulo": "Associação questiona decisões que retiram adicionais de risco para guardas municipais em SP",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEVGZWlUSVl3MkNmLTd0RU5PblZiR0doRWpvM2ZlTnctZFR1cXhMMGU5anpwVkVvZ2VJMTl2XzBQZDEwYThpVEFSVm9YQkpuV2RQeWpCOXJBUUZqUVBCUEQ0T0hZbG5aTlRHbGlqU0d2MS1BX1hIV1BLMC0tZEFmVm5zeXNTMnBSZDhmYWZ3c3owYVZ3RmxEeGYzZzduRXk0WExnQnFlSUw1b19WUGFGUjhZOFBEX0ZjZWsxSzV6bmRYazJKdUtGZno5dFp5bmM?oc=5",
-   "data": "2026-12-28T18:16+00:00",
-   "tipo": "nova_acao",
-   "processo": ""
-  },
-  {
    "tribunal": "STJ",
    "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdUNYbUJsYWlBaTdQYWlwV0tBNU1STUNyaU00dGs0Q041cUVGNUJDR3NUVEZ3cjZRTWFCYXZkRlk3dGNnbVlaSGNtYTJJQmpkTHBaSlotVTBBbFREN2F5SkVJOWV6T1ctM1RLSGpyVXpVcUxDZXZUSDRpZ2lSQ2ZxZDdDT083dEFVVzJNSm9KaDVjOFNtYU5aQmZWaEhMUXZIRm9Wei1pTGg4NGlnb0RHUVQ0dHB5Vl9KdWF3SnBFU0h1V1A3bGwzcG44Z0ttMHhzYlotVExrcC1KRWtDa0txQmU2UzhsaEwzd1VoMXhsSDc3QlNkcVhJUUx5b3dsc2g0MTNzNDUzd25Wd05xSWFB?oc=5",
@@ -253,22 +225,6 @@ window.LATS_TRIBUNAIS = {
    "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMkh5elZ2ekI4TkF2bG9mQUkxUnJYZy1FWjc3OWNiMHRIOV9jUnZ6UnFlRUdLbVZUbXhxd3BfVklTXzFnRE1XS2FDWGc2ZXZvN0VBT3hlODI5T1lCMklrTUpSSEUyTTNnYnRMWGxVQ3FsYkEwN2VlU1pTY0xpbkVIRjNuMmJMWEswR3czbG9iLTY5U181bWpzOTZ4Ump4TFdHZGJzZjZkLWo3dGhwUGF2UVVRQjBGdmdPRlhuZjJVclpFUjd6aTFmV2xqaXV2eThwU3pDUWxqNEtzQXJJS0JYbGFMMjA2MkVrNHNZNGp2Q1gwOExZQVFPR29qZWFlNDRYMlZWSTRZR1hMRlhuVzVTb0l5TEt5YTNYRVdjVUJiQQ?oc=5",
    "data": "2026-12-28T09:50+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1FYSXp1cktsbms3WFJmYng1YkNKRUVSN3JGYmVKekhLTjk5bXAwaEs2N1BwRGx6RGxXZkp5cExTdDZSdFpXRWRlVlBBSVgwbTFmUGJRUV9nSVRTTm5nRlQ3U3VGRmRyWkNBSUdqcHNiaTdWN2ZKTGRPU09DQ2NfcnRoTVVQTmYycmVyN2sxVnE5bHNBLThzaEhSWE13UFhGNks4eVNSYVk2SXVNZWhPSURzTDg1Y2ZmcVg0RUpQRU5xbUQza1c4NjlHeG5HQ2Z6Ui01VjB4eTNiZGVYX1A4em94SDJJcUVoMG9rY3l4YkFGUlU?oc=5",
-   "data": "2026-12-25T09:50+00:00",
-   "tipo": "pauta",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "SEI/STJ - 7345465 - Portaria STJ/SAD",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeThSUl8tUHJ6dnQwbXRXSFh3X1VpbVdqUEEza3RLSkJPUXRabHFpTThRLV9HeW1JWndHN0wwT2NXdVU1bGNFM2xPS1N4WjFmdm5uQ2Y1TzJHRl9HNHNrYlZHSEUwS3U2WmNhV0k0aFNjdXZrb0FaS0tJcHRsaG1vT2E3OFJUTWJtYzBJdG9OSVc?oc=5",
-   "data": "2026-12-18T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
   }
