@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2026-12-31T16:56+00:00",
+ "atualizadoEm": "2027-01-01T01:46+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -21,6 +21,14 @@ window.LATS_TRIBUNAIS = {
    "titulo": "STF valida parcelamento de revisão geral anual de salários de servidores de Goiás",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMlgtc2c2bEE2dWFaRTVBN1JpdkRjX3BzSFVKVVB3eGNsX2ZUSjNuejllVDNOc0ctd3BNYzFqc1J2WlFxX3YwMlBhMThGZmlxVVg5Zm1tTFJXYTdvUkRGVjMzajQ0WUx0dVhEejZZSWtTRmNIbmliRnNXX3F1UDJqMG5ib25GR2dKMFR1VVBuQ0FBbjV4TW04RDZ6MENHZHNaSHdzZjZHR2RKY2NtUTJlNkNyV24wX0I3WU9pRzRUdGlGQQ?oc=5",
    "data": "2026-12-31T15:00+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
+   "titulo": "Em mensagem de fim de ano, presidente do STF defende modernização do Judiciário e fortalecimento da colegialidade",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMzJyOWJ1dDlzbFhpcFdzZXh0QjJhejRlbjFZLVBWdm52NkptbVBXbjVRNHBiWnVsN3NnU3dfUHFfYTl5Nng5eHZRS24tN3ZiUHhHY0xsLVNXc3VMclRxa3JfR0JGMUhmMW1RaDA3elB6Mlc1RHloc1FxX2IySV9odzVpelpKMWJockd3TUk5dDF3SnlGUlloUktlT3Q3TURINWlmNnE0NzNEWVY0TVBPaWtuMG9QdEFqME9IS3pzRk1iQTVzZThSN3RDVGY2Rjc0Y2toS0d4Y0NDdlljYVIwZjRuTDNJS3E2QTBB?oc=5",
+   "data": "2026-12-31T14:31+00:00",
    "tipo": "institucional",
    "processo": ""
   },
@@ -179,7 +187,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Operação Hangar Fantasma: mantida prisão de acusado de integrar grupo que distribuía drogas na Paraíba",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNN0FrTVVROGR2OV9RSkZmQ1R2U1M0emJMOUtuUEZNbHJUVTA4SDdpRnBhLUdTcGFydVNVYlVpMDVlbEtGWHBZRTFpLW1BcUo1R0hUdS1aRTY1RGxKRTFKTF9leG1KM013NDRvWXotU1ZEcWhXMFktOXlEWDNOY0ZxMkNicFZfUVA1OVhrQWlTWnE3UlZHRUlXa1Q2eHlKQ3d5aElPcXNpNEpoMGJZNWNmTmhHanBZeHpQeS1mMlVpQnBLVHl1RHhxdzlLWThPR3pGd2hCSmF4X3VKZmROYzBZSFctdTNaSEM5dXNId3NiQnJzbGt6OVoyYUZzLWFGd0dHZUhLQmFhSHk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObHZ2VUZBSXM4b0k4WGdaWGhNTDJSTWNoRGhUWTVVX2tSR0RXWEViS1hKNURDeENqMTNpdlpTMVBCMEV2bjhza2lzaGEydy1pT2RYOXh1SVBFbHZaVHFDdEFOTEl3Y3lPZzhhUkNib0x1RTNFZ3dGdEozay11Um53S2lFZzhKZERSRldJSGs3Vnd6aXVGWXpMaHJWVXQwRWRydzRRVU4yX2NYMGs3clB0V3VDcEdhZ25ERnh1YW5nMGFpNkNrNmZIZTY1dnRYZDBtaDNWUU5MZFo3MUh3Ums5UHlxNzZCWnpRbVRSLWdoMzJGZnZUY1BwMmlZaHJlam4xSFRXR2VWSnI?oc=5",
    "data": "2026-12-29T10:00+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -235,7 +243,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSE9vRzAtVFlSWTVOVXdJWFJNTXh3M2I2Wll5bjA5WVNVT3pUaXFjRHRaRXA1bmlaSjhoQTJzY1E4VzBVTThiUnhZa1VZdmdHQTliUlRHV0M0cEwwS2tubDBpczY2Y2FreXROeFhjQlkwV21NeFE4SGhaWFVSQWg1dUdqTTlmODNOTWZWQ3JlNjN0czhaREZRYkRpUTVrSGYxZTBNdnR5TTNyNWtvMFpuRnlWc3hydG9RanVrMllNb0R0SlFqYjhkaEI4dnFDVWRJc2s5WkFuMGxPTS1ib2lnMmZiZGVRQlpHVHhram5ZUzhoX1lxclhPZzZ0d2xTSUNlV3hKNC1NM3NqZWlKRDhJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdUNYbUJsYWlBaTdQYWlwV0tBNU1STUNyaU00dGs0Q041cUVGNUJDR3NUVEZ3cjZRTWFCYXZkRlk3dGNnbVlaSGNtYTJJQmpkTHBaSlotVTBBbFREN2F5SkVJOWV6T1ctM1RLSGpyVXpVcUxDZXZUSDRpZ2lSQ2ZxZDdDT083dEFVVzJNSm9KaDVjOFNtYU5aQmZWaEhMUXZIRm9Wei1pTGg4NGlnb0RHUVQ0dHB5Vl9KdWF3SnBFU0h1V1A3bGwzcG44Z0ttMHhzYlotVExrcC1KRWtDa0txQmU2UzhsaEwzd1VoMXhsSDc3QlNkcVhJUUx5b3dsc2g0MTNzNDUzd25Wd05xSWFB?oc=5",
    "data": "2026-12-28T09:55+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -258,48 +266,8 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 24/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3JEcGVHZEs5WHByNFA5NFJ1LXFJM0JqZ2ZkZHFCLUFOekh3Wl8wd3Fhd3c3azhCVExTNUVpWUMweDlvLTgtWF9GLW81MGtrZnUxM0w5TjczVWpXcE01MlNENTQtcUJzWmI2aVVTREJla0tQRUxqVVB4a2tjS3V5My1kdXhKX2ttbEV0bVQwMzJrWEFGeDUxUQ?oc=5",
-   "data": "2026-12-24T21:41+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "PORTARIA STJ/GP Nº 1.093, DE 23 DE DEZEMBRO DE 2026",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkdVQkp3b2thN1puRW5sRF9oNUFESHY3MEdJQnhzVDRPWThmcGF4Mlk1emNuVExyUjh2Q1Z2S1pfXzBFWlR2dWxFOWRVN3lmd054Sk1IZ003SG1nZF8wdjIzbE5xZEIzWHFwdHlFRE9KVWh0TTFYRUktZ1pwYkZ5Ymx4bkhQR05xaGpxMEcyTjI?oc=5",
-   "data": "2026-12-23T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 21/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHB0aDFWdC1PT2kycWoxTUNMdFRIckd5RUpEcUF3cU93R1NBaG85U0ZPai1QNkprSTlORDBLX2dWV2xMaGxaRUpZMWpoWGdfZ1hDalRNejFoN2ljX25IVThNTExTMXpJOTlncXlnblhyQmx1UWdaNzB0bnpwZWFNNGhQc2pYWE9rcUJOeWRwZUtpVXBpSHVSYw?oc=5",
-   "data": "2026-12-21T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVtMmFpbkI1VzA3N3gxbjNWYmpQWmJ1cHJXZlRHWjk1MkprbkpaVmxxVlNneU0tZUpjOGtUNldPS0RVbkliUFY5aF84VndVOXJYRkRadC1HSUc1OGNxV1VrUFNjODdQRGJ6akVHWmVINzBTTWJYcEFkclYzZnJZbXFaQWlvTjlXdzVreUdNVHlsd3BULW9qZ3Q2YnNEZmY2V3RiOXFnNkNxWUpEcS1rTDUzWThma3FTeTVpYWZqX3BSSElJWHVZOFBOaDNfLWNuUkJZLWg0aUYxQU5nbjdz?oc=5",
-   "data": "2026-12-21T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
    "titulo": "SEI/STJ - 7345465 - Portaria STJ/SAD",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeThSUl8tUHJ6dnQwbXRXSFh3X1VpbVdqUEEza3RLSkJPUXRabHFpTThRLV9HeW1JWndHN0wwT2NXdVU1bGNFM2xPS1N4WjFmdm5uQ2Y1TzJHRl9HNHNrYlZHSEUwS3U2WmNhV0k0aFNjdXZrb0FaS0tJcHRsaG1vT2E3OFJUTWJtYzBJdG9OSVc?oc=5",
-   "data": "2026-12-18T08:00+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - 18/12/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVBVUlVwbjVWYUhEX2Rna0tSTVhsOWp4X2NFMFVHNmdqWmVlWVltY0R0SlJxeU80WHhfc3M5NnhBWXFLOGs2OE9lRUZWNXRiRDlvTk4tNzNYcThxTWVoTXNpV0RCQk9BNldTZzB4eWxDSzJRekhkMnJmWVJ5MGlWbXVmT2czdFhYNTBsX1lMYkJZdS1QY1M5Wg?oc=5",
    "data": "2026-12-18T08:00+00:00",
    "tipo": "decisao",
    "processo": ""
