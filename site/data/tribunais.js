@@ -1,9 +1,29 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2027-01-01T17:03+00:00",
+ "atualizadoEm": "2027-01-02T01:48+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
- "emJulgamento": [],
+ "emJulgamento": [
+  {
+   "tribunal": "STF",
+   "tema": "Ministro Fux apresenta proposta de emenda para concentrar decisões no Plenário",
+   "titulo_original": "Ministro Fux apresenta proposta de emenda para concentrar decisões no Plenário",
+   "processo": "",
+   "relator": "",
+   "placar": "",
+   "status": "Em pauta",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVQ3RldFV3ZodXpXcnpJbTVRZjVjV3pZNFVSYmk5MjF5ZGFEQkxZYzBhRFRUT1BRZzNCTjNiZ0ZiUjZyQWEtR2FURFQ1bnYtRG9kNXNpYTVLa3pmNVU5bW1OVzVNc2dTUW9ET1g1Y2huTG1xV01CRW5XVC1IS01XUEJfOXNZZFJLN2xVQjJhNHN2Tm5odkVJSmFnSFZVcjJBRUhtSXVKeWN4Nm15dkhaLUh2YndQNVFTdU40QUpB?oc=5",
+   "data": "2027-01-01T17:57+00:00"
+  }
+ ],
  "noticias": [
+  {
+   "tribunal": "STF",
+   "titulo": "Ministro Fux apresenta proposta de emenda para concentrar decisões no Plenário",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVQ3RldFV3ZodXpXcnpJbTVRZjVjV3pZNFVSYmk5MjF5ZGFEQkxZYzBhRFRUT1BRZzNCTjNiZ0ZiUjZyQWEtR2FURFQ1bnYtRG9kNXNpYTVLa3pmNVU5bW1OVzVNc2dTUW9ET1g1Y2huTG1xV01CRW5XVC1IS01XUEJfOXNZZFJLN2xVQjJhNHN2Tm5odkVJSmFnSFZVcjJBRUhtSXVKeWN4Nm15dkhaLUh2YndQNVFTdU40QUpB?oc=5",
+   "data": "2027-01-01T17:57+00:00",
+   "tipo": "pauta",
+   "processo": ""
+  },
   {
    "tribunal": "STJ",
    "titulo": "Clipping de Legislação - Junho/2027",
@@ -111,7 +131,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVlQtQ3I4aEJJRHlkcVp3ak9xbk94WXBNVkphTTllNHBBZTEyNlZLaFhEYm5LdHI2SXBGSGs1c2JSck5tNG5YZ296cXp4MHVfbmp5ZkRxVUNPbU1ZWjUyaXJ6UGNsT2UzSFhtSUZhNnpKWUZfQU9LNFRqU1RtNU5xSzZReENOZFp6NkZGY2RHX3F0ZWs3V3UydUgzUmNGbjY5QldRU0hDVUp0b1lqaktHWl9UeGt0clBtVVlaQVdsRjlWSjdNblJKYkRMY3B3NVRIV2hPUlVmUzh5Z3A4dE91d0ItRzFoZUcwRFNqN1VfUldnMnM1bDg1M1BiSWxhU0F6cWwwTWVWY3EwM3EtbllNbS14T01ieW12UlhGVzd5VzBLZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVFdUUnhoNWE5UUxjOUlpUncwNFZTampMR0UwT055dFpfbXBiQlR4U0VWLVdlYjNyVDJWY2tfLThLRHpIOWdXcGlrZERMTnd3Yjd0bUNCMFVFRzBhcHRlUVEydjYwOGpJY05ISWVqSjVZLUFJZVhyMV9aSmVsMEtabzRXaXNvMHNYZHo2b201YW40UGZNTDVtODFXaHNUT2kzcEtCM2JkZlZfaWFUU1lzbXhyYjFzS0MzbWxPeDZ3ZlJxbGJYRHdlVFdxYkszMVpDODlqTXhrelF3NkRUQ2NCTkJlM3pZZWJRSS0zRFdrclY1dThJOFNvUEJvSUxPeWtsT2dvQ1I2cXZ0NUNTOXJ3NU15SU5faWl2ZkI3N2YyZ3EyQQ?oc=5",
    "data": "2026-12-30T12:05+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -175,7 +195,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Novo canal no WhatsApp amplia divulgação de precedentes qualificados do STJ",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa2ZPekFzWS1YVHVucGdJV3NUUnVJWVducGtKaTFCMkNCX1VrbmtkbUJQUUJyc003X29ueWVMV2ExZlRvOFJPU1plOU5DTmNTTEprRV96bUpZdkdpemVQeldEREY2bldvSHpVenM3RHZrZkZXd09weEE5TVhXNGczcUkyb1hNQzZTeTdLbUN0b2JVb1FKcEZfS2FtazNTVUU3cWlRUHdKWGtDN193M21GcmhIS3BFODdMYTZnWTlpVUpoM2VFUlVvcXBSUkxzSVN4MEZyc21hWEl3d3BvRGlLSGs0UU9YYnJPUDlnWlR3Ulh3QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR1BnazhscGs0RmxITmdDR1h1eVY0clFBQzhzenNfanhqVVlYeEFZUi1KX3BLY05tZTVKZDJkVW1PUGllYjllMlhJdkJqY2F6Z2h3YldJaUw0NDNEMmdDbjVCY0dnSzNtWGkwZjRib0Ruek0wRXprWnRCcDg1TVN3end4UVlkQUJaUXhUTmpnbmxrZDRYMU0xSzE2eF8wel9talFPcTFmTVlKZkM2X0MwVHRFeUNpbE5NNUVyRzFKbGlMcm96Um8zbFpMR1g1dlAyUXYtNmVXbWtEMzFDUEpmLWxZNlRzaUdyUlRBdmxaM3NYdw?oc=5",
    "data": "2026-12-29T10:10+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -191,7 +211,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Primeira Seção julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNR2RNWUxoLTlFTVRPUHVxd21EcnlaQ1ZiLWc0V0d0MmpZNE02NDZNaTZKR2Q3TDNreExKb3l0eUg5LXMxSjc2U2xKUTRoSmQ0NU13TTBnYzduaEI4UE5lel9vNkNyeW40bGdoX2tEcm5DRkg5MlIyMXBwaXNkc2ZhWlZzYUFBQWVNQlQ0eVJFaVRMVksta1g0U1lHOW1HYjZ2U0RvYm90RHdsQTdjLVA2bmg0VlRuR2pYWXdSbXJsRGxfcGtSQkIzMlVSRWhOTkI2RUJ0MXBqY0JDUlVfa2tvQjU5U09vMXlnOFhpdk5JM0lDRUVKa25JVGtlWEhJLXo0Mzk4NzFjSmtMMzA3cTdzUFF3OXpDQnN5VzVB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQ1BjaUY1UEZkelVJNDI2VU90RHo0RmtFcGxMbUdUVW0yLU5PRU5YZWg4dDNDQ3ZyV0EwU1hxSFh1NUc1N1BocUpsUHpCSDJybzdDbjVSejdfblpmRjVnS1JwT25obkZOalE2THhqSTN1WUwxM1otVlg1bUlZOC1zVklHbTBjRFlVTExxdDg0SzJTMW1jSTNGamlxMmhfU3BFc0lhNmFwWU1lekd6RnowblRjQ3B0YTFCZzAtSkFvcDRYeU9FaHlTUGF5ZjRId1RNa3huUmJNQ2VkSzJYRV9vWThqd1pUVjFlVFE2VVd0MHgxTTNTRWFwc3JHWDdUWFNxMXktdFI0WVgxWHRxYS1KRURMbE9Fc1RlSTQ0?oc=5",
    "data": "2026-12-29T09:55+00:00",
    "tipo": "decisao",
    "processo": ""
