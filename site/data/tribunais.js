@@ -1,5 +1,5 @@
 window.LATS_TRIBUNAIS = {
- "atualizadoEm": "2027-01-02T01:48+00:00",
+ "atualizadoEm": "2027-01-02T15:57+00:00",
  "fonte": "Notícias oficiais de stf.jus.br e stj.jus.br, coletadas via Google Notícias",
  "painelComIA": false,
  "emJulgamento": [
@@ -18,6 +18,14 @@ window.LATS_TRIBUNAIS = {
  "noticias": [
   {
    "tribunal": "STF",
+   "titulo": "Presidente do STF propõe reunião da Comissão de Regimento para buscar consenso sobre propostas de alteração regimental",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTC1qZ2xUN1M3a2xoWF9yOS13eDdTZVEzakxrb20yU0tDNmgwWnVSV1pVT2Z3SkcyQzRNNkVxa0tNMm9KMl8talBCNWU4cWhhTXpxbEFPNTRjbF8wUjk3ZmpsNDdXamZ2RVFuM2RCbkxjZU5HMXJVVlZybHg0OHNjYzF6RjdkM3Y3cVA4U3lpLThUcXdmMGlpQ3JjRWxnU0FhZUdsMDdXUjYwVVhZTUVuR0t3Q1BpWEdTR05vWGZKUV9xeGNTcFVBbEJOSDUtRlBvQzZGeFFlUVVaYnQzeVhZbnRVd21ORkpjLW0wXzRTUHdxRTA?oc=5",
+   "data": "2027-01-02T12:12+00:00",
+   "tipo": "institucional",
+   "processo": ""
+  },
+  {
+   "tribunal": "STF",
    "titulo": "Ministro Fux apresenta proposta de emenda para concentrar decisões no Plenário",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVQ3RldFV3ZodXpXcnpJbTVRZjVjV3pZNFVSYmk5MjF5ZGFEQkxZYzBhRFRUT1BRZzNCTjNiZ0ZiUjZyQWEtR2FURFQ1bnYtRG9kNXNpYTVLa3pmNVU5bW1OVzVNc2dTUW9ET1g1Y2huTG1xV01CRW5XVC1IS01XUEJfOXNZZFJLN2xVQjJhNHN2Tm5odkVJSmFnSFZVcjJBRUhtSXVKeWN4Nm15dkhaLUh2YndQNVFTdU40QUpB?oc=5",
    "data": "2027-01-01T17:57+00:00",
@@ -25,10 +33,18 @@ window.LATS_TRIBUNAIS = {
    "processo": ""
   },
   {
+   "tribunal": "STF",
+   "titulo": "Agenda do presidente do Supremo para segunda-feira (19/8) (atualizada)",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CZ2d0TUlCS2tlS1VIekRPdVhienp5TGJkOUZxTk9XV0xHVzdJX2ZiM01pZkZhYzZaTlZxc0N2ZGoxZEgzQlBubDh3RFV2YTgxX2R2ZUNWOGVNVVlGaXV3N3ZnblNKZ1ZlbzhuX2tXOGhpS253d0VUUVZncw?oc=5",
+   "data": "2027-01-01T14:33+00:00",
+   "tipo": "outros",
+   "processo": ""
+  },
+  {
    "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - Junho/2027",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXdhS1k0ZHM1V0ZIMlZFajdHeGx0dmVEb3lKeGpaSFlEWEZRTWJ6ZWhlMTVQckF1LTJUUGpDNlVrcHktSmttdTJROWtwZEU2T0RLTWx6aEt1c01GUENFbm5teGpMbE5ab1VHc1ljQk5vdUFoLWh3SE4xU0djWE1ORHA0bE0zRVdPNTh3LTV5LWtJUzJjTFVGOHYwcS1LV28?oc=5",
-   "data": "2027-01-01T08:24+00:00",
+   "titulo": "Clipping de Legislação - Setembro/2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUi1zcXgxV3lRMHNSLUZzM0R1NU5mYnh4OGloQXRSYmtEQ09iT0ZaWWZ2a2ZscU85QWl1ZEo2dklzMEJvTmQxVmtyWlFFQjh6Z3VpQllSbjl5M25CWU1ya3VsNi1tYUFnSHpTTElqV2JuZHVJVEdwQ3F3RUVsTjhwVnNjenZNMGdSSFdXcVpRbWhHRFpuWnhaZHY2THMtOFU?oc=5",
+   "data": "2027-01-01T08:29+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -66,6 +82,14 @@ window.LATS_TRIBUNAIS = {
   },
   {
    "tribunal": "STJ",
+   "titulo": "Ação para anular patente e suspensão automática de processo por infração",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeXJ3UkU0RENjNVA1Z1hOMFZnYm0zQ25wUlVSVmdkdFZaT2hxX0lhYzJpcEVybG4ya3daYmtsbjUxMWMtNG9MWnVRMXM1TmhtSGV2U09KQVR0SDlBUnBOZ3pSU0djS2wzX003UTcwNk0yNUw5THFvdWNZQnpPc1BZbXJOMEkyNy1VVTNwLXo4WnVDLWVTMU1xSF9MZGZNM0dvM05pY0NLTEN5amkxRUU4Q2FZNzlJRzJxMmUwcEQtXzJVT2s1QktCV0FJTTh5U1VlODVoOHg1Mk1CVlQ0UUZWeHNGY05Cd3U4bHpYNlN1djlGOGZsUGFFakdJanJVT0I1aFVENTVCWnlvemVIdV9pM2JVelpQMGNXTEV2ampn?oc=5",
+   "data": "2026-12-31T13:28+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
    "titulo": "Mantido monitoramento eletrônico de acusada de integrar grupo que praticava “golpe dos nudes”",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUUlGVHY2VEIxamVsMlVkT1hXUUVwOUZ2bDF3UE5mN0pMMFhvZWNlSWprWXVZcFg5VlVLci11NGVNcGJfdGlXMWs3NlZKNHBIc2F4V3E4UXJscm5tN1JLTzNFMlZIT3laTW02eGYyWFRkOVlBLTB6dUlBbjUzT1R4cDE4V1gwZkhtR3U4Y1lQR3hIdE5YQ3ZnaWQySklmQlQ1eHg4MTBFZjVLUFB5SFJ0VTlqVjRDNVItTUI5ZENCWmRLLTU0OGFCNFJzWnIyaHlUQnFQanF6ZGtFbE9nTmJ0NUJZV0dnZmJxdGowVU9DbTJpa1ZtX045UC1hOHp4TEVHcldBa2F5bXU4cnFYM2Z5b0w2d0FOV3lDU3hFSnN3TQ?oc=5",
    "data": "2026-12-31T09:55+00:00",
@@ -75,7 +99,7 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Contribuição previdenciária sobre horas extras de empresas privadas",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOM2ZMTDhGTGdkeFF6UTl2aWhpU0EwV0hhTWVpWjZpaTJrT0V2NXhzbm5heUh1SmhSMFB1cWVBMXYxc2xTVWdqcFh6OVRpTm83d2J3cTZxbzZqX0M4Rkk0T1RnTW9rdlR2MEJBZVdiUV8zWDJaell1Zk5TQXpiek56ZC1OS0hObkptQUQxQThKeWM4cFUzc1UzSnVVeksxdU9peFFfdExKR2QtZmxyWmZKVEZla01yeldIMU1kbXVqOWl2LXJOaVE3UG9ScDhVNEgtMENnRnZtTlF1X1NfcHlMaWFhVGJQa2N5TUJRcl9qQ2RVNG52NlBJSWN4Z3Q4ajJTXy16WFduMTJIb0dFSVhZLWdJSkNmOUJ1aFRmZF9OUXk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYks1aUdqWnJ4cDdFdWJSbEhJS1l2OUxyZnJoU1pEMGRGYnF6Rkg1WHktclJPRnA4Z2lmUzFjeGpmOXQ2NUlNOEhSN2lfRExtLWJNUEk4dGpOVFVsVk5qRE5mOFI0WE9fcXJNaG9rYmhkTWxrYm9GX3pkRDJOam5FVFpSaVM4aEh5d2l5b041TG5POUUzY0FkaHZWVTBaV0hPdHlYN0h5WlJXa1NabUl5MHhEcmJZWmdSN1BlSmJfa25BZ2M2THJRZVYyWWZ0bXBHamtCLVpja3V2czg4QXBpQ2ZIeF9uZ1RDbjl1T1R0WXpkZW1sQUNURDRGRHpSVG9YREdzOFBrdmxCOV9GV1plN2RaMnEteFBnVHJDMFE1cDc?oc=5",
    "data": "2026-12-31T09:50+00:00",
    "tipo": "decisao",
    "processo": ""
@@ -211,16 +235,8 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Primeira Seção julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQ1BjaUY1UEZkelVJNDI2VU90RHo0RmtFcGxMbUdUVW0yLU5PRU5YZWg4dDNDQ3ZyV0EwU1hxSFh1NUc1N1BocUpsUHpCSDJybzdDbjVSejdfblpmRjVnS1JwT25obkZOalE2THhqSTN1WUwxM1otVlg1bUlZOC1zVklHbTBjRFlVTExxdDg0SzJTMW1jSTNGamlxMmhfU3BFc0lhNmFwWU1lekd6RnowblRjQ3B0YTFCZzAtSkFvcDRYeU9FaHlTUGF5ZjRId1RNa3huUmJNQ2VkSzJYRV9vWThqd1pUVjFlVFE2VVd0MHgxTTNTRWFwc3JHWDdUWFNxMXktdFI0WVgxWHRxYS1KRURMbE9Fc1RlSTQ0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNR2RNWUxoLTlFTVRPUHVxd21EcnlaQ1ZiLWc0V0d0MmpZNE02NDZNaTZKR2Q3TDNreExKb3l0eUg5LXMxSjc2U2xKUTRoSmQ0NU13TTBnYzduaEI4UE5lel9vNkNyeW40bGdoX2tEcm5DRkg5MlIyMXBwaXNkc2ZhWlZzYUFBQWVNQlQ0eVJFaVRMVksta1g0U1lHOW1HYjZ2U0RvYm90RHdsQTdjLVA2bmg0VlRuR2pYWXdSbXJsRGxfcGtSQkIzMlVSRWhOTkI2RUJ0MXBqY0JDUlVfa2tvQjU5U09vMXlnOFhpdk5JM0lDRUVKa25JVGtlWEhJLXo0Mzk4NzFjSmtMMzA3cTdzUFF3OXpDQnN5VzVB?oc=5",
    "data": "2026-12-29T09:55+00:00",
-   "tipo": "decisao",
-   "processo": ""
-  },
-  {
-   "tribunal": "STJ",
-   "titulo": "Clipping de Legislação - Dezembro/2026",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHk2bWZQX1M4clptWTcwd2lfUGZoVWdUaE1CUENwUU9VeHVtSEQ4LVVLNDRLU01uUkU1c01SSVhlOVNxTGVQQ25COUJTdUZiZmlncEh2UkNrU1JINDljTF82X2lOelg3bVloMnhpXzZxemV5VGU0em9fSEJEZzhWLVNJUXRFRjFaVlR0dWlOTWdyaEdtR0xGeThIRXhYd3c?oc=5",
-   "data": "2026-12-29T06:10+00:00",
    "tipo": "decisao",
    "processo": ""
   },
@@ -243,8 +259,16 @@ window.LATS_TRIBUNAIS = {
   {
    "tribunal": "STJ",
    "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMkh5elZ2ekI4TkF2bG9mQUkxUnJYZy1FWjc3OWNiMHRIOV9jUnZ6UnFlRUdLbVZUbXhxd3BfVklTXzFnRE1XS2FDWGc2ZXZvN0VBT3hlODI5T1lCMklrTUpSSEUyTTNnYnRMWGxVQ3FsYkEwN2VlU1pTY0xpbkVIRjNuMmJMWEswR3czbG9iLTY5U181bWpzOTZ4Ump4TFdHZGJzZjZkLWo3dGhwUGF2UVVRQjBGdmdPRlhuZjJVclpFUjd6aTFmV2xqaXV2eThwU3pDUWxqNEtzQXJJS0JYbGFMMjA2MkVrNHNZNGp2Q1gwOExZQVFPR29qZWFlNDRYMlZWSTRZR1hMRlhuVzVTb0l5TEt5YTNYRVdjVUJiQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYkIzOGhUbEs3VXVPdy1ldThMbDc0Ml91d1lCRS0zNmNWS2ZYOWlRSHVJajNSVXNMZ0tfSW1IdVVjdVA2MW40VHFDVmM4NWM4NV9ELUtoZDJTZ1p3WmU0bFBiV3BNZDFGWElYS29UT2NWNjNEazZ4em5xMHdGcnUzX1F4eUE4NmJ4LUZCb0hUNmVBSWRkLThDVW54Vmk2Wl9SVWhSYTZIdU1VY2I3WEptWEFZb2p4cUl6bGFyaG9nVks2bnZEVzMxMFVFWFFMRkthemwwQmhqdHNKbmxkYkdRd21hR0I4aE9hMDNTM2E0Z2RUWjlTZllsZWQwWHR5cUFDcXpXTS1nNXVxbEU1Ty1LdlVjbENmaUpwTDNaVXFydw?oc=5",
    "data": "2026-12-28T09:50+00:00",
+   "tipo": "decisao",
+   "processo": ""
+  },
+  {
+   "tribunal": "STJ",
+   "titulo": "Clipping de Legislação - Dezembro/2026",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFdQZEZnUUFoeE5rQkZIcVpKbUhPNHZoMzhFeVdrT0FYSE9jQ0VNREtIS1BLWUJzUUpVRy1zeS1RbHdLeGlaTEV2TVJHODZ4T1lwcGtwWmJnNnMzamZQZlNlR2gzeFNQZkV2ZXIxOEk4T2ktMnF3d0dQWUFsWE5Tb0hoZGlvczBGX3k5MHNhNFFSYmZSaVA2cEktTXBRQ0E?oc=5",
+   "data": "2026-12-27T06:01+00:00",
    "tipo": "decisao",
    "processo": ""
   }
